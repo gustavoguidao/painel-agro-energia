@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:09:27.060333+00:00",
+  "generated_at": "2026-11-29T07:32:28.368956+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -43,7 +43,7 @@
       "source": "BCB SGS 432",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
       "value": 13.75,
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
@@ -67,7 +67,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json",
       "value": 13.65,
       "as_of": "2026-11-26",
-      "idade_dias": 2,
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": 0.0,
@@ -90,7 +90,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json",
       "value": 0.14,
       "as_of": "2026-10-01",
-      "idade_dias": 58,
+      "idade_dias": 59,
       "fonte_velha": true,
       "changes": {
         "day": null,
@@ -114,7 +114,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
       "value": 5.543,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -3.51,
@@ -137,7 +137,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados?formato=json",
       "value": 6.0646,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -3.8,
@@ -160,7 +160,7 @@
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
       "value": 1266.25,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 1.79,
@@ -198,16 +198,16 @@
       "frequency": "daily",
       "source": "Yahoo Finance ZC=F",
       "source_url": "https://finance.yahoo.com/quote/ZC=F",
-      "value": 446.75,
+      "value": 463.0,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
-        "day": 1.59,
+        "day": 5.29,
         "week": null,
-        "month": -1.11,
-        "quarter": -12.74,
-        "year": 3.47
+        "month": 2.49,
+        "quarter": -9.57,
+        "year": 7.24
       },
       "stale": false,
       "manual": false,
@@ -215,14 +215,14 @@
       "alt_brl": {
         "label": "R$/saca (60kg)",
         "unit": "R$/sc",
-        "value": 58.49,
+        "value": 60.62,
         "as_of": "2026-11-27",
         "changes": {
-          "day": -4.27,
+          "day": -0.79,
           "week": null,
-          "month": 2.61,
-          "quarter": -7.0,
-          "year": 6.81
+          "month": 6.35,
+          "quarter": -3.61,
+          "year": 10.7
         },
         "history_key": "milho_brl",
         "usd_as_of": "2026-11-27",
@@ -240,7 +240,7 @@
       "source_url": "https://finance.yahoo.com/quote/KC=F",
       "value": 280.85,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 1.89,
@@ -278,16 +278,16 @@
       "frequency": "daily",
       "source": "Yahoo Finance SB=F",
       "source_url": "https://finance.yahoo.com/quote/SB=F",
-      "value": 18.77,
+      "value": 18.81,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
-        "day": 2.34,
+        "day": 2.56,
         "week": null,
-        "month": -2.95,
-        "quarter": 6.89,
-        "year": 23.98
+        "month": -2.74,
+        "quarter": 7.12,
+        "year": 24.24
       },
       "stale": false,
       "manual": false,
@@ -303,7 +303,7 @@
       "source_url": "https://finance.yahoo.com/quote/CT=F",
       "value": 81.07,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 1.78,
@@ -349,7 +349,7 @@
       "source_url": "https://dados.ons.org.br/dataset/cmo-semanal",
       "value": 9.2,
       "as_of": "2026-11-27",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 7.289,
-      "as_of": "2026-11-28",
+      "value": 6.669,
+      "as_of": "2026-11-29",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 9.84,
+        "day": -3.04,
         "week": null,
-        "month": 24.07,
-        "quarter": 29.4,
-        "year": 8.56
+        "month": 16.27,
+        "quarter": 17.81,
+        "year": 1.21
       },
       "stale": false,
       "manual": false,
@@ -395,7 +395,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 6.99,
       "as_of": "2026-11-26",
-      "idade_dias": 2,
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -404,9 +404,9 @@
         "quarter": null,
         "year": null
       },
-      "stale": false,
+      "stale": true,
       "manual": false,
-      "note": null
+      "note": "Fonte indisponível nesta coleta; exibindo cache de 2026-11-26."
     },
     "diesel_to": {
       "label": "Diesel S10 — TO",
@@ -418,7 +418,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 7.39,
       "as_of": "2026-11-26",
-      "idade_dias": 2,
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -427,9 +427,9 @@
         "quarter": null,
         "year": null
       },
-      "stale": false,
+      "stale": true,
       "manual": false,
-      "note": null
+      "note": "Fonte indisponível nesta coleta; exibindo cache de 2026-11-26."
     },
     "chuva_go": {
       "label": "Chuva — GO (ponto representativo)",
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 152.6,
-      "as_of": "2026-11-28",
+      "value": 151.1,
+      "as_of": "2026-11-29",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -1.23,
+        "day": -0.98,
         "week": null,
-        "month": 43.83,
-        "quarter": 21700.0,
-        "year": 273.11
+        "month": 36.62,
+        "quarter": 21485.71,
+        "year": 295.55
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 45.6,
-        "acum_15": 79.2,
-        "acum_30": 152.6,
-        "prev_7": 80.0,
+        "acum_7": 51.0,
+        "acum_15": 83.4,
+        "acum_30": 151.1,
+        "prev_7": 63.6,
         "normal_30": 106.0,
-        "pct_normal": 144,
+        "pct_normal": 143,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,27 +471,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 124.6,
-      "as_of": "2026-11-28",
+      "value": 134.1,
+      "as_of": "2026-11-29",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -3.86,
+        "day": 0.45,
         "week": null,
-        "month": 30.61,
-        "quarter": 6130.0,
-        "year": -16.66
+        "month": 39.54,
+        "quarter": 6605.0,
+        "year": -12.7
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 20.8,
+        "acum_7": 29.8,
         "acum_15": 93.9,
-        "acum_30": 124.6,
-        "prev_7": 21.3,
+        "acum_30": 134.1,
+        "prev_7": 26.6,
         "normal_30": 197.1,
-        "pct_normal": 63,
+        "pct_normal": 68,
         "cidade": "Palmas-TO"
       }
     }
@@ -524,12 +524,12 @@
         {
           "nome": "Soja (futuro)",
           "as_of": "2026-11-27",
-          "idade_dias": 1
+          "idade_dias": 2
         },
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-11-27",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-11",
@@ -560,14 +560,14 @@
       "insumos": [
         {
           "nome": "Selic (meta)",
-          "as_of": "2026-11-28",
+          "as_of": "2026-11-29",
           "idade_dias": 0
         }
       ],
       "ativo_desde": "2026-03-19",
       "freq_ano": {
         "pct": 70,
-        "dias": 255,
+        "dias": 256,
         "total": 366
       },
       "oscilacoes_ano": 1,
@@ -600,7 +600,7 @@
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-11-27",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-03",
@@ -629,11 +629,102 @@
   ],
   "news": [
     {
+      "title": "Chuvas recuperam lavoura de soja em Mato Grosso e acirram disputa com EUA - TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGM5SDBVOUxwTll1Z05wczVtcWx1YlVfaHRLcHdiU0NHWUlLbVRwcjNfR3UtclV0RTltZEZaT2plNmdSYXVlQks5T1FDWmpvVWQ1N0FCd24tODRTSVo4cFl1ZmFPM1Vhb3N6aWRLVGdPQWVsSjNtU05vLXlKU1hTdEFQODg0R1QzTnJFZ0U0b3ZmQW9MbkVhN0VzZW1pNnFTdkJQZkVfZnI1QXJwRUJ2TlY5cVZfSUZVUkZv?oc=5",
+      "source": "TV Sim Brasil",
+      "categoria": "Agro",
+      "date": "2026-11-29T02:11:25-03:00"
+    },
+    {
+      "title": "A KN Holdings inicia a construção de um projeto de energia solar flutuante avaliado em mais de 7,661 bilhões de VND. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZElpSnloOHAycnFpWTZmaHR2dHlvRzNpcl9zNTZDOFk4aHIwdHB6OXdZaEYxR2lndklsWVlwNUtnNkd3NkFISW9jNFYwaXk3RDRTMXNEcktTVG45WnJvMnNTaUx2MUNWT1l5VS1ONHl2WUNDRUw4akRvYVM0Zkk0Um44M0YwTW43TTJxdUZZQ0ZrRXM?oc=5",
+      "source": "Vietnam.vn",
+      "categoria": "Energia",
+      "date": "2026-11-29T01:40:40-03:00"
+    },
+    {
+      "title": "A GG Power lança três produtos de armazenamento de energia em baterias, antecipando o mercado de energia solar em telhados. - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmlEano4di11M3VDN01OMFBhUnJwLTRnTTFYeTduelo2RFF2Umk1TXRyVDhPQVNUME1tVVlZR3hjaWstZm1Hd01PemM3YlBpd1A1UUlEaWlmeGN6R0Z4ZU16V2JEREFuRFYtUzRodEU1cDBTMFVyMWJqYzFuUlBzTmxZeXNTa0dkc3ZhWVFJVjZPZnQ2XzluUm9EYW02VXAyU05MR3JUUQ?oc=5",
+      "source": "Vietnam.vn",
+      "categoria": "Energia",
+      "date": "2026-11-29T01:15:21-03:00"
+    },
+    {
+      "title": "Belisa Maggi conquista prêmio nacional do agronegócio - Diario de Cuiabá",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQczAxd1ZxbnMzbGF3UjVzUy10X2xDR3dVSW1Ea2R5XzQxZ3F4OUdjSy1pMGRlemZ3cWVxSmN4cm0zQkd5R0Nxb1BSamxQc0hsX1h4UGpiNTRQcDRpWXBzUUFtLVpuTThQWjFrU2Z6d3dFUmNOSV9veEJ4MmlCYTRXazZvUE5NMkZYZXNfbW5pUHZMa1c3XzlKSjY3eUlLX2RTRndac0U4MG9ueDA?oc=5",
+      "source": "Diario de Cuiabá",
+      "categoria": "Agro",
+      "date": "2026-11-29T00:00:00-03:00"
+    },
+    {
+      "title": "MT conclui plantio de 13 milhões de hectares de soja - Diario de Cuiabá",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTNjbG1LeTc1MTY1VTNIa1V0T0Q0ZDhmeTFSVGlrVXhXQnA3b1drR0lZUklpNksteUNjcTZNSVVqaEc0VllBaW5ZRFhud0Fva2RxYTVPOTNmTmp2N0JZaVV3SUJTQXBFdjNFRUtqd3NoSE1leGRycUpzemkwZWtEVFg4eUdnUDJRUi10eFZ0Si1lTzhtcTZnYVJ1Q0ttVzJjMmwtSw?oc=5",
+      "source": "Diario de Cuiabá",
+      "categoria": "Agro",
+      "date": "2026-11-29T00:00:00-03:00"
+    },
+    {
+      "title": "3ª Festa do Milho acontece hoje em Euclides da Cunha, com Dinho Santos, Xarles Moral e Mistura do Sucesso - Euclides da Cunha",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZm0wQk84YTZweWxSemt3MkNJQU9ScHh6NUU1NmpMc01LVnBsQWRaTWFwcFdqQ21ZZVFQLXlaTHBsU2U1OGVEXzVyN2dxZGQ1dHdBdkFiYUxVRlFvWUhsWUpFQjNJTkRGRnpfQTJsX0YzWTdQeG5zY2lWOUoybEYxWXRtSDBvWEp4dHZYTFoyWEVLdnlOT3Y4T01TX3NpQkFlN1hwQXAxN21IWnk1YnpQT0tTT1YzTHJJYnFtV25YWFdSV3FpOWNCT293UHhDSjI5WG9PYkFkMDFtRzZ6eVZaSw?oc=5",
+      "source": "Euclides da Cunha",
+      "categoria": "Agro",
+      "date": "2026-11-28T21:23:46-03:00"
+    },
+    {
+      "title": "Instalação de painéis solares no telhado: o armazenamento em baterias é necessário? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQlJQTG5JN29zX3dOamRHZG5tVHVzV2lScHpOcTh2amFKQVFjZS12SmJ4VzZWNElVM0FDaGJxcWJrek05Ykc1NW00RFNlREU0RE12bndURkd3Qm1IbzRUREhubVlOT3JZMXFIWDNEc1dpZ3ZIU2w2V2tQN2l1QmVBVVF3?oc=5",
+      "source": "Vietnam.vn",
+      "categoria": "Energia",
+      "date": "2026-11-28T21:22:38-03:00"
+    },
+    {
+      "title": "Amarelecimento da soja exige atenção para a identificação - AgroRevenda",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnh3ZmY2UUZzOERBVXZNaWMtTG9nVWN2bVpiWTY3YUhxaGN3ZVdKS044QmxCbXhDdGlETi01RWROWHhxbG5tNTgzUmh3OHlsbmxxVUx3dWpfWExUSnFZTmpQUXpCMHdOZW50NGh2c2c4OU9KemY5WWJJdVBzQ1RnN1c5UlBDOXh6TG1KUmtuemZVWWt3a0EyXzdWQVNXMi11STBHd1o0NGFXT0hvRzVn?oc=5",
+      "source": "AgroRevenda",
+      "categoria": "Agro",
+      "date": "2026-11-28T21:10:25-03:00"
+    },
+    {
+      "title": "Soja avança no Brasil, mas excesso de chuva ameaça lavouras no Sul - Dinheiro Rural",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlFUYkcwWDJUYmRJX1ZGckRSQzB3Ry0zMFJ2R2lOSm95NVpMMUJ4RzJCNUZ0YmcwNkphcjBlZ3RmcVhzM2pDZWlFQWhWZkJuRll2aDFVRnNYcGVUNFlWX3pvTHVpUVJVQlhHZlhCUjRyZDdkUWpKMkZlQ2psMGEyVlBSd1cwa0xQQU9ZZVpSaV95S0hFaTVxbEp3?oc=5",
+      "source": "Dinheiro Rural",
+      "categoria": "Agro",
+      "date": "2026-11-28T20:52:40-03:00"
+    },
+    {
+      "title": "Temporais causaram perdas em lavouras de soja, milho e trigo no RS - Agora RS",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0Vqc3VBNkdBa2cyWXRkeXlGUFVtOGFYUTc0QWsxTUZnXzJQRVJnVk8zZ1ZSRXV5ekVpNENqd3VvYWJNWE90NVl5aTQwR0NPSlo3NjkxN3p5U3U4S0dhcm5EWHFSVk16djNtY1lKQklGeDl2MW94dTA1YUNVV25xbGtYejl6alQ1ZEtBeUcwRDdoZTFyYW5Mc1V6bDRMWG8?oc=5",
+      "source": "Agora RS",
+      "categoria": "Agro",
+      "date": "2026-11-28T18:39:16-03:00"
+    },
+    {
+      "title": "Hilux SW4 furtada em Umuarama é encontrada escondida em plantação de soja em Mariluz - OBemdito",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkhqYlJISEtoWHppOWtKVUtVM1owU25mWFpOVThlVFdxT0ZoZXhESmtUZmVkSm5PZmM5RHNuOW1lNl9jdEdmUnlFOHA2cEdUMjZ5Z1h6SEE5RmR4Y1F4eUpXSENTMF9tRWkwNjFOOW14YjBqNHRndHJZTElCYm5NQTBkcnA4eGxxVlpWcHFsQkEza0V3WDAwV3U3Tk83RGZJbmRUQnJEV2t0bnBFemZyNjBFb2tqVzczdlNSd2QwYkzSAcYBQVVfeXFMUGtyb1MxVTdBYkQ2LTFDWWNfblhXeUg2bjNsRVJNNGJTcDl2Tlhja1lZOHpSREdWWGhRV3dMWEhzRGNxbGhGNGlYUloyS0RJZ3FDQWVEeXI4T3lBZkNpTk13TW1HZzVEc1pMU1AwQUN0MWRoNWtvLXpSVUktR1ZpTWJKX0lka1lvRWZ3NmFQbGQwenpWMmVJSUNfNHI1NloyaEgyaHFITmtFaDhpbUtDeTRwanR6RFB3N01Tek9xWnpIbkdvc0lB?oc=5",
+      "source": "OBemdito",
+      "categoria": "Agro",
+      "date": "2026-11-28T18:08:00-03:00"
+    },
+    {
+      "title": "Energia solar evita emissão de 73 toneladas de CO₂ em comunidade indígena do AM - Diário da Capital",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2p6TFBWZXdZb1NZMEZWNjFJbEpIdTlXLWFyX0NFZ2RLLTdmS1JuSWdreHZaZm1sd0VRbTUtdVBsTGNVeEdZN1pvNWlHV1dRZXpfbE5RZ3pBV0lLWW42NmV6cGM1ZElBMEdqeGJCN1M4V2diVU5IM1o0Zkp1UGNEeUFGdGVNWWF3Zlg4VDVxR2d5UmpEenZQOXlZWlN2OU55MFhmVk9RNmdJN2FHTjkzeDMyT0tGLVR0NVN3VzlFVWMwOUk?oc=5",
+      "source": "Diário da Capital",
+      "categoria": "Energia",
+      "date": "2026-11-28T18:04:16-03:00"
+    },
+    {
       "title": "Ibama embarga cerca de mil hectares de soja transgênica cultivada no interior de terra indígena em Mato Grosso do Sul - Governo Federal",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQazFfeUV5ekszNDRRYi1jYjM0ZnMyMUJJMk9HQk52Qmhic0hZd2NpTG1XdG1pR1ZxaXJRWWNxLU01dDRUd0UxMDZGUUROZWZJVWpmRlJzNlByX0N6UnZWN1RlaW5peGs5T3ZrdXpyODJXVGtaZ0FmMGljR25pTjVWeHF2MjdxWHg1Mm9Ndkh5X0pYWUNDbzUxaVRDRklNR1NDTXdPQjNsNHo0VFVmNVdicTMtT1ktdFctYXQ3ZEoySXRNd29nTDQyZnZXUFNjMDFmR3hFSzlUZGJSYUYtbmpweEsyYmd2N1dNTXRKNl9PU1g3TE91MnEyRjBXdWtzaHZl?oc=5",
       "source": "Governo Federal",
       "categoria": "Agro",
-      "date": "2026-11-28T17:00:03-03:00"
+      "date": "2026-11-28T17:00:00-03:00"
+    },
+    {
+      "title": "Etanol de milho abre uma nova frente de carga para a ferrovia em MT - Diario de Cuiabá",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnRyS05ySDBhc3lPdENmdWdtMEdDM041TWdnck1RVzZWbDhibkwzZjNqWGVVZWZ5YjVhNUgtd0NSell3MDRwVUZIdHBza0VBdUxEWWZSaFo1cjJHOFY5cnNMLXN2ODhBN21NTmdtVjRTRmJtczhrdTF5UXpVZkhmR1ZTZGdzQzB1M2Yyb2NzazV2UndkV04tc2hrQllvNXlPM0xYV19xdzVSeFNnU2FoT2dTcThOZGpTd29Bck1B?oc=5",
+      "source": "Diario de Cuiabá",
+      "categoria": "Agro",
+      "date": "2026-11-28T17:00:00-03:00"
     },
     {
       "title": "Agro bate recorde de ocupação e saldo de vagas formais cai - Agrolink",
@@ -643,46 +734,11 @@
       "date": "2026-11-28T16:49:00-03:00"
     },
     {
-      "title": "Morretes tem dois premiados no Prêmio Orgulho da Terra do agronegócio paranaense - Correio do Litoral",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOVhfTG5KTy11LTNRTDF5N1dhZGVJbXdwTEtmVmIyRXE3bkRUU3k4eTFaeW5aRlh2YXNmWUt2U2FfVHZ5eG8wOFFiVVV6UHVYMjh2ZlZLUWUtTVFHQmpBTUU3cVdaanhIcTFaelByNUkxUzFwdHZFU2ZMaHFBUXRoZGw3NjNWVkVURnFfZTgyV09QV2VGVHNhU3djQTgxQkR2VHRDMFNSOTBkd29SZnV4cDFKbTlWdzdlaE83cw?oc=5",
-      "source": "Correio do Litoral",
-      "categoria": "Agro",
-      "date": "2026-11-28T16:10:39-03:00"
-    },
-    {
       "title": "DRAMA QUEEN 💅 | Sinceramente, ninguém aguenta mais esse tal de dólar subindo e descendo. A mona se afeta por tudo. A gente te explica porque isso acontece com a maior diva das divas, Regina George. Isso é tão barro!⁣ ⁣ ➡️Guia do Adulto Premium - Instagram",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDY3liMHR4aHNuS1EzUU1MM21oWEVKV1dDXy1pMmVKWkd0NDA0em9PVG95SkJWR2FldEFBT1E1b0tsWS1iRGtrWHNDTnZ6TWJGVm1ROV9n?oc=5",
       "source": "Instagram",
       "categoria": "Economia",
       "date": "2026-11-28T16:02:51-03:00"
-    },
-    {
-      "title": "Rial iraniano cai para perto de 3 milhões por dólar sob pressão de sanções - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGdycFJFNU5rMVh0ekEySUI3V09EYmZsNGdvOXZiOWxWOHpWYlZmMWMyX1dHZjAwVERwekxON21qSm9tME5YcnpfUnlRZjhJX2hsVkpaNmduZDNNMGMtNkFxcjVuLXF5c2FSZzFHcUNZME5iZmJfOWpCTGV3MWN6dU9sMVUtNjJubHlweFhyWGRwZ3dGLVljMzRGLWp6YXpKQ1E3NHVlRndKUzdmRmM4ZGYxNUp3dnBsc2dreEVFZ0o?oc=5",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "categoria": "Economia",
-      "date": "2026-11-28T15:47:00-03:00"
-    },
-    {
-      "title": "Campanha arrecada sementes para replantio de lavouras atingidas em Tupanciretã - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPampfbGZHNEdvNVBVRUpvTTZMeC1kZzRrOE9PdWZGc1AzQ09rZko1VTdhUHZGUTMtYjNqUk0zYkl6N3R4YjNmdFNkYVVuZ2lqbDNIeW9LT1N1b1RSbG1XS2huRzc0UVl3LXlEYWxxcHBaRHQ2b3MzSlM4cExsbzBacG1ORF9BLUZKN19tSzJseFdud3FWdnhmXzk4bEItWnRWaFp3UHIxUTFObU9sc1MzaU1UOHpYMjI5bFhTS25n?oc=5",
-      "source": "Canal Rural",
-      "categoria": "Agro",
-      "date": "2026-11-28T15:43:36-03:00"
-    },
-    {
-      "title": "Moeda do Irã bate mínima histórica, a 3 milhões por dólar - TV Sim Brasil",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGF1elB5bVlEUkEzdHZGNktYWVk3NVNHTTNRSGkxRFdUbVNRRkk3SUh2NFE3MUhqUjQxUkxkdlZzdGw5WGJ0LVpFdkZCV3VBcG9lQ0J3RDZteVY4eTFsNHZDZ252Z1BXc2J0bGVOTVNPNS1Jd1JGVEpvUnBUT3h2QTFoMDNDRnMyVGRsT3hqeWVfMUVfOElOZjBMZFVhUi1kakdXd2lnT0pIRzFBemc?oc=5",
-      "source": "TV Sim Brasil",
-      "categoria": "Economia",
-      "date": "2026-11-28T15:42:27-03:00"
-    },
-    {
-      "title": "3ª Festa do Milho acontece hoje em Euclides da Cunha, com Dinho Santos, Xarles Moral e Mistura do Sucesso - euclidesdacunha.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRmI5YTZFQkJhNlZqRHVxeVUtUnN3OEhQZzNzeU1rYkRWNkxOd3BEUnE5VE9Cd1AwVlU0cDBQbHZsQjMzZXM5ZWttZjFza1BqNzJ6dnZYUkJDSTEtbDJxYnJEVU9faTk0UnB0S2xRU3M0bjg5REpzM05jcERNRWxlaVNVRjBHNUxkcG41YlF2VHA0YWp3b202eml2U0tDV2NKVnJuNF9Pd0lrd2t6aTlfTXBKLUF5QkZWRXYzX0RydVVqTmw0R29jQ0pFbmRFWUx3WUFMMzRxTFdpblk?oc=5",
-      "source": "euclidesdacunha.com",
-      "categoria": "Agro",
-      "date": "2026-11-28T15:41:34-03:00"
     },
     {
       "title": "Aditivo rende 13,2 sacas a mais de soja por hectare em teste - Agrolink",
@@ -697,65 +753,11 @@
       "source": "Canal Rural",
       "categoria": "Agro",
       "date": "2026-11-28T15:01:00-03:00"
-    },
-    {
-      "title": "Algodão oferece margem mais atrativa que o milho na safra 2026/27 em Mato Grosso - Midia Jur",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWpOVGI4QlM4U01ZTU9vMjA5dmFfbjdUQWpyUTVFTlZiNEhDbEhvSnl0Uzg2YzhqN3ZvZU5idXdxbEJoeVEtTkVydUZoTGxfU1ViZzJpLVdsYkxDdU1kZndyem5NRTJ3RnFVaW9aMzRCTlRwckJXb1lzRll3Zzc2Mng4MzdJSTlIajlZeUtFSUJYZGd2cTRobmpuUGp6OG9NUFdtLUVuMmsydDF0MHVCWUtibFJwejVVenFGSVBnN3E4RTVY?oc=5",
-      "source": "Midia Jur",
-      "categoria": "Agro",
-      "date": "2026-11-28T14:55:00-03:00"
-    },
-    {
-      "title": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica - G1",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRXZHTVRUZHptWHViQnVBNjJiVU5LSk8xcDU2akliQkpwYkVuSExNZ3ozUUlBbHNhVGhhbi1VdHhvWXFhcUd0ZTZzOVdpWVhDaGtWemlZOUdVc3g4T25nYzJfS1lEclNESUtCTjlGTnNxNzhQakpYaFhyRlN5a3JQUE1Tc0hfTW0yOHFPOTNZdnJSLXFrdVdFanpRc0dLSFNjbHlDT1gydjZmelNHcEJ6UjRfR2ZlNkVvdmxYUDNGLVIzMFBJQndfOE10c1AwQWJJTnpUOTZkUzZlbFlYaGJLX2JORUxLdVpXUUdibNIB-wFBVV95cUxPV1ZlU1YtanBoMWNUX3hXUnV3Vko2WmpnemU2WlItMndOMUVxYzR5Q1U0M3B5dXNqcm1SclJtSkd2NElib3ZPSTlXX2RzRVpHM0lSbHhhV2RGUzhENmYxd1VOZ05WMWk4SWxid3Jmckt6WkROV2dwVDdZNFlnM3k0X1RDNVJBc2pYMXRsTVBCV0M2NTA2YjBZS3NaNFZScDRTbU9rdWFrRmJLR20tUE0zNE5rcG9NSXF2Zm8tM0dvbjBPWWlOMmVYeXJEN205Sm9leW5oeGxmdFRWZ2hsbHZDOTQwdy1ROV90ZUFmZjZkUndKS0lpa2ZsOUw1NA?oc=5",
-      "source": "G1",
-      "categoria": "Economia",
-      "date": "2026-11-28T14:46:23-03:00"
-    },
-    {
-      "title": "Dólar despenca e bolsa dispara na semana - G1",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN29LN1Y2RVNFTFNrUWtrWGhXXzFBa09MNkFqMEFaREQ2RWVfUUJZdEx4QUJMSEZlRlpQVkY1SGpzV2VuYUlxRlUzR1V6aXBzWEVITVVqSnJVaDV5Ujk2N3dnNjZfLXo3Sy1qTW9qSjZsMGhpRVY3QW5mQXoxclJlMnFlMVRmdTZhN0oyMllaUGFucDJmNGgteDFmbnJ5RWV1eDdnMFVLejd1ZDc0Mk91RVhoTkZrdm1makxWQTY0ODXSAc8BQVVfeXFMUDFPUUhkWkstR0FpLU5iLWpMWDFVMHpuS1NyM0lIUjVGcmtrNFRZTkh1aE1TUnY3YnpGWGM1STlROFBSMUlQa0w1RldzeUdtREFBVmwtZzdCZ3dEYXBZSEMySGlRbXVwQmd6QWNXSDM1Wk5WQ1cyTkM2QVNmSUE3Vl9BVnp1UFc2TUdoaVNxaEZPQ2lPV05wOTBtYjZzWHZEZ1A3R1B6M21hU1gzV1phUFJ3aW1CdGJoZlNwQktWbGFWb2JTZ185SG15MDV6UnpF?oc=5",
-      "source": "G1",
-      "categoria": "Economia",
-      "date": "2026-11-28T14:33:57-03:00"
-    },
-    {
-      "title": "Uso de coprodutos do etanol de milho na pecuária será debatido em Campo Grande - Campo Grande News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLWtHMXFnRDNSeDFsWFZBMWRQdUtJVV9VWTFybEZjcmMyZzhpX2pFejNPcGU1RGxHWnVseXVfdENoOE9YN1lzVUtiT1d5ektHYlk2U3dGaFd5YUtJdXBqX0ItODlvNlZCZjNYZFdXT25QRFE5WFIyTnJzbXdwYVZ1Zmc1X2ttbHRWZ0xlRUU0dHh3Y1ZEb3Ywb09WdlBfVl9HaGdseUkzRF9UWG5rZHdPZW9YN2pQN3IySXczLXdrQXk1QQ?oc=5",
-      "source": "Campo Grande News",
-      "categoria": "Agro",
-      "date": "2026-11-28T14:31:00-03:00"
-    },
-    {
-      "title": "Preço da soja brasileira perde força com dólar e contraria alta em Chicago - Economic News Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pTzFwbURSVllvWEJUQ2hkbEcyUzlkajdaOElYSFJrVzhaR2hnS1pqNE81WkVvNE54WWx0blU4c3hyTWp6cXRKbjQwNUdaOXoycGdQUmpldDV3RUJyQ1o2YldKZUVVOURST1F0TVV6WXFGdVdnc1VkRzFR?oc=5",
-      "source": "Economic News Brasil",
-      "categoria": "Agro",
-      "date": "2026-11-28T14:25:00-03:00"
-    },
-    {
-      "title": "Como a soja pode perder 26,5 sacas por hectare - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEFaSzRBUENHdGVnUTMyTVcwUFY5WnY3eGRXVTVTdldKZ3VNY3VEMTFMY0MtMFJTU0E5X0w3ellfeUc5bEd4b2lFWGJXa3BsSjRDdHpscHk0dEV0ekdrTjFpY3pBZU1EZUFPYzNpT1RZZGxjZzBacVpEbjZIcGFyVU9HeExKWGk3RnRPQXBPSmYtdGthcWJIMVlnMA?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-11-28T14:14:00-03:00"
-    },
-    {
-      "title": "Obra de energia solar revela fortaleza de 5 mil anos e esqueleto enterrado com adaga romana nas costas - Revista Oeste",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOa2QybW9WTUpIWDhvS1NQNHlva0N6V21yamlaUDJ0a2FlVk5Sa1VXRjZ6a0gxLWY1Q2xDX0hXSXU0TXk1MjF2SzdpWDZTZGliSUdBa0FteVQ5OGpfUmhsbEo4a2M1VmZzNFMxWmctY0QtTDFLTDNNYm8wNXZBaU45U1kzR3hTQzFuWFY4VUZ2UEViR092b0R5Y2t0dVdyTDZjNTdKcE92NFNicG8yazZuRGlnMnFtSWhvMTdRNjdyQTYxNWItVnZQYU12aUhhdzk3VzVUZVdBR2ZwRnV3Y2RwemZHTmg?oc=5",
-      "source": "Revista Oeste",
-      "categoria": "Energia",
-      "date": "2026-11-28T14:08:02-03:00"
-    },
-    {
-      "title": "Por cerca de R$ 1 mil e usando apenas energia solar: estudante brasileiro cria máquina que trata água para 50 pessoas e vence prêmio mundial - Terra",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMGg1dDB1S1pmdVF0NjluaHJVZHNOdTFlZlVDS09vV24tN1FsTngzZW9MbDNXVVV6dHpHcVRpUjd5eGxLTE9HcW8tUDF3Uy1pdUg3d3d4dUhsNzVmY3dxYWUzSzVKTGtwYkRveVVUWE5TalEwQ2NvTzhManBsQXpQTndnSG1wZUhxZzFtbHloNlpJZ0hzd2NnczhId3BjX2loODh0TTN1WFBZSnI5NXRJRTZKSnFxV1U4RjVmcXFFaGNzTkVlcTNwX0pwZXBsaThITTVHVG5lRV9JWmdOVko4alJXeEJMc25ydTZkRTM0NDJGaXR1cGJIQncxb09sN015bC1IQ3NqMXMwUkdkZ3VqYXJVclRBYjVMMlVpRUhwS3R5WnZwV3JpZW1qTk1Hb1FIQWo4Y3FncmNwRVlZSy0ycFpxNWc?oc=5",
-      "source": "Terra",
-      "categoria": "Energia",
-      "date": "2026-11-28T14:08:00-03:00"
     }
   ],
   "errors": [
-    "boi_gordo: sem fonte automatica"
+    "boi_gordo: sem fonte automatica",
+    "diesel_go: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/qus/ultimas-4-semanas-diesel-gnv.csv (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=10)\"))",
+    "diesel_to: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /anp/pt-br/centrais-de-conteudo/dados-abertos/arquivos/shpc/qus/ultimas-4-semanas-diesel-gnv.csv (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=10)\"))"
   ]
 }
