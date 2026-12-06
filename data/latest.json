@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:33:27.243556+00:00",
+  "generated_at": "2026-12-06T07:39:06.157945+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -43,7 +43,7 @@
       "source": "BCB SGS 432",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
       "value": 13.75,
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
@@ -67,7 +67,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json",
       "value": 13.65,
       "as_of": "2026-12-03",
-      "idade_dias": 2,
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": 0.0,
@@ -90,7 +90,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json",
       "value": 0.14,
       "as_of": "2026-10-01",
-      "idade_dias": 65,
+      "idade_dias": 66,
       "fonte_velha": true,
       "changes": {
         "day": null,
@@ -114,7 +114,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
       "value": 5.6934,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 1.55,
@@ -137,7 +137,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados?formato=json",
       "value": 6.1728,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 1.7,
@@ -160,7 +160,7 @@
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
       "value": 1258.0,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -0.32,
@@ -198,16 +198,16 @@
       "frequency": "daily",
       "source": "Yahoo Finance ZC=F",
       "source_url": "https://finance.yahoo.com/quote/ZC=F",
-      "value": 444.5,
+      "value": 460.25,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
-        "day": -1.22,
+        "day": 2.28,
         "week": null,
-        "month": 0.06,
-        "quarter": -13.18,
-        "year": 1.54
+        "month": 3.6,
+        "quarter": -10.11,
+        "year": 5.14
       },
       "stale": false,
       "manual": false,
@@ -215,14 +215,14 @@
       "alt_brl": {
         "label": "R$/saca (60kg)",
         "unit": "R$/sc",
-        "value": 59.78,
+        "value": 61.9,
         "as_of": "2026-12-04",
         "changes": {
-          "day": 0.32,
+          "day": 3.88,
           "week": null,
-          "month": 4.0,
-          "quarter": -3.55,
-          "year": 9.19
+          "month": 7.69,
+          "quarter": -0.13,
+          "year": 13.06
         },
         "history_key": "milho_brl",
         "usd_as_of": "2026-12-04",
@@ -238,16 +238,16 @@
       "frequency": "daily",
       "source": "Yahoo Finance KC=F",
       "source_url": "https://finance.yahoo.com/quote/KC=F",
-      "value": 271.95,
+      "value": 275.0,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
-        "day": -1.23,
+        "day": -0.13,
         "week": null,
-        "month": -2.79,
-        "quarter": -16.13,
-        "year": -33.98
+        "month": -1.7,
+        "quarter": -15.19,
+        "year": -33.24
       },
       "stale": false,
       "manual": false,
@@ -255,14 +255,14 @@
       "alt_brl": {
         "label": "R$/saca (60kg)",
         "unit": "R$/sc",
-        "value": 2048.08,
+        "value": 2071.05,
         "as_of": "2026-12-04",
         "changes": {
-          "day": 0.3,
+          "day": 1.42,
           "week": null,
-          "month": 1.04,
-          "quarter": -6.83,
-          "year": -29.02
+          "month": 2.17,
+          "quarter": -5.79,
+          "year": -28.22
         },
         "history_key": "cafe_brl",
         "usd_as_of": "2026-12-04",
@@ -278,16 +278,16 @@
       "frequency": "daily",
       "source": "Yahoo Finance SB=F",
       "source_url": "https://finance.yahoo.com/quote/SB=F",
-      "value": 18.08,
+      "value": 18.04,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
-        "day": -0.39,
+        "day": -0.61,
         "week": null,
-        "month": -2.11,
-        "quarter": 0.06,
-        "year": 21.51
+        "month": -2.33,
+        "quarter": -0.17,
+        "year": 21.24
       },
       "stale": false,
       "manual": false,
@@ -303,7 +303,7 @@
       "source_url": "https://finance.yahoo.com/quote/CT=F",
       "value": 87.1,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 0.68,
@@ -349,7 +349,7 @@
       "source_url": "https://dados.ons.org.br/dataset/cmo-semanal",
       "value": 8.48,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 6.497,
-      "as_of": "2026-12-05",
+      "value": 5.739,
+      "as_of": "2026-12-06",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 4.93,
+        "day": -13.84,
         "week": null,
-        "month": -10.11,
-        "quarter": 36.29,
-        "year": 18.13
+        "month": -13.8,
+        "quarter": -3.04,
+        "year": 23.63
       },
       "stale": false,
       "manual": false,
@@ -395,7 +395,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 6.99,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -418,7 +418,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 7.39,
       "as_of": "2026-12-04",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 154.5,
-      "as_of": "2026-12-05",
+      "value": 159.9,
+      "as_of": "2026-12-06",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 1.85,
+        "day": 3.83,
         "week": null,
-        "month": 135.88,
-        "quarter": 753.59,
-        "year": 194.85
+        "month": 145.25,
+        "quarter": 783.43,
+        "year": 182.01
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 30.7,
-        "acum_15": 81.8,
-        "acum_30": 154.5,
-        "prev_7": 53.7,
-        "normal_30": 114.3,
-        "pct_normal": 135,
+        "acum_7": 36.0,
+        "acum_15": 82.9,
+        "acum_30": 159.9,
+        "prev_7": 52.7,
+        "normal_30": 116.9,
+        "pct_normal": 137,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,27 +471,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 145.5,
-      "as_of": "2026-12-05",
+      "value": 147.8,
+      "as_of": "2026-12-06",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 0.48,
+        "day": 1.3,
         "week": null,
-        "month": 94.78,
-        "quarter": 741.04,
-        "year": -14.81
+        "month": 94.99,
+        "quarter": 707.65,
+        "year": -27.16
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 23.3,
-        "acum_15": 69.6,
-        "acum_30": 145.5,
-        "prev_7": 19.5,
-        "normal_30": 201.3,
-        "pct_normal": 72,
+        "acum_7": 25.7,
+        "acum_15": 56.4,
+        "acum_30": 147.8,
+        "prev_7": 28.6,
+        "normal_30": 207.5,
+        "pct_normal": 71,
         "cidade": "Palmas-TO"
       }
     }
@@ -524,12 +524,12 @@
         {
           "nome": "Soja (futuro)",
           "as_of": "2026-12-04",
-          "idade_dias": 1
+          "idade_dias": 2
         },
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-12-04",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-11",
@@ -560,14 +560,14 @@
       "insumos": [
         {
           "nome": "Selic (meta)",
-          "as_of": "2026-12-05",
+          "as_of": "2026-12-06",
           "idade_dias": 0
         }
       ],
       "ativo_desde": "2026-03-19",
       "freq_ano": {
         "pct": 72,
-        "dias": 262,
+        "dias": 263,
         "total": 366
       },
       "oscilacoes_ano": 1,
@@ -600,7 +600,7 @@
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-12-04",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-03",
@@ -629,11 +629,53 @@
   ],
   "news": [
     {
-      "title": "Milho e sorgo do futuro têm de ser baixo carbono. E a Embrapa quer traçar o caminho - Enfoque MS",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2lhSVUxdFpBWVlrWFMxaVVkUnF4QW5rMFZXcFp6ZEV0ZXV3OUdTZjFIYmJ4bUFKR0dQX09GNS0xQ1BQeDhkS2tMc1JwLTVzOFVoMWZHRnN6SHRHaFhiYzdxVC1QSnZVSVVvcHg3LUFiMzBNdkNMVU1OSnc4cHJjeUFpRGNabFZlVGYzQzFPYWZSVTN4ODgtX3B0eTM1cXVkYmNDSkFRSjA4SnhfOWk3eWVR?oc=5",
-      "source": "Enfoque MS",
+      "title": "Itália: idosos em Milão aquecem casas com resíduos de arroz e energia solar - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXpOVGNwNmRhSUhBSXZMNmZPaENzcGVYeE5lODhiZE5jLVZuVUFhNjU3X1VxYnU4eTFJODhHNXZvc3RYUmh6UVNuWEEtQ05BdmhxOGM0SnY0YWRDWkYxZkVZVEFsem5wVFo5bDJXb2kyakVZTHFVZlR4Z2plVGFBcDZTYV92WE1tZ2NmbkxGT2t0Z1BPTXl3aUdfb2tiam1jQ2UzTl9OXy0yNzVQYVE?oc=5",
+      "source": "Euronews.com",
+      "categoria": "Energia",
+      "date": "2026-12-06T03:02:38-03:00"
+    },
+    {
+      "title": "Dia da Consciência Negra reforça luta por igualdade e valorização da cultura - capitalnews.com.br",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNUhFa3gxUGFRSFl4UjNxZmM0X0pYdFI4SjJxcFh5TlRKTFh6T0ZQYV92ekU1QmtxN216Wk5kLUpkbGFVTmJvX1NzY2NkS3hnRzRlSC1VZXRPQzZqSFlnU2x6Yy1BTVprLTIwZHg1OFQ1QjdiYTVPZDN3VWhPeDIwSmpxTkdFbDRQNzNhMHRZSXhfbWxiUWlNODRIZXlKSk02NmZ0SU5xcnRSZGFmOVNnTWlydHRPYVpBeE5CNWhDWXA0MUk2QUZkdHZubk1iNWE0ZTVuYzhnZGQycVZfSHJMUnpn?oc=5",
+      "source": "capitalnews.com.br",
       "categoria": "Agro",
-      "date": "2026-12-05T16:33:26-03:00"
+      "date": "2026-12-06T01:41:43-03:00"
+    },
+    {
+      "title": "Ator Samuel L. Jackson vai à CCXP e distribui notas de dólar com o seu rosto - Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFh0S0hGbFNLRk10Vk1yYllDZ00wQ3NBU01faXRKcDNCMWlDY0RCa1ZsbmZmVHZqdE9yd3BZaW5xWEFoTHBoWHRmcThhMmxhU1c3T1pqQ2V6dkozdzBmc1hJSElMT3R4X2tZNGlYUGN6ZkZ3T0lVVmk2SEF0ZGtYMzRNSzQzN2JtMk1LU1FJb2V4a1B2UkFpcHJSbjNiX3F5VThpS0s5MEhVazBMRjlZQ0FIUjRMWTNOTzhqdUJhTlROQkZ1bmJMYQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "categoria": "Economia",
+      "date": "2026-12-05T22:35:00-03:00"
+    },
+    {
+      "title": "Produção de soja deve crescer no TO, mas produtores enfrentam preocupação com o clima - G1",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUldHMEVFYU9iQ3B1cExfR0JmcmVQRDVrUko5QVRHV1AxUlhWY0FNLUUyNWM4SExWcUJ6dGd3eEg1WkNrQTkyNnJNdXNSZnF2NUpCbTg5S0JWTHljd20tTkF4QVRndXNJbENwVnRjNzVRa2FRaGtYb2FSYld4UmV1M19mbldHeHZZQTJPV2FnTHBLYWp6d3UyTGdtZkdMaWNZY0ZQakZWZFFBaTFMT2FpaWRiNEpBNUFLaFdiZU1sVmFsWHhySkZSUlRpeEtBeHlDSWhRTW5ERU9JamY2ZDV3M0RSZ1lnckQ5UE9jTHU1UGRpOXfSAYICQVVfeXFMTm9zZDlGNFpFQzBhVlRHZFR1dURXQVdtWGhYdV9tX0ZhTFd4X2xnSmQyUjNLVzdLRDFxWlpxSkhyam93TlV2UThoMW1oTmRaNVhMT19VdWdZdWg0RlRGQ0Z5TzBVV3g1Z0F5bWRYdmVfX0ZrbkFEc1lRN2pQLVlZZFFfNDZRM2dKdXE4bVROUFV6RUpFYTUzMnJHanpVWnNQNVpFUy1ZQ1pMMjloc2IwSWZtUFVnNV9TRFQzUFRMSEZSSFUyLVZyaWJqYlRjYU1rcjEzWk1lekJIRmpZWmMxMTFyNzhBNzkxZDEyaEpSVXlGSTllMjF4M3FveFpPaTNuLXNn?oc=5",
+      "source": "G1",
+      "categoria": "Agro",
+      "date": "2026-12-05T21:08:21-03:00"
+    },
+    {
+      "title": "El Niño aumenta risco de perdas no agronegócio e ameaça safra de 2027 - Tribuna do Planalto",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmo5b3NzZHp2bGdxU003STRVdzN2VWpSRFlLRVdZOFY3SGFtVmJ6THlRekNSbmFjVHYzbVk0M004Z3hRYUo4UW5NcTA3bkpTeDZuREZhQUptQk0ybGNzNnpRb3ppUlZ3UVNDS3ZseHBVVkt6NXlfY1dKcnhVaGU1TTNoME1lWi1HTVE3eFJTSUNDTHZDMWVXbGx0OTJrUE90aHpwTE1B?oc=5",
+      "source": "Tribuna do Planalto",
+      "categoria": "Agro",
+      "date": "2026-12-05T20:24:00-03:00"
+    },
+    {
+      "title": "Volatilidade nos preços reduz ritmo de comercialização da soja no Brasil; como ficou o mercado no início de dezembro? - Canal Rural",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUE1PWFBXcDZHaU42WkxPRkFFZ01Na1NCUFdTMUM1T0c5WEZTOTZoc2wxdFczUnA1VnFyOHpiNVpEM0pSTS1PZEUtY1BQZVFWc1NOZ28xSHZYSG1KY2JPQ2k1ZnYtWlB0cDYwWWNNQ2FnX19VSmttYlFHRWQxMVo2c0VJamVkeVl0X3A2ZVZnaEdWbFZjUG8zZUo5RTVzcGRxTEhGY0lmT0FQZzhRanVxSE5yUjVxdnRLUVN6cUk0ZnZzekhaM1B2cGZQaVpzUzlpck1uN3FmUDl3RmJRclFpQ3lxdmtmdzZiOGF3?oc=5",
+      "source": "Canal Rural",
+      "categoria": "Agro",
+      "date": "2026-12-05T19:06:02-03:00"
+    },
+    {
+      "title": "Corrida por data centers de IA ajuda a explicar alta do dólar no Brasil - TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2tCSlhDa21lLWZWWHVXTEk3SEp0NVM0RUdsT2pXVFE2OFRDUXR1S1Q2OVgyNnFvejFMUEt3YW1IVmctLWV2aFlGQVd6UXFOMFJHbXo4MnNfWUNmTE00azhqOW5ya2l1dmU0TVdrejg4WldKak5FMjZfRG1jeDlJMVFjbm5OQXptY1J1LUNiVzJaRG80cVM4eUVpRTYyWU1ZOTdScnpobkZucG10X3Jmeg?oc=5",
+      "source": "TV Sim Brasil",
+      "categoria": "Economia",
+      "date": "2026-12-05T17:40:43-03:00"
     },
     {
       "title": "Dólar e inteligência artificial: a disputa por capital - Jornal Contábil",
@@ -643,18 +685,18 @@
       "date": "2026-12-05T16:09:00-03:00"
     },
     {
-      "title": "El Niño aumenta os riscos e preocupa o agronegócio brasileiro em 2027 - BNews SP",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTk02M0l1eXFUbzVXbFhGc0Zia1VGTEU2WGNvY1dwVGw2azREa1RLWExoTUQ2cVF4THBUQ3otdUxYd0dnWnp6bkxnVkpYb0FDXzBWZEFkakR1R25zWnNrcVc3enZRQ0RyUFVkLUNta2lXYXhvb1ZHcnItYTJhZi1IOW9YbkctTURUTE40R2V0eFh3Ylo3SjJHVWhHcU10cVFhM0VSaE1DNWdFUTA0Y0xuemxRSEJZQ053ek5aRnlQdnJzM2fSAcgBQVVfeXFMTm03c3pZYzBCR3VnRkYzLTRlUjBvYVRHVmptMl9udm5XLVpkTTIzaFpyTFBHUnJpdTh5a3gwQnF4NzlFbm1rVDhWY3dUVkxaTXV3czlPMzdQTkZQVXNjbVFoZ0pyY2g5b2VPT2ZtbnlUOWN4TE1Xb1dvd3dVM2dhT0N3Y1h3T3pLYXI1MW1YckR2SU95TVVJaE13dHlRR21TUmFRcmNRUmk3VUZLOWlCeDBGZFZqV3J0SmRvWFNfTzhyY0R5R1ZfbHY?oc=5",
-      "source": "BNews SP",
-      "categoria": "Agro",
-      "date": "2026-12-05T16:08:12-03:00"
-    },
-    {
       "title": "Milho avança 45% e sustenta alta das exportações de Mato Grosso com queda de 67% na soja em grão - JBNEWS",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFA3Xy10WFU0ZHoxMktkNlk5Q09aYkNnLU01OFdPR1Vmc2pLVWkwVU5yWl8yTEU1ODNTV0RMdG5SaTAtZVNldkZES0RZbWtyNUNCNkhYdWIwZkZZS0tPNk9tWGRwdUYzTUhzb0lrMmZMNEN1cndHX3FQa2FsNWdLX0hkY3RDUng4cUxHdWxEV1NHdm1CN2wtVmZGSjZ2a2JCUkwxckllbWNydFROVGJDRF9QNmhFVnBG?oc=5",
       "source": "JBNEWS",
       "categoria": "Agro",
-      "date": "2026-12-05T15:45:15-03:00"
+      "date": "2026-12-05T15:45:09-03:00"
+    },
+    {
+      "title": "Região Celeiro deve plantar 243.550 hectares de soja na safra 2026/2027 - Sistema Província de Comunicação",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXhBdVhaMVoxX1lGRmdibUdxVG5zcmpoc2x1aWlwNUxKVTRydWtVX0x4Z1lHWkRsSGMtMnYwRVlMd28zeUluZXJtRFB2dmF4Y2ZQWVh2VVo0eUp3OUkzWlUyUU01bmMtRGR6ck1HNVdXWVo0QTRiOU9vZWpxcF9mWEJ3S2IwRWk4ZTJNMW01S3FrMjk4NS05VHR2YnpKdlh2RXRQUEtFaml2b05sSTJ6aFMybzdzcWlO?oc=5",
+      "source": "Sistema Província de Comunicação",
+      "categoria": "Agro",
+      "date": "2026-12-05T14:46:01-03:00"
     },
     {
       "title": "Blockchain.com liquida dólar 24/7 a institucionais na Ásia - Let's Money",
@@ -685,74 +727,32 @@
       "date": "2026-12-05T11:50:14-03:00"
     },
     {
-      "title": "Pontagrossauros Podcast recebe Nahin Goes para debater o agronegócio em 2027 - Em PG é Assim",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNci1fSXB6NDdjX1E2bUs0b1FHUU5aNUo0Wmdsc2FSazg4S18wS1RHYmt4MjlGYVBMMUZfeldSSHNuektBbW5TM01jNWQ1S3Y5NU9yLWdDSldpZy1DRTVobk1zVVo2NHdUbnR5SVUzWVplM292ZFJOckR1aTFuMjk3ZjIyUzI?oc=5",
-      "source": "Em PG é Assim",
+      "title": "Boi gordo termina a semana estável e oferta deve cair em dezembro por questões fiscais, aponta Scot - WebTV Paracatu",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ29sRVdMUC1PV09lbzQxZjZ4elBjaVJZaFMxeXdKWHBrZXBBN1h4Q1RTbHFLZFIwWW80SHMtUGpobHBwYzdIV2x1bFppYk9GSzFBZG50MnpORlg2Szk5a2NvLURlcUdQdHRiOGZrek85Um9PWDB2Q2FRc1hleFBGUGFjcV96S19EQXVMQTRGNW9nN2dBbkwwNXR6ZDZwVE16b2hodFFieUJPbzZuNXdUWjBLTWFZdDNmMVkyWUhPVFVHU3dHODFvYUl1WDYwY3V5czJHbTE2dw?oc=5",
+      "source": "WebTV Paracatu",
       "categoria": "Agro",
-      "date": "2026-12-05T11:03:10-03:00"
+      "date": "2026-12-05T11:49:42-03:00"
     },
     {
-      "title": "Ibovespa cai 6% em dólar e amarga pior desempenho entre pares globais na semana; Natura tomba 17% e lidera perdas - Seu Dinheiro",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVpBLUVFcjAyRjRIS1M2OEhvenBOVFRLd25qTmU4MElvSTRmeEpDWFA5cWM5TnBjQ3E2VWdUNnQ5UTllNkYtVGZXOExRUjRvZzE0WDRoaUpGTXptc2xnaFlIWld6OU5WcEZ2cFRXTGZ3QXhmZGFWRnRsMTh4eUtTZXhwdFk3QmxockNORDNTU05UVUJSTk4wRTZzaXVjd2E1QVJ6ZktnRkgzRlJjVnY1dU1LMXBvOFk?oc=5",
-      "source": "Seu Dinheiro",
-      "categoria": "Economia",
-      "date": "2026-12-05T10:56:00-03:00"
-    },
-    {
-      "title": "Kinea volta a aplicar juros no Brasil após indicação de Trabuco, com expectativa de Selic menor - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOTFmRUs3TzNEekZsX1RQaU5Ia25TYTJpLXo3TEZNbERxLThlemo1dDVYXzBMTXBWN1p2bW1HQWl0S1g0UDkzaEZxTWpQaDY5bEI5R2NwME9BRDBXcGRZMVVINkJYUGNMSHQ5eHo0ckNyOThuN2xWMWxZNmdZLTF5QzVtSjJaQ1YwRWU0elV0dldab0p4dzZyRlExTHRJakpnQW1JMnl1MTlnalktU2Zub0lBTDhfN0pBU3QzNnlLUU9rX3ByaFJmOHRZUmk0UUhkM2xUNXRaRTlUVVJHUXdGRHpsenBIUTFGckNsNk9BU2Ffc2FiMVE?oc=5",
-      "source": "Estadão",
-      "categoria": "Economia",
-      "date": "2026-12-05T10:47:31-03:00"
-    },
-    {
-      "title": "Soja plantada antes do previsto pode favorecer segunda safra de milho em MT - Midia Jur",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVNEb1VUaXNZLV9yQWg3ZEtBdEUzZ1d3YzlFb2tPRnk5SWRGT3ZVWVZRQVkzVWMybUxrYm9halhiakp5RWdFSm9RejdkbDl1dGstS255SlVxTUdoc2Z4dHBYdUtBNzJMZnNBU3hELWYtbmlZZnh5YjBLMjdDT05FaU9fb2tLYkRfejFPRGxtOUQ5NjhvSnlVRkhrWGlqV1U1bWJtU2VfblRURy1taWJ6LVV1N2QxSUYtclBtSG42NA?oc=5",
-      "source": "Midia Jur",
+      "title": "Soja e milho recuam em Chicago nesta quinta-feira; trigo avança - WebTV Paracatu",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGpuaFhfZU9scHhGNGM3N19SenpnNURSTkk2TE5fSENFWW1rYVVydnVHREY1cWJ6aUR1c3hvVlhjczNGU21rcG1CU3RheWpHdHR4TmRldWFLR0FhLUY4d0NjWEF4eXhBbWxTVk9KTTFxQkI3eVBVR21XTFVwUzBiQlZid0dzcGtuVEVXTWxkOExScnlhUjd3TUJLNFdaQngycklsVEhoOA?oc=5",
+      "source": "WebTV Paracatu",
       "categoria": "Agro",
-      "date": "2026-12-05T10:33:00-03:00"
+      "date": "2026-12-05T11:49:26-03:00"
     },
     {
-      "title": "O investimento em energia solar fotovoltaica em telhados e armazenamento em baterias para venda direta de eletricidade a fábricas e zonas industriais está em plena expansão. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1E0RXktWkhuMXVnSjZ2cmttcjJVYkRINzhCR0U0amlpMWIxRjhDNmVfSk5hVC1waVJpWTdGcm1JZWNfNFY1bGpTSVM1MDVXak8wRXZ6amR6U01GdUJwelhvM2hITVM2RXlrOEN5UzFrbmZFNy03TE9ZLTdzcGNGVmJRYVBqV3ZBeFJGVUxZRGhaQWdWV1VHWElENW9EdkkwM3JGcVNDSmFQX29CWk5RWUZHSmM0RXM?oc=5",
-      "source": "Vietnam.vn",
-      "categoria": "Energia",
-      "date": "2026-12-05T10:25:19-03:00"
-    },
-    {
-      "title": "Economistas alertam que choques de preços devem levar inflação ao pico de quatro anos - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWcyZnVOU1BzNnFKYktpZzNZaDFlZlA3UDlkWXVDTTQ1US1rQk5mTlVOdzJwek41TWppUXh4a054UXpXWVpsOWJYeGRMWnZwdnJqSTl5RmJyc2lDRlIxZkRoMHJCTnAyb05iZWJoQWtUYnpncTYtcmtSTGFFVFR5eWR4R1JSWkRKLThjTnJ1Vl9za3VzRUFFUklSaER1QzdCYjlwSjdUR2d4MktrSzlJUGhzSVpjSmJiSnR0dUdsRG1KUdIBxwFBVV95cUxQMm1paVI1T193ZXhQc0VjUjBPVW5wakNLcmdOZXpZSGNfbGN6dlZQOEU4SmJnalNWM1pEaklUcFBqZmxuV3Y5ZFJMbUNibEMwLUVtWXdPOFJMczJqS3pseTBGX1MzUmNabWdCd2RoX3RiRWFidXMycWYzN2ZhU0huWjdnTndPTy1ZNzlPaU55bWdCMWZNdVVPZ3RMRjdkTVJOSGUtNUFvLUxwWkprX3ZWd0N1ODBGeXpQQ2xZdzc2MUhzR25nZ3RB?oc=5",
-      "source": "InfoMoney",
-      "categoria": "Economia",
-      "date": "2026-12-05T10:15:42-03:00"
-    },
-    {
-      "title": "Ferrugem-asiática já tem 32 focos em lavouras de soja no Brasil - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFlyZWF4bFJFb3dfaHNFX1VDRE1HREYxWmxOODJfNjhGUFBXRnlRYnRpeTNpc0ZHdHJrWnRGNzhSVVoyNmE3VWNrdkhxc2tKZUNsX1UzRFV2cS1oTjlpRGVkLUw3U0VkU0JndWlOYTk0emxyRm04R3hRMnBOZV9IZUpXZGxHd0U0RU8xOGZ1SGR6Ql9SMl96dm9neENudw?oc=5",
-      "source": "Rádio Itatiaia",
+      "title": "Soja e milho operam em queda em Chicago nesta sexta-feira, por oferta americana e realização de lucros - WebTV Paracatu",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaVlHRzRodnRPSnpSTHF1aDVzTktUenI2bVRRbzBtaGdLMzA5UjRLTzBvS3gzaVA4QmRLNlNfTmxiUXRPUEluWlJRVTBVeHRxczhqTVpfalFJTFc2QW9KbHVTRkhMRndXZ05pSFlqdDg0M2x0UTk3RDY4amdUUXlNSDNYVWlVYWgteF9TdUpaeVBmWk1TcElNQkZRZU5FcHcyakVuRXBTeV9vV0Z0S1R4ZE9pWDgxcEk0TzExTVN3cHRxSWE1Q3lFdHF4cTVvMi1Seng4Sk9EUEtRRVE?oc=5",
+      "source": "WebTV Paracatu",
       "categoria": "Agro",
-      "date": "2026-12-05T10:10:16-03:00"
+      "date": "2026-12-05T11:49:25-03:00"
     },
     {
-      "title": "Arroba do boi gordo bate recorde e pecuária brasileira entra em novo ciclo - RADAR DIGITAL BRASÍLIA",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWNWbXV2YkUwMnZKLV9fN0Z0YVJYeGtnTDhocUY4YWpaYVFhUUhubEJjcnJtQmprZHNiTUNOQjY0Z0NrVERWR3ZqWW0wczhuV0I0R3JuejJ4emVSTl9TeHdzTUw5TDZwMVM1UE9jTUZRSTdaQmRMRmtZSHY3Vm1lQWhNZjFCLVRyT0ZxNlFjZWpSRTZOUkxGSy1Pc1UxRnhEUTlhU0JtY0JzeTUxMXQtZHRFOFFVQUU3Rzg0b243bTM?oc=5",
-      "source": "RADAR DIGITAL BRASÍLIA",
+      "title": "Soja volta a cair no porto de Paranaguá e segue pautada pelo dólar, diz analista - WebTV Paracatu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVAzMXVzRzEyc2dCa3k1ZmRuVTNWazluRldqaXN6UG5BVTRPbGhnaUtYZXpFblNlYm84cmR2U1BnbVpxVmQ3Q0FxaWNHaHY1LTBkempqcXpDcXlmR1lWSndkaXhOUFFVYktOM05yX01raVVIN05LOG9pdWlRLXZHSU52MWhhYmcyVXQ0ZFR6bnRwMUc4MDZZcnpGU2t4Q1J4cFlYSjZGNTBjM3EwZmViLUdnTFZLM2ZIUVFsbmxR?oc=5",
+      "source": "WebTV Paracatu",
       "categoria": "Agro",
-      "date": "2026-12-05T10:08:25-03:00"
-    },
-    {
-      "title": "Arroba do boi gordo bate recorde e pecuária brasileira entra em novo ciclo - LOCAL MT",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZFR6THliNnBfS2tjRFlvRkFSMW5JQnpvYVRXbDA5SHVEdE5vUFA0VlRsMjFHVlhaclRTSy11OVBES2N1LXRBM3MwdUk4WlBoR0FxdU1iTjFNT3BBN2dUVHhWcUw0NG1hVmQwbDZOc20wRkJoNXlkeVo1anJRd3cyM3BlRVBZRXZIRW5XVTg2d1Y0S2Z1eEVTSERYb1pSNXVUaThtTGhTbzJZMm12YnNB?oc=5",
-      "source": "LOCAL MT",
-      "categoria": "Agro",
-      "date": "2026-12-05T10:07:47-03:00"
-    },
-    {
-      "title": "Arroba do boi gordo bate recorde e pecuária brasileira entra em novo ciclo - CONEXÃO MT",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGF4S01yWkYxUnA2ekpOODFqeFdjTExaZ0o4N1RzZ0VBaFZGSHBhaktUQkstSlZpdEJiakt0T00xUlBJemxtSGJCcHp2OE5zQUJxYnNNVGFJVWRCYzZUaDlMLWpDMDJFRXJWSmdtZmtWT3JhSTRZUnE5SFVjZWxDSnowX0hjRW1yV0ZIRXg4ckZpVG9pWlByQWdnNmFnbGdYTDBIV1JabUxDSE1fbmc?oc=5",
-      "source": "CONEXÃO MT",
-      "categoria": "Agro",
-      "date": "2026-12-05T10:05:12-03:00"
+      "date": "2026-12-05T11:49:25-03:00"
     }
   ],
   "errors": [
