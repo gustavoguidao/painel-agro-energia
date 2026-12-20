@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:23:41.264223+00:00",
+  "generated_at": "2026-12-20T21:39:26.758963+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -347,16 +347,16 @@
       "frequency": "weekly",
       "source": "ONS — CMO Semanal (SE/CO)",
       "source_url": "https://dados.ons.org.br/dataset/cmo-semanal",
-      "value": 2.7,
-      "as_of": "2026-12-18",
-      "idade_dias": 2,
+      "value": 0.0,
+      "as_of": "2026-12-25",
+      "idade_dias": -5,
       "fonte_velha": false,
       "changes": {
         "day": null,
-        "week": -19.88,
-        "month": -76.8,
-        "quarter": -96.06,
-        "year": -99.12
+        "week": -100.0,
+        "month": -100.0,
+        "quarter": -100.0,
+        "year": -100.0
       },
       "stale": false,
       "manual": false,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 6.367,
+      "value": 6.922,
       "as_of": "2026-12-20",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 23.18,
+        "day": 33.91,
         "week": null,
-        "month": -9.22,
-        "quarter": 30.23,
-        "year": 54.35
+        "month": -1.31,
+        "quarter": 41.58,
+        "year": 67.81
       },
       "stale": false,
       "manual": false,
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 153.6,
+      "value": 154.9,
       "as_of": "2026-12-20",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -0.26,
+        "day": 0.58,
         "week": null,
-        "month": 24.37,
-        "quarter": 534.71,
-        "year": 2.13
+        "month": 25.43,
+        "quarter": 540.08,
+        "year": 2.99
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 14.9,
-        "acum_15": 72.3,
-        "acum_30": 153.6,
-        "prev_7": 14.7,
+        "acum_7": 16.2,
+        "acum_15": 73.6,
+        "acum_30": 154.9,
+        "prev_7": 8.9,
         "normal_30": 133.5,
-        "pct_normal": 115,
+        "pct_normal": 116,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,27 +471,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 140.1,
+      "value": 141.3,
       "as_of": "2026-12-20",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -1.89,
+        "day": -1.05,
         "week": null,
-        "month": 23.98,
-        "quarter": 445.14,
-        "year": -48.17
+        "month": 25.04,
+        "quarter": 449.81,
+        "year": -47.72
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 39.2,
-        "acum_15": 70.1,
-        "acum_30": 140.1,
-        "prev_7": 36.8,
+        "acum_7": 40.4,
+        "acum_15": 71.3,
+        "acum_30": 141.3,
+        "prev_7": 23.0,
         "normal_30": 224.5,
-        "pct_normal": 62,
+        "pct_normal": 63,
         "cidade": "Palmas-TO"
       }
     }
@@ -597,130 +597,130 @@
   ],
   "news": [
     {
-      "title": "Bebê que engasgou com milho de pipoca no Acre apresenta melhoras - iG Último Segundo",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTBXOGI0UDFVNFJnY3F4ZmRzVTdHYU93Mktkb0NPRFA1M290V1RSbHV6VXlGR1lpbTFvUERFRnpsU3pyaDBXc2tUU1F3QWpzR3NxdFlBTFZiTDdldy1TUW4yZmppUWRsd01pS2Q5bHNRLU5zMzNiTHZqcW9tQWVzQWVPa1Q2T2I2M2ljbjkteVExRkJIOUJVdWVMNW1qeXk2elNKQmF6ZzNEYm9PY0lrY1NB0gG3AUFVX3lxTE1FamZnbGxnQTBENllQZlM0dHlkOFA3M2c3RngtTnI3amlLUEY5b0V2cnR5NW5waEl0bHVhVXlDM1Z1bWdEQUtKNEkzNjBobWZZTy1rQjhZc1dfelFscFI2WF9zN2xyUURGZDF2UWJnUUFtdFBNUmFtcy1xZHFfUDcxcDFBeXBpRTJTOUtvNEV1Nmd1dFhaWkdzUjcxbW03NVc3WDN6RHdLcEdRbWgyQ1ZOQTZUTnpYZw?oc=5",
-      "source": "iG Último Segundo",
+      "title": "Bebê que aspirou milho volta a comer após cirurgia em SC - SCC10",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaExkT1F6bUJyenFIbGZSWkFpX2l4SkNFNC1HeFhhb2FWQmk4SDhGRzRIdVFuMUxLMk9nY19HOGhQcEo1SG9LWHZ5VkhlUVllNWhhWkFyQlpFSHA3UVNXOVM0SXl3R2tTLWhqSXVJN0ppNm5ZdVlfMmJ6U3J0QnJ1STFSR0RqYkI0?oc=5",
+      "source": "SCC10",
       "categoria": "Agro",
-      "date": "2026-12-20T09:15:00-03:00"
+      "date": "2026-12-20T18:32:24-03:00"
     },
     {
-      "title": "Após retirar milho de pipoca do pulmão, bebê do Acre aparece sorrindo em hospital de SC - Rádio Itatiaia",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTRjbGJSZ1BDa0lBYkdadFhwenNMcEdHSjl5bTNiazE1TDZTTUlZdUdyOWk5ZDRPMUtWTWt4SjltTDJGbU9BTng3YnQ5eHJVYVBUWGM4dWh6MFVNTlR4by1wN2JTd2xHZkMwY2d1ODBxU1VWVzFvQUcwVkRRY0Vpdmc4UXhqSlJJSFl1SGdPNWdHTXROLTBDWldrck1YZndQUWdXU3plYlJyYWoxclNGNmhRRW5WY3VtZlM5U0Q2RUN0Mi1QTHZVdXBPbw?oc=5",
-      "source": "Rádio Itatiaia",
+      "title": "Safra de soja do Paraguai bate recorde de 12,6 milhões de toneladas e exportações rendem US$ 3,39 bilhões - CompreRural",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mQ3ZuVE85aHBWQ2FVRVFSbVBPNE1aNXpnNGhaX0lUVFFaNjQ2WGZWNVlCTTZuTDVQY2NzZU9LdHpyNE9KTlE3ZTRvSDNqSjlNUGgtbVNadWNVVzhSTG1uVDVHX1U1NnlfZ1NWd1F3?oc=5",
+      "source": "CompreRural",
       "categoria": "Agro",
-      "date": "2026-12-20T08:48:31-03:00"
+      "date": "2026-12-20T18:27:10-03:00"
     },
     {
-      "title": "Mato Grosso colhe safra recorde de soja, amplia indústria e diversifica exportações em 2026 - Midia Jur",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQm5GVnYwam11eTFSZzJWTW9lVFRXQmQyTjRoN3FPUEw2RXdTQlVVTDZwTHJXRDY2eWRsRlZCR0hGUWR6QjU3YkJiTTBvRVhEM0lXNlhFMWY5dDBVMzJxUWN3cnBIV25iQno2Mm54T3FDcXVhUlgweDZycWhCaVZjd19CbTFudUxRR3lxcUZZUi1wNnFzc2d0T1RqTHZyZVYzUS1IcFNxY1JwMlI2bk5tbXFJSGt5WkFJNnlqSzRidk9BQ3BVY3lBNlZ5YmNnMFg3a1V3?oc=5",
-      "source": "Midia Jur",
+      "title": "Agronegócio brasileiro soma 736 aberturas de mercado desde 2023 e exportações chegam a US$ 164,6 bilhões - A Crítica de Campo Grande",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0RqRDlsMTFyTTJ5LTMzZTAybDFTNzk3ZzRQdTVuLWREZ1NuTXlMMjhlSklZV0lQR1VYemVoNzhqaS1hVmFGWVVha2R4TTdMUFd2VlJkLV8tWDIySXFJYXZyZE9GQkJid2NsVkQtUTFxdzJpemMwdHRYeFNLQS1lcXFaTGZsREt3SWZlX25rTVctZVo0LTQwZjlVOU1mS1ZROWpLakpsTXotOXpkWVNMSFk1N3dGVl9QRXc?oc=5",
+      "source": "A Crítica de Campo Grande",
       "categoria": "Agro",
-      "date": "2026-12-20T08:46:00-03:00"
+      "date": "2026-12-20T18:00:00-03:00"
     },
     {
-      "title": "O bebê do Acre que se engasgou com milho de pipoca e atravessou o país para retirada do grão do pulmão - Revista Fórum",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRm05QV85QXBjbTZsOXVQNUhtSEl1cHNFZlVUSGQzZWtBOTkxLS1MdmpTQ01ZaFVrb2NKTVJKdTVJT3pZaFp0c09YSVhHSlAtUFJ3aVZPRmFidGEwMExuczZET0plOGdmd1NzS1ktR1VpRlFBV3RtWWl3VEFjRjdLX21oM3BJTjM3VHR1WjlOYVAwbTRITWhNNjZWaUlkNnU3bktta25QYnU0Z1N3TDlQQm83bHh4dDZROUFXZ1lwSjVSdFQxaG1wNUl5MnBDRzA4bXhmbQ?oc=5",
-      "source": "Revista Fórum",
+      "title": "Com plantio concluído, saca da soja valoriza 21% e chega a custar R$ 153 - Campo Grande News",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2luV01OV3FCTUVSeVJYQTJLanVVYjc4NkhCR29Hbjlrb3B5aDdrQmdaX2t0T3VkTDZjaGpJUWY2anFlbW5fbnF0TV95ZVhFYVNnT201bHIwZlhtRkJ1Zm5VRXlqNUNoZmg2SFFGekxaZmNOSzJUNFBITUVxRmktYjdHU3d6YzRwY2tWRFNHa3ItTVRxSHpBZnpkQ3VLNGVJeXg2dDk0N0FJQTlBdU0zamdhaXZ0Zw?oc=5",
+      "source": "Campo Grande News",
       "categoria": "Agro",
-      "date": "2026-12-20T08:14:29-03:00"
+      "date": "2026-12-20T17:59:00-03:00"
     },
     {
-      "title": "Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjExYkJ3amVHZ2pMazJlcjhLWUIwbm5oYnFsRTJYQVUteHFSaWlEWXNjZ1drRGVFWDNZajFnd0EzcFhEYU9TMmlqSnViWkgxa3dOcDdGUDhyZjBRNUtBLUsxajZmYWFhOXlPc2Y1cWdmT3NmVDFmWWJKS2RmVXZQWTdlZzFBeDYzMi1nUnlNVlI1VXPSAZgBQVVfeXFMTXA1Y2NyM0xMUVVXUUxFS09sYjN5XzFGRV9HSkRNMHR5UHVhSXg1VUlPMEtuT0gzOVBrOVNMTFp5bTl1ZzNiNEZDZElwM1dSaU5UOVAzY2pwMlhwT0dTWVdyX0Y0ZUFJaGFVNDNvbHFGZldaaDdpQTFYNGhDMXd4OUF3cUw0Y09WM1lqMnhoUzZyUGZvZFVrUlI?oc=5",
+      "title": "Bebê do Acre que teve milho retirado do pulmão recebe alta da UTI em Santa Catarina - A Gazeta do Acre",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0o2dF9leU5ad2l3UmtIYTI2dTVIUGM4eGgyQ0dwWk5ycXFJQm8tbmNib2dPS0ZhSm12a2Q2U0s0QzAwZDlYb2d1cWU0LUJMLWgzVDhrUEZqblQ0OGRaSUFEUl8xOW9ObGZPTS1xU3paR1FvX1hERWdhRlY5UHI2eXowVnVBZ2ZfN0lEak9mSGZLelFqWjlRVVpqak91V2oxR0VSUlBRUGtUVFRiSHAxVGZxZmFLZ20tMDJ3aFVkY0t0ZXFURllSMDBpeVZ6Vm83eWJwck50Yw?oc=5",
+      "source": "A Gazeta do Acre",
+      "categoria": "Agro",
+      "date": "2026-12-20T17:31:21-03:00"
+    },
+    {
+      "title": "Agenda da semana: IPCA-15 no Brasil e inflação dos EUA guiam período encurtado pelo Natal - BPMoney",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGNMbm5HekR5TmhxWUdqQ2dmeThya3RGdVI4TlBDc3BBaWVYNHNuOXdPREFXdGJXc1ExRTJrSmVPVmJZRm5zTGh6OXVkdGYxaURZWmFkQTY0Zkd0SldQZnhkNE9BSjdHdzRqbmViU1VDeC1CRXJSNF94QTVZdUo4WW1rQzJsRDEyS1Fv?oc=5",
+      "source": "BPMoney",
+      "categoria": "Economia",
+      "date": "2026-12-20T17:00:00-03:00"
+    },
+    {
+      "title": "Bebê Arthur: menino que retirou milho do pulmão deixa a UTI após cirurgia - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUVYNUZaSlpTMFpZMFVpZHBHaS00SHRRS2NOLXBoQUJmaFFmZDRCYnM2QnBISUFTOURGd0lNc0pDME5OSWlYLWtsUTRuT0tPXzc4UlJVYTlyLWFFdkk3TDhHcUNNX05SakVpSjlYaHBKYUh5bmtkcmx2NFJVeC1RbzBHU2ZUeUFfd1lIcE1DTndJMzdqSTFnaDJ3QXQ1dTIzcWg4Ql8tVkkxQQ?oc=5",
+      "source": "Metrópoles",
+      "categoria": "Agro",
+      "date": "2026-12-20T16:51:00-03:00"
+    },
+    {
+      "title": "Carreta com milho capota e guincho pega fogo em Campo Verde - MidiaNews",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXkteVM5M2dyaUlaVUNFdGdsNHVnSWxMWUp5V3ZpMk5NNFZqT0s5MXhMVlJiVlBhZFB3ZFRuOVh3RUJxaVB5VGRyTEdmUUUxanEzSkltei1RVVRhVEVLS2NZOE04c3JzM0ZpaF9KTTJOWVA1UVhzQ21rZ0d1QnhBTGgyM1AyQ3BkQ1RRcTl6TF95dVF3NGQ3UG9NRzJQQXJOTW1JMTZWZVM?oc=5",
+      "source": "MidiaNews",
+      "categoria": "Agro",
+      "date": "2026-12-20T16:32:00-03:00"
+    },
+    {
+      "title": "Energia solar por assinatura: segurança jurídica e liberdade econômica - jornaltribuna.com.br",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0tYSENDQ1BsOTF5WTczOVQtUVdBNTN4QnltQl8tLXJsYmRUcDRLRGZ1RUg4M3NQNWRRYkFFZkthNHJ3MF9xRGNkOVdWS3hULV9rUTVXa0xIOGhVbVRlYzZhTWtqYU9UWHMwazh4YUZqdXFVNlg4UDczcXZycFhxOXpaQU5vemM4SUxmb1Q2YTZhSlA4UDVFTnF4U2lzdTdURHhZclpoMmwwNlFmSUJv?oc=5",
+      "source": "jornaltribuna.com.br",
+      "categoria": "Energia",
+      "date": "2026-12-20T16:15:54-03:00"
+    },
+    {
+      "title": "Bebê do Acre tem alta da UTI após retirar grão milho do pulmão em SC - G1",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1NRLURNRnRWVmpSOHA0UUZiNnc2OW9kaWZob1lsbmVQa2R2NTJ2QnZxaVB2MVgtTzZoRUl5MkdwdjA4dU5jVHJkcGhSa19taV9MYTBDWDhidUw1aVNWT0lRX3BUakJaaVRrVko0M2pITjNHRUd6UjFqS1ZYSGpyVVBCeDdwTXQ2XzZHUzNnTE9vZTBXV1BHNFpqZ2RTMXpBV0NKdEp30gG0AUFVX3lxTE9LOFhNS19jZnBjam0xN2xZVC16TWFqUlNPVVNQU21WWmwyaUpXTTBKRWU4M3JOTVhrc0RGZkJheDJWMjZ4dnpycW0wdlB5d2NxbzBBNGk1MU9Bc1IxR2U0cjZ1cGRZU3dEX0pITmtGTm9neVdqR2ptQjdINTV3SlctcVhqSFZNdFo4Mzg2Tm5oRlNCdFBQZmM4WGhpV1FsMC10U0VCMTdnZXNHdmV5ajl6QUcyWA?oc=5",
+      "source": "G1",
+      "categoria": "Agro",
+      "date": "2026-12-20T16:10:26-03:00"
+    },
+    {
+      "title": "Escala 5×2 no agronegócio pode criar 313,5 mil vagas e elevar custos da folha em 6,2%, diz FGV - O Presente",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1gyYmF5aFdmNWhMUzc3LWI1TXphQWFMZ1pJZ2laSDBRNzFZMUFvcVBoTkp5VXVqcDFwVllFT20wU2FDNXU5NDEzWjQ5TTFlZUZ4a3drSkdBQms2NmFEZk1DeExkSFFVVmZoQVBYTTdBX2I0cWJhVF94YlF1YXBBeE5aS2pxclBmb1BYMFVCWjVnczF5SVNYU1A0aTJiR09tVU9GWnAtU011a21XTVVWSVItTkFFa0dBQVUzVUtGMjNYYnRWUnhUVFVYNDc?oc=5",
+      "source": "O Presente",
+      "categoria": "Agro",
+      "date": "2026-12-20T15:48:04-03:00"
+    },
+    {
+      "title": "Brasil é aposta de peso para 2027, mas o dólar manda no jogo - BlockTrends",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazZVUmRVczdHOVFmLVlzaVN1T1gxWGZhSFdqdThLYnFLNlJiaUtCbzRQZGpKWHFkd1NEeGZiU3ZwV1dfZ3dhakdEQVpnUm9TYm9FZkNscWRoYm9mdmhYNjZ2Z2pQN3Iwa3JjR2N0RlYyNU80c1VHZWdBRk02LVVhMkhrTDhfcF9uNmJkcEJoY1ZrY3VSUDBzeVlB?oc=5",
+      "source": "BlockTrends",
+      "categoria": "Economia",
+      "date": "2026-12-20T15:35:44-03:00"
+    },
+    {
+      "title": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXl5UFRrZFg0YmJBdzlWaFZLbEYtNDFPVm9zNUZ3WTVLN3d0Q3R4VmQtNC1IZjZIYWJramhXY2VHeThHUWxwOGUxd3BKNk42ZC1aMEFDc1FlbnR4eUluUF9SU3RyNmpQSVFQcUh6NU1DM3FWdjhvMU1uZElZekE0SU9yMlk4Uy03akpacnVUX3U4VUJuclk3V2Z6MXFXa0JjNEdZTVl3VEJqdkhHNmVSUjVseGxRNHYzWTd2ZnpEQjlFVXBGNWfSAcsBQVVfeXFMTTZrSmhRZXZFNGE2QlFrUFV1TlUtOUFLVGpYZXBXc2FPeU5xOFRDOFY4ZnF1bmRKVnBtdGxrQVh0Uk50OFZGeG5BQ0VzeEpQdG9VRDFHbzNCR1ZsZlRkdG92ckVxaDA3TVlZSkE5bWh5LVFrQ3R0TVo2eHZtQWljWlVzUDhjMGRfLXNBTktFcm1VejBfdjNyeHpKcGtIQTIyUDRPT0xObjBYZHl1cTJ0Yl9mU09ERUZGOVNKc3VwbGI1ZGVVelZ2ZkJnaTA?oc=5",
       "source": "InfoMoney",
       "categoria": "Economia",
-      "date": "2026-12-20T08:00:00-03:00"
+      "date": "2026-12-20T15:03:00-03:00"
     },
     {
-      "title": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque - Valor Econômico",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXpTWktFNGtfTXVUN0tBS2ZxdGVtRDh0ak5lOWxxX3h4XzFYakZWQzlLZk8wNklMU0FiR3ZlNUIxdVBQS1BFb2JxNlRIMWc0dDlId0Q5WGtFN015Nm01NHN6WTJoZTk4cmk0dzE5bW5RczBwNlRJYVZOVndNcm12aUxUdjRWc1Iybm9uVTZhVkRYX0t5S1NPaTdsaU50Qmh2MkJERzJJalhFb1VCenlrStIBvwFBVV95cUxPWUlKaVlXTFJHanh2SVZtQ0ZBRlZoWndRTTFxeDR1YjViQ2ZuTFRWUF9PWmI3dHI4cDNBbHBiTVRDUHlQQ2x1U2FFbFU4QzN1dHRkS25kRHFvUmkzdTBUWmw2YzUyVFg1bGZBaGVLZFA5R3BjQzdOdzFzUXFhWTZvWDBJeXczNURCUlJTQnFOaDZtd3ZwMi1YdS1HRm1CU3N1SUc2YzRXSjRpeDRDU0RCNVZKdGxNRS1FVU9EWWY0dw?oc=5",
-      "source": "Valor Econômico",
-      "categoria": "Economia",
-      "date": "2026-12-20T07:57:02-03:00"
-    },
-    {
-      "title": "Cotação do agro 20 de dezembro: boi, soja, milho e dólar - Canal Diário",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1VwS3BVRWN1Ni1ld1hySDFSNDdCa3pCejhoX3BhaXhBWXJ4NGhTTTUzWFpmLUhnM3NIMkwyOFRxZWhqT3gwNzlQMzI3Z1JZSEhXNDRMTi1iei1pYUZSbFVQWDUxdE5GZG95YkVTWVlNMWRXVDlwUU5zdzNIcUFkelhPRG54Sld4eUdsVTN3RW1Odw?oc=5",
-      "source": "Canal Diário",
+      "title": "Estado com maior produção de soja do Brasil constrói ferrovia de 743 km por 16 cidades para levar produção ao Atlântico - NSC Total",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY05RSnplSGpzRHVwV01xX3JScFFJaXZ2N3RhTnNZQXJja1VNd0ZUVHY1d0IwRjkzYm0xb2lJNFlQeHJ1SF84TG9kVTF1ZXpyS2RsdmZNZERzTFExTWtNc2swRDVIUUJlMHpDanhRSWFYR0p1R2pFbC1BZ3BaWmJxOF9DSFQyRzZNRzRZYzk4czY1TVo3SDFLNHFtaGVRam5lT3BIdTRpQmh4aUhZLVFFak5OWTFEclRxeGlOeHBUSFpZQnJoSEtuME9RbWlDZkRxUVdMbEMzUVRKXzBkNlV4VEtxbDZRTVJYUnZoOTZHTHh0bHlB?oc=5",
+      "source": "NSC Total",
       "categoria": "Agro",
-      "date": "2026-12-20T07:03:34-03:00"
+      "date": "2026-12-20T15:00:00-03:00"
     },
     {
-      "title": "Você viu? Bebê engasgado com milho de pipoca, enfermeira de 61 anos se forma em medicina e mais - G1",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaFpzM3BucDlreWs5YjFVRWUyVHpNYnd6TjBNMlRDSm1hOUVQUTF5NE5xX0FfTWs2b0daSE8wRHhJTnBCcmxGM2E4MjFGczZyQjVidUk4cEZqNWJfSXhhSVl5OUxVeWNRTkMyakV1T0hmS0VTR1ZKb21QTVRFU0FKTFJjenQ3OG9fc2l3bV9aaXg1LXBRcmdZQXdwdlRqMVlUOHd3REhvSDFFbnZhR0FobVV3WGpYbzlWWnNNdzBveDYtX3kyUG1JemNMZjFnaXJwNmJOUzFnSDJ3YV8wYld2dNIB7wFBVV95cUxPeGVYVFp2UWVzbGo4YkpnNDVqb1BBUThrOG5UZmgwV2Rkdk5ZVy1TMjgxb0l3WXdfSUxfTkVJYzN6eTVFUWRNQVJBbDl4VUtpRkp2Yi1IczhrcjFMOWRjUDB2WnQ3cHlCRU5pWE0xVVNHMmJ0VERCdmY4bVlUWG9wOTNBcEdFOVJCTjNHZDljTTlKRUZ0dFRKQ2ZGbW5wd1Vfclh5MXI2MjM5d0VSNmRpTVpkZ0U5Zk1TU2VzSjhJVUYxMmtWdnpsRDE4RUdDTUR1bGJnN1RBS3BDTFhzMUdtRU90dFU2Ni11VHZ2OEhMaw?oc=5",
-      "source": "G1",
+      "title": "Paraná prevê recorde de área com milho - Jornal de Beltrão",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemFrYzR2THcxTzNvb1ZaNEprS3lITmhvd0pYN3JuNFJQWVpIUG40N2hHVkszajBYVjQ1TU9aTC1hblhrbEpqREJFN0tkT3IwYkhwdjlnQ05RQU1FcU8yTDJlTkNiQ1N1ZjVKalRrUEFENkpfZHRfNHhVRkhiZjJfUE5STXN3Undad2tKcEd5Y1E?oc=5",
+      "source": "Jornal de Beltrão",
       "categoria": "Agro",
-      "date": "2026-12-20T07:00:00-03:00"
+      "date": "2026-12-20T14:48:08-03:00"
     },
     {
-      "title": "Área plantada de soja no Brasil deve crescer 23,9% em uma década - Acia Araçatuba",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd05XVVFoV1dkR19UUGMtbnZkdTFRMnZoQ2lybkpkWTRib1IxY29qUjlPUWVJY015RUItMnh0UnZqcVVqU2d1a2Z0MmgzRzk0SnhkdUZjRnRMNnh4ZHlTcXRNRWhVbWZpOHJZT09wX1pWcW9uVXNRR0NpQWZPeGVxVFFodTdmbHJoRzZscFJocw?oc=5",
-      "source": "Acia Araçatuba",
+      "title": "Balanço 2023-2026: Produtores rurais e empresas do Agronegócio no Triângulo e no Alto Paranaíba acessaram R$ 3,3 bilhões em crédito do BDMG - Agência Minas",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdDBJdS0wT01hXzZldnBEZzFXLXBZOUoxYy1vTGpPbTF5dWJVMVY3M3N5ejJsNFE5TFNaczV4VENWVjJMTVNLd2hPeV9hUDFDTHNESTVTRjQtYWJFQWN4SGVsZURkd0Vjb3h0TUFUZmZNNVpYRGcxeU9GbTQ5MVZFb0g1SnVITlhYQzlJX3ZtWHozVWdpUFBLU1hjWDUxNDNLdUJUOTlvNmdBbk0wZ05xa2haa2ZkQlY1bkotcUpVUFB6ZE5KOXVsM1RSRnRjeEloUFFWRV9PQUVPaEtBbThEUWtuRURBRUlnZVVjb3oxdTBGd2dpVXhZLTNhMmZodkhkd01LcXVTNllSOGM?oc=5",
+      "source": "Agência Minas",
       "categoria": "Agro",
-      "date": "2026-12-20T06:02:02-03:00"
+      "date": "2026-12-20T14:24:10-03:00"
     },
     {
-      "title": "Quem é a pecuarista de Uberaba que entrou em lista de mulheres mais poderosas do agronegócio no Brasil - G1",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWGY5YjB4UDJ2Mlg1UjZNSEJydkRxdDlRZXRjSThMbVRrVmtXbkd1TW1CNUxrdllzc2tLSHpSczlhT2lqbmdLNDdXTW5GaEE3aFlJSzZHcDFmbVhlc09QZEFGclhIVF85clZhdWE5MHVMaXNWVzN3RUtJUTVfc0ZTSFl6UG13MTR0LVZXQ1Nmal9QeE1oSG9EVjZGOEI1Z2Ezc1hKaUVKRHVVTjFnczA4c1gzdHlNenJ6Nld3a1Q0ZDg0akJRYi1vcEpnYWl2LXBMampoQUdUZURmUHdvTVFKOVp3SHBnTUtkZ3VBUDQ2Z2d1RUg1ZG56Z0sxMVMzMC1yenVnZVlGYkllT0J3Q1RV0gGeAkFVX3lxTE83NXNFcGR4d1F6dVdoTldNTE9hMUw3cF95RUUyNlJRQzhWeFBuTFpua1lURjNmSnVZc0J4UWM5WXI2dnBYQUtNejhqLVk4SkFaZ0RuMGJyV1pER052RTg3SVQ3YUg1bnE1Q05lUEZxOExQZnlUajM0eW9NTVlvaDRRY2lNQVhaS2RyN1BLTVd5VHlxVUl2ZU5BZXZUS2VodXM1TmJXMVl6LU9FOEN1bkwydU1nbVNtclg0Q1dZSVl6cGtlNk5oSDkxSUtWMXFGM2d2djlxZ1VxbVJhX0Zaa1FhZzBxcWxmNWRrNDA5R19uRTllSlBoMlpJZTZxa2JOemg1OTdtZFlaY3VwNDZmc1d3OHJPQmY1Y3dCbDBObkE?oc=5",
-      "source": "G1",
-      "categoria": "Agro",
-      "date": "2026-12-20T06:00:01-03:00"
+      "title": "Geração distribuída: o valor que a conta não consegue mostrar - Canal Solar",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTzdWN3V1Q3pDVmxtM1MwSldfeHJhOFA5dloxLWNQeXVDWVpKNngwQ0hEMlA2WVBSYlg4bmdwandWMjk2Mk5KMXFJdk9fXzJfZkRsQnB5bFFZS2RmZVdlRkRyY2xnMW1oUjgxVkVYUTJUWVlXa0Ew?oc=5",
+      "source": "Canal Solar",
+      "categoria": "Energia",
+      "date": "2026-12-20T14:00:06-03:00"
     },
     {
-      "title": "IBGE estima 27 mil toneladas de soja em Alagoas na safra de 2026 - Tribuna do Sertão",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd0lTU190WS1hVzBxdjBhODRyV1QtTlprZXNWZmludGVuWi1YRmlOelB3NERuRTJreUY4MUlaMXlEUzBsSVBvX0FoYmdfdGFOdlIwT09Cekl0RTNqQmpCemtFRTVOLUItRWFoal9MWXZkSzJObmI1U25BOWhFOGhjUVlyTnF3YUh5OEN1RzBaMllDLWROWWowbGM1WC0wX0lrRXFndFFqcjBNSVlnOGh5TUU2dHV4V3ZzcG5wTGFCRlhUZ09jV3c?oc=5",
-      "source": "Tribuna do Sertão",
+      "title": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wQTB5RDVrZDIyQW9Ud2wyazk0QWJzeVZsSE5qaVFaSXZMelpkSU1JNXd6UUp5MjdVaG9CUS1fdExVejlUdHpTdFJvLTRvMVpTaUFrOUtEcndUMmhaNGlCaEFENm84SGpNRW9YMWE0U3d2RGUyTXd3?oc=5",
+      "source": "TradingView",
       "categoria": "Agro",
-      "date": "2026-12-20T05:04:39-03:00"
-    },
-    {
-      "title": "PIB da soja representa 4,9% da economia nacional em 2026 - mundial.fm.br",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVhvaHk5al9fVTZkcWdQNGE4blF6YTRMVXpaY3dlZGZ2UTBjT3FSdDQ2eEFlb2dUWFFzeFdPbUlETVpHU1lUOW1YVEtCZXVGNXhxQzRpdkRBREZhT2VRNUV3M2tDWFpjRzlWWElPYm92Nl82WFMyU01JX2czSUY3VW1yOA?oc=5",
-      "source": "mundial.fm.br",
-      "categoria": "Agro",
-      "date": "2026-12-20T05:02:36-03:00"
-    },
-    {
-      "title": "Escala 5×2 no agronegócio pode gerar 300 mil vagas e encarecer custos - cadernomercado.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVE9MRDUwQVBLdVQ4bGJjRUVKelVsMTZwTXBhSkxIci1ROWVyWmtVYU83Mi15VllUMExMaWtIY0pYV2lvWDFMekx2UkZqeVl4WndsSkVOX2ZQS3M0ajFuUXpJb09qdnU1V1pwMm94ZmZiZk81V283ZHJVSl96NFA2X0VqbFdrOGVKdEI3akFsVEtSMDc2aDgtc3VrYjJpTTFBalhkcmwyamJsYzZPMF9QSHdCRmhxTzJHZlBxRkhsZ2dMNlExenhPMVZtSHlnZmVUd1NkU2NhcjhwMGR1emxndGRIQlY?oc=5",
-      "source": "cadernomercado.com.br",
-      "categoria": "Agro",
-      "date": "2026-12-20T03:58:52-03:00"
-    },
-    {
-      "title": "Agronegócio mineiro alcança R$ 186,98 bilhões em produção, mas cenário para 2027 exige cautela - folhadesabara.com.br",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0loeWtidDRScWIwQ1ZyN0oyUHdzdHhidGxHSjh5eERQdUVaanFlLUc4RkZZekU0NXR2cTV4Y0h4VHA0WXZGYlhELUs4MHhLNDNRWC14UTFxeTRRMk8wTnRvWVBxYU5IUEpCa2JpWGJUdms1dlpYSVpuNGo0TkJ1aG5GSFdNTWlmdVQ1TUVYNWRTaFpVTjRGc0NTWm8yN2ZrNEEyV1d0TnVHdjJXalZPSFkwSHoyLXo5dzUxNHlaeWVRWEcxMF9nOGpQSThUYnhm?oc=5",
-      "source": "folhadesabara.com.br",
-      "categoria": "Agro",
-      "date": "2026-12-20T03:00:02-03:00"
-    },
-    {
-      "title": "Preço da soja cai no Brasil na semana que fecha o ano - TV Sim Brasil",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmJtcWZkZHhkdXhDLU0zNC16QlUzLXJCM1JQYThCczFpY3FEeml1clVRa1pacGpVTnNvLUNqV181OG9NR1FWVFV0X0YxRDVKNEMyOWR0am11OW92ck1MVjE2d2lfU1Y4T1lWT2tYSG53QlN5Tlk5dkVvNnlpMGZ0bE92NGRTWHA5dlZJWkpTcTFpd0ZFcUJlWjNNY0Q?oc=5",
-      "source": "TV Sim Brasil",
-      "categoria": "Agro",
-      "date": "2026-12-20T02:42:14-03:00"
-    },
-    {
-      "title": "Bebê que se engasgou com milho de pipoca no AC completa duas semanas internado e apresenta melhoras - G1",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1BNMXh3VjNwTUJvVVRuaVJqMDZUemo3aUlLNWh0MXBnOFVLUG9hNllCUmlQYUdRVDlINmhvNEQwVG5Qd0RUV3ZhcDEwZzVVejRKTlU0NXk5bkxDNTBCQXpUMXpfMkh3SlJvc2dDVEpJLWlXckRleDFGeEd1aXFSV1NZMm1VRzk2UExqN2xfMWd1dTVyT2stNGpsQ1I1R19WajhBUjdjMXp0anZTUmhOYlF6QmdhNUpNdjNYaW5nUzAzNkNGa0VfSHZ3Qkp4VWx1TUZiNUZpb1UtMGRwREZoM3BDZTkyVHhR0gH3AUFVX3lxTFB5TWljcGhUWGYxbWhNTFNEWDBTc2tXQjZxa3hnTXV3NE9GZDQtNFFpQXRFeGRIanNON3BrRzFaeFdMd3NLWS12RHZFSDNKRjNlR3Rwdl9mWGJfOXVkc0hCc2prWFBiQ3ZXVkRPcnQzS25wOGsxdmFXazFfSmtmbXdtb0NJZjFPQ2FKU2VJdHI4NG9fMVpXVHNaclNndHlzNVBWT1JDcFZrZnBjcTNaQ1JfaUdsazhqcUtQcVVZUzNyMzBQOF9qTFFUd1kxWHFXaHBmOGtRT3REZXFPYXZoSVZBbjkzaU9rMUhpMzA0bjFRbjdMS0JYLWs?oc=5",
-      "source": "G1",
-      "categoria": "Agro",
-      "date": "2026-12-20T02:00:00-03:00"
-    },
-    {
-      "title": "Escala 5x2 no agronegócio pode criar 300 mil novos postos de trabalho e aumentar custos de produção, diz estudo - G1",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRUNHbWhKa0pRTFo5MXgxTG5PRGd2amtybXMtRTZHS1NMMjIyZGt6RktlVThKLUVWc1BXcmdpUHAyOUNURjkwUEJGZHB3QXdndFUtQW93UHE0bGtVXzVWWDFDdmxRVUx0cFh4MVlYNF9wSkgxdmRuamQtUmlyX3JidnJnckRwRnZHZHNncHpaWk1jNHM1X0pNNEFMbUhINFFrakNtS1ZpWTJQYzEwZkNnYU42NjBUWUxrWTc1Q2NhZjVOcnJwSU5PSVhYUnhXVGcwVWdmNGdmcmRCdUdpUHEweXhFTjJMSWIzdHVXUUhINzlpYjdlblNqTUstdnVDYmkwOU1nVzg0QVl4d9IBmAJBVV95cUxObk9rVFYzT2JsSXFpcXlhLW1XSzFhaUhISU1paGxueFBNSVZsZnZIclVNTE1tM0FWMjQ5YWkyc0hxbzZJWlBOVGxUdW5RRlFoam5MTXJwUU1vTGU3UHo1WUtnSzhRN0lGcC1IWEcyUTNXcm45anhfa1dBWmxWb0Z6NnltLXAzcndKMFZaekptcWdGQVp3bC03SDJKTDRNclAtdnFjNEVOelpOd3JoTHVXdzRzYzlMMkttN3ZMMzhNWHMyczJ1bkRNcFY5V2pyRjZSdldYWFVkN3dBaUlvZUVGZVdMOGlYZUtCNk1iQnZGQm94Z0c0eHRHQXp0UVB4Qkctd1VkUHdxb3lEcVlGRDdodWhiZzFfa1lP?oc=5",
-      "source": "G1",
-      "categoria": "Agro",
-      "date": "2026-12-20T00:00:00-03:00"
-    },
-    {
-      "title": "Soja ganhará 11,7 milhões de hectares na próxima década - Diario de Cuiabá",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVg3TEdXdkY0Yng5Z0txSHl2eXhWaUtPNDR0Z3RSVWRTQUFheWlBM0xhc2pTa1EzdDFFVlpnSXVEenRlZXFpQTNfZUdpQ1BOWlJRcVRRM3JTQkE0VVQwdGxESng2Ukp1UFA4WUZTbWtYT3VWbTJsb0tiaGxCNHUySTNLVVBzdXQ3NVNzeUFSRE93YUxXS094Smk4cWItSDM4U3paOUJYOA?oc=5",
-      "source": "Diario de Cuiabá",
-      "categoria": "Agro",
-      "date": "2026-12-20T00:00:00-03:00"
+      "date": "2026-12-20T13:55:21-03:00"
     }
   ],
   "errors": [
