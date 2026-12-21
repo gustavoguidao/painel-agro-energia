@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:44:51.143107+00:00",
+  "generated_at": "2026-12-21T15:29:53.493703+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -66,8 +66,8 @@
       "source": "BCB SGS 12 (anualizado)",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json",
       "value": 13.65,
-      "as_of": "2026-12-17",
-      "idade_dias": 4,
+      "as_of": "2026-12-18",
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": 0.0,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 6.878,
+      "value": 6.275,
       "as_of": "2026-12-21",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 1.27,
+        "day": -7.61,
         "week": null,
-        "month": 10.35,
-        "quarter": 12.35,
-        "year": 101.29
+        "month": 0.67,
+        "quarter": 2.5,
+        "year": 83.64
       },
       "stale": false,
       "manual": false,
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 151.7,
+      "value": 154.8,
       "as_of": "2026-12-21",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -1.69,
+        "day": -0.39,
         "week": null,
-        "month": 22.54,
-        "quarter": 280.2,
-        "year": 0.13
+        "month": 25.04,
+        "quarter": 287.97,
+        "year": 2.18
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 15.0,
-        "acum_15": 60.3,
-        "acum_30": 151.7,
-        "prev_7": 12.8,
+        "acum_7": 18.1,
+        "acum_15": 63.4,
+        "acum_30": 154.8,
+        "prev_7": 9.1,
         "normal_30": 131.8,
-        "pct_normal": 115,
+        "pct_normal": 117,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,25 +471,25 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 125.3,
+      "value": 126.8,
       "as_of": "2026-12-21",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -10.95,
+        "day": -9.82,
         "week": null,
-        "month": -3.32,
-        "quarter": 387.55,
-        "year": -52.27
+        "month": -2.16,
+        "quarter": 393.39,
+        "year": -51.7
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 32.7,
-        "acum_15": 67.6,
-        "acum_30": 125.3,
-        "prev_7": 29.7,
+        "acum_7": 34.2,
+        "acum_15": 69.1,
+        "acum_30": 126.8,
+        "prev_7": 36.2,
         "normal_30": 217.4,
         "pct_normal": 58,
         "cidade": "Palmas-TO"
@@ -597,130 +597,130 @@
   ],
   "news": [
     {
-      "title": "Etanol de milho pressiona oferta de eucalipto em MT - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUtNRmZua212TUVpem5iTHhRclFoVmRTT1BjY0JoWWl4Q2dCMnl3dDlOSUh3V0lrTjdPQWVOWGprTVpKYkx6QmxJSXBYblZBX0hYbjhUTnIxa3hlVDBjUTFUSzQwWEU4QjBwQl9LMEFLcTMzYW1JZVpoZXlVX0hpemRCMGpHblFia3FPOFQzX2dZY0JTZUs1S2dPTTExd25nLUE?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-12-21T02:30:00-03:00"
-    },
-    {
-      "title": "Moedas asiáticas operam mistas com recuo do dólar; won coreano segue pressionado - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVzlWRmYtb193RlRHb0Y3c1Q1MkNQTmZqMkNvUUJ5ZUhhQTcybjE4QThXMkx2OW0wWnFwSG85cnN5d3N0TW1qdVVXcWI1dnNueW9HNWZxTjlUYUtnc1dxMEp4UUJzUXNsUWpyQWNHckFfVGlOTlJYckE2R19LQ0ZtaUNsc25JeTBFbFdFdmwxR2NlcW9Hd3g5bHlQb2xWNGtuZmloRWpoRmlVT1ZfTUdpUUwyZ25CM1JmYW84VUJ5LTRtcGN5UExr?oc=5",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "title": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVJBQ2l5WHNGMC1kVlZxTGw5NHNyNHNuYTBvTjdQQnRUa2ZEdVBYTU5LaUNFTnhWNlZQVWJyd0p1OVVPWjVEckN2eUxPTUdkQ3JQR2FHTU15ZEF4RTlUa3F3WVNTSmhsZGN4ZjN4aEI0WVVaSHJpeEJYZHpLOU5BbXBVRWhLVTlEOUFWMFBDcWhhUVFSX19HQnpZQnhaQTY5emRRRnRPOXYzM3F5WmtYMnNwbGI0aV9IMG5nRDk3dGlXSzBZdGc?oc=5",
+      "source": "GZH",
       "categoria": "Economia",
-      "date": "2026-12-21T02:04:00-03:00"
+      "date": "2026-12-21T12:19:43-03:00"
     },
     {
-      "title": "IPCA-15 e PCE são destaques na semana de Natal - Bom Dia Mercado",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1ZmZmlsU3FlUjEwVndjenJqVDBVN3A0MXJ3MXQ2YjZyWnZJdmRDVXB1OG1ia0UwcmIwMWd5eWFNQkExSzdLc21felF5aks5aUJYUjBWRXY1am9xSEQ2OUFtNGdxcUdkd1JIc3lWb3pHWEdQZFFBV094d2VhWjEwb0FPenBqUjJkT1NVTGtXY0Zad3dTMEhpdw?oc=5",
-      "source": "Bom Dia Mercado",
-      "categoria": "Economia",
-      "date": "2026-12-21T00:29:36-03:00"
-    },
-    {
-      "title": "Dólar em 2027 deve oscilar entre R$ 5,30 e R$ 5,70, apontam projeções - Portal IN - Pompeu Vasconcelos",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUdxRDlCQnNGTFpPOWVnVk1EVzJjaXVWaFFocFVxb0hGZlRocjR1Y1ZYelVVajJnUlU2ZEEtQ2hhb1d6ZThEMkxSY3RLRXJXa081eWc2bDlqeEtXY2wyZDc3NG53X0Eydmw3QWV5YnZsS0lBN1d1YlYtdW9lYm9jQ1pzbk4wcUlYMFpfX2NOTjQ5aHJoWGd2R2k3Wkd1MnY5X3pUXw?oc=5",
-      "source": "Portal IN - Pompeu Vasconcelos",
-      "categoria": "Economia",
-      "date": "2026-12-21T00:01:00-03:00"
-    },
-    {
-      "title": "Preço da ceia sobe 7,7% em 2026, supera IPCA e filé-mignon é o vilão - Sapicuá",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkU2ckZqemlmdjVMekZQYjJJSlBBQWtKOHBkVnNuMkxUeXcyVnVJMi1kVWRHY3lld2R6YXBkWGxZVHhmcE5wSmgxMUtzNlk3RlVmUGZPd09VNFlVNGQzZ2NBd3FNWjN1Q2VnVmQtbHdVZ0xiTjJxdV9WX3RpNElMSjlGeFBPTU9BdDBINXFfVjNZdlBScHVB?oc=5",
-      "source": "Sapicuá",
-      "categoria": "Economia",
-      "date": "2026-12-20T23:19:29-03:00"
-    },
-    {
-      "title": "Bebê do Acre que retirou milho do pulmão em SC volta a comer alguns alimentos após liberação médica - HC Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUxVeEdHQmFvckhwWlU4WWRDbUYzZDA2X285WUpWWnZDc2xDd29WOFgySkpuNjNnVDJDWVVjWnhCNmxkM055cXVtSUFyai1PdFY4YzA4NjhFNkkyZ0xmZllaVUZkeFRKVnNZVW5IRkVqZWY0dFQwWFlvb292Ujl2b0h5WnZRQ2pOTGh0YU5ncmZlaC00SHVQQ29rNmpuWF9XeFFCZnc1Q3AyREQ5aWFCb2VNRmtHLUp5VlpPVWh2S2tLcGlWQjc4VE5kbl9Yb05fNTFyMw?oc=5",
-      "source": "HC Notícias",
-      "categoria": "Agro",
-      "date": "2026-12-20T22:51:11-03:00"
-    },
-    {
-      "title": "China compra 35% menos soja do Brasil e eleva fatia dos EUA - TV Sim Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUxyYWNTYWxSNFdOYW5NNDNhSVhBMXVfbk83RERGZXo4NUF4d3ZiQTdMMkhWdEhQUm0xaUEyVVZWUEVwU1NYMERxNlRZNnZZenNEb2tqM2xzbW5FQ2pQa3RkbFplTXZndm9yMGdKQzVoeU1oVmRiRkF1eDJuSkdXWnJwSExvd1FqY1d5QzYzX2ZMdHBkZFZ2ZWwzTzlYYjRaaHc3aUo5YVZlTFZhNzk2UGQ0bmxKMnZK?oc=5",
+      "title": "Exportações do agronegócio brasileiro batem recorde em novembro - TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHRSbGxOWlBGU0tFZkd6VTR6azdjSGtjeExaRVp1UlVORVlkTWdpQ3FiLUdxT1hGVlRKYWhkLVN5WURSblZmTkhMM3pkMmFoQy1Zbzd5YkZWNGMtcEJRNEQtazNfczVJZUpfa1p4d2pBN3BfU01Uc0ZWUFNpWXpPU1plYm0zbWNpZFp0TlBaSmlwNlVsTTZwa3ItLW1zVzVjR1laRWhXU1pKWG1OdFcxSDVIaTZzUQ?oc=5",
       "source": "TV Sim Brasil",
       "categoria": "Agro",
-      "date": "2026-12-20T22:41:00-03:00"
+      "date": "2026-12-21T12:15:00-03:00"
     },
     {
-      "title": "Com milho de pipoca no pulmão, criança do Acre viaja o país para ser operada - G1",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnNIUUx3cXNCSWJ4OE5vbjZuQzZQQXlkUEJodVRCcm1MaktUMzVMUWY1TkxLczlKU1dtV200NmdteUc0V08tUy1tUVdyWWQycFRsZDJmRG5BajF6eG94NnZyaWhkV19sQXBVWV9uMnd6U2o2bEFsdFNqSjljTGphYWhWZkZqMG52VE9WT1BhbVpsVk9zX2ZTTlBoZGsxQkljaFEzX2ZIUUlQaXI4NXBtakt1VVFfTUZ5QlduanJSODNKUnJoejRJ0gHWAUFVX3lxTFBIUnVPRmRQMmpWT0dyaXZHdHdPbmlLWkFWb0lHb0lfQ1AxQkZtNVJUYVpMQXVBMTVmdkxISGdNT28tMFo0ZnlyLUIwTC1oaXVNXzN1YXBDUDU4VUFQMkNSTS1GaDRpRXFjWERqcllqcnBISVAzVWRGMjVfX0p6dHFPWnNveUo1d3FQeFdNYWxSU0FLQU55SFZlREhzRWV5Mi00VG1ZVGFyTmttWU5ybnRVejdNN0NMQVFaYTRleElYaEdwbWwyazVUWFBuRUZwd3QxN3NSNWc?oc=5",
-      "source": "G1",
+      "title": "IA pode ajudar o agronegócio a reduzir custos com fretes em 2027 - MundoCoop",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGxEWXVqZVJ3MG5YRXRoUlV6Ui1sY3NLUUdOZjAyVGQzcHRrMUR3dFMyTjlYNEg0NXBnNnZxaVFNaTdqenI0Q0NLV2RYb014dENBa2RUcFpvMi1EdkRRVGdaTmZoMVBvS1hrVVZLNjFyc21TejBRS1FyYUVfWkoxTmpLVEp4R3VRQkQ2YmNCdTlpUlJGcTc0dGpuMlVQLXFXSlBiWA?oc=5",
+      "source": "MundoCoop",
       "categoria": "Agro",
-      "date": "2026-12-20T21:21:00-03:00"
+      "date": "2026-12-21T12:12:57-03:00"
     },
     {
-      "title": "Presépio com 2,5 mil personagens de palha de milho pode ser visitado de graça em Rio Negro - Globo",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT004NW5ENGFxMVpxS1BsRTVncjZOOWt5VTE3bmNyQVhjWDJVUUE5TnBYZW9WS2VxSkRkOHlVOVE4VThIRENSamUxbTdfTGxfWmlPWnczTnQ2ZE56elp0cHZwMVgxNHluRXpPX0JZUWNoUXQ0cG5qV3hyNE5QaWV6U2phV1p4WFRyOVp3VV93WnRMdDjSAaIBQVVfeXFMTkdCY0taQk5yVHJoRERKRUwwOWFaQmtjOTRXRTJPUXhVZVU0Ni1IQzZoMXVSUDgxZGlrTmlkblVrTlR0djJXb3kxSUM0eDFnYXo2U3ZfcnJnVFNscFdfcHY3UWtyQXh5T2hHZ1RpZk5US1pTSEtyaEs0b1RSUVNjMnlEeTVRUkFtd2N6cUNRbFRmUlZPRkhWWnBJcmxWMnZGTWtn?oc=5",
-      "source": "Globo",
+      "title": "Dólar recua enquanto melhora do apetite por risco impulsiona ações - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lVWFMY1M3c2Vpazd5c3p0NXJGbXM3YV9oRTdTTnBLcVBZZ0tXbHR0WVItQ0IzTkpfZGdTbzVScGVGY0k0ODdxNTBZRVZXb1VSRTFvXzMzMjJDT05jbzJNVnFVaW12azVlOGJ3TXNlSld1dzVsaUk4?oc=5",
+      "source": "TradingView",
+      "categoria": "Economia",
+      "date": "2026-12-21T12:09:53-03:00"
+    },
+    {
+      "title": "Preço do boi gordo sobe 4% em São Paulo com oferta restrita e retomada das compras da China - CONEXÃO MT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczVTbDh2VEJBUDdKZ1pqTUNzaWdJZUI2RmVZdFFwQkJ1SzYwZGYzSl9rdTZ2Z1BCWWFKYks0Mmx2bTdkbDlKZC14NmNMZ0FldHRkM25GaFNaaXpxM213N0ZWb2ZmZUJ0RFF6UDZxS05VU3lBaGliQnlhdU1mejNHN3kyWk9qdjc0ejRJRTkxMzgtSFEtZzIwRV9uV1dLd2RmM2hxYnlSbG9pQmlxUXBLbmZpZmVyOWFzcUZLUDFadnVZajA?oc=5",
+      "source": "CONEXÃO MT",
       "categoria": "Agro",
-      "date": "2026-12-20T21:08:04-03:00"
+      "date": "2026-12-21T12:08:23-03:00"
     },
     {
-      "title": "Milho em estoque pode pressionar preços antes da colheita da soja - Canal Diário",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONGVSc1FUcUtRTkpVbjVubEVOa0pZMXc5UFVnbHl4cGMxV3pSeUxaWnBTdU80VHhwM1R3eFRjSVoyZFAzLXJYTFBIb0tLUFZ5Q2IyU0sxWTB6cjVleDU2dTIzOXhNWGxIVUQtcjN0M2lvNHNrazE5VWpyYTBrclRuaHJnVDMyaXhpU3BidzJkbmVwTncwWktONXhmTTl4cWlQM2c?oc=5",
-      "source": "Canal Diário",
-      "categoria": "Agro",
-      "date": "2026-12-20T20:58:23-03:00"
-    },
-    {
-      "title": "Após bebê de 1 ano cruzar o país para cirurgia, médico explica como retirou pipoca do pulmão - G1",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQkp2UUpyUTVOaTl6MG0yQU9yNW1idUFNT0pYQ3c3MUdIYlB3N0Z3bG1qdmVJeGtMbGdjOUxoTXh0Wnk1VTI5dnFqWFhoTlNSTVZqSUdCX1N2Yl9xRTljMWdjb243SzNlZ19pUU8tQXZsMXQ3UnZCVXltOHJ0bExvczJQV2c4Ri1DVHZHR2oyaC13T3JmaDdqVFlvWW94dlpMbm9COG40Nkw2VTBKd0NBdkFJN3lFVFZib0JJX0Q0Tjl3ZmtjYmQwbmpPSDBrR2Vrb3psczB5NWE0SXpYbUxnWWRzLV9HaFh6SE14TTREX3QzMFFD0gGDAkFVX3lxTE1HSmRENEk3MG9HNGlHZjRPT0p2eW9BVEdvdEktMnlOVXI5OUk1WllHc3lmdjh0TFFvV0J5Q1Y0a3RrUDQxRVNXWnhNeFl1NGhCOThuNjBzRi1kQVpOV2VzZmZsVzZ6RURuSVo4VncxX1E2a3haNXdDbnM1Ry1fZHlhMERzQkY2SExKVTJiaTRzdFRkcDFzYXkwQWNIX0dLR1hKZElXWm5WZGw3UHBwS0FHMzdEeDlFVHptaGR5YlA5MjV2V1J4V1BNS3BGYVZYb0o0WXB1aU5EQlFLUHRpS2NsNFMzY29ZR1AtSmhfSWx5ak1oZ3FiTFh6VjRFNi1mME5YRkU?oc=5",
-      "source": "G1",
-      "categoria": "Agro",
-      "date": "2026-12-20T20:57:06-03:00"
-    },
-    {
-      "title": "Esteiras levam a soja dos silos direto para o porão dos navios num dos maiores portos de grãos do país - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMnZTdkFtYWhCb2FCT2ROWFh6Qnhvak82cEV4eWxnVjZRVTI3QTVOQjFaS0tYRy0xWTlrdFdVTHVoM2NnUHpDdEFuQ3kxQU5pcnVOTUtDMFloQWhKaEZtQ2tSUUVHTERVX1BSRjdWanl3X0JmcVBrMW5oQ204YXhOYmRoUWxmUDh5N1Nkc3JHbFU3cURkbHhOa0oyWFVuVi1qTXpwakpxREtlNnB0YkZBWUFPYklpdzA3Rnp1OWVyY1Q0d1hjclpBemN5cHpEcVl1bjYzbGxMbmh4Mk5yZm91bjY1ZDZZSHJpMUo5Qlp3?oc=5",
+      "title": "Importação chinesa de milho cai 52,8% em novembro - Canal Rural",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYURGY01RZnlfVzdtMHpNYV90NkJUblI5M09uNkRPZGZuei1sU2JJVHNGQTJtV1NINUo5dzV4bUFRRjY1ZEtFTkZHWlI1NWEycmNsVVhDYkFNS2lMWm9nNkVaZ1ZLc0lOY0VtZHJUUUp0T3NXRVNlWjQ2c1JMM2Z0UEoxOTU1d3B5OWROTDhIRkVEamo3?oc=5",
       "source": "Canal Rural",
       "categoria": "Agro",
-      "date": "2026-12-20T20:37:00-03:00"
+      "date": "2026-12-21T12:07:38-03:00"
     },
     {
-      "title": "Bebê que aspirou grão de milho volta a comer após cirurgia em SC - SBT News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUVJQ2g3ZXpYSlFjenpjemg3QzNhbmdodXlCQ2pnZFF1cWNLQUVkWFMyR1hWS3hRT1JrSFNyMXVVOEdBR2RkejlLckNGN2JPd3IzckZwMTJOSEhkUzdzOHh2TWFMcG1saFdfVlp0dFZqOHdnY1FZZW5FNGFLUWNwUXFER2VOWV9IcFZNRGZlOURPZDdUS3VuVHlrMWhDS3daT2t5ck4zck1qUQ?oc=5",
-      "source": "SBT News",
+      "title": "Soja dispara quase 30 pontos e encosta em US$ 13, Brent a US$ 88,81 - www.agronews.tv.br",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0ZWTHlJQUF0OV9KWmZ5U3Z5UWkwRTluNDFxSTFrM2hNWUZGakhWVDlBcUh2d3Z3S2ZCekNxekhyNzdpS3VBOVRsMURYbzQyRGFJbHY0QWdSZjU3M2N3RTVUUlp2M0t6UWZNSGExakppREFpNzFJd25CYWlWeEhMT05xQkM5Wll0Z2ttVTNCTDI0MEtJ?oc=5",
+      "source": "www.agronews.tv.br",
       "categoria": "Agro",
-      "date": "2026-12-20T20:24:35-03:00"
+      "date": "2026-12-21T12:02:58-03:00"
     },
     {
-      "title": "Bebê que precisou retirar milho de pipoca do pulmão recebe alta da UTI em SC - Jovem Pan",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1V6b2VLaUFXcF9sZDMxN0hMNm1tbnk5TzlENmVhc1FMQ3VBZi14R0szbVFMWkZ3OE5HZjZBZ2pVaVQyZE5kemNIam5rbGhyTnRaclB6N2ZhQ1MtZXJTS0RHdnZKcDBHb1o3UEt3cEx1N0JJQjFyVUVHRml5TlQ5SkZfVzdocTdXcHFDbUpYSlQwZjJMTEFGTkZJaTZ2Zk5WQmpWZ0ZHdDhtcXdf?oc=5",
-      "source": "Jovem Pan",
+      "title": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo - Money Times",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDItWlVYTlZwRWpIQ1d2ZlBYcjcwd2RHOThOajc2Vkk4M183RmMyVkhlcnBQV0dUaHl5akcxWjY5Y3gxRHpFSXBuc1pZQzdMM19qa011ZnBUV0VrVFRkZk1xZ0IwNkt3QW80UVp0VUNjVVdfSjdnbmxFMEprb1FsWXAxR1pMR1hhRGFDVDZRUTkwMl8wN1hkMzRIcFRyNlNSTEthV2xFNUJkZ21RTEZWeDNINFB4N2RyY0xfZERPRWt1WXQzdEVQU0RIREVRbzRCUmc?oc=5",
+      "source": "Money Times",
+      "categoria": "Economia",
+      "date": "2026-12-21T12:01:00-03:00"
+    },
+    {
+      "title": "Importação de milho na China cai 52,8% em novembro - UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREk0UnNqMmswNFRISmhpWVdOUkNDVl9MVEdubkEwWEgtLWszN0hidnN6MGFpdC1NMGhDRnE1RDhObXhWSURlY0ZJSE9DNHdGelBscDd0N2JucjFYbHRka2YtN3M1OVN5eXcwWkQxbGdEazRfX3pCdXVkU0V5elc4NXNSaGJzRE1maGJMSGVvNDJ0QVNBQXJ3MmhyU01Fd09JaDNMSXVWS0w5Uy11ek4xbk9QZVBiSnYwOWpWS2JGTV8?oc=5",
+      "source": "UOL Notícias",
       "categoria": "Agro",
-      "date": "2026-12-20T20:09:24-03:00"
+      "date": "2026-12-21T12:00:00-03:00"
     },
     {
-      "title": "Acre pode ter indústria de processamento de soja até 2029, diz CEO - Acre Agora",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNFlFb3k2NnpsYUdlX3p2YXpHV09hb2lPTFd2YWJibGtYREVvZWsyckR6SF8zUUtkVWlxN1dlbHVSNHB6aDlFbS1YTXlEalpVdlVMNEY1Rk5MdDZRc1NEcVd4THRHcXRCeVE0ME42azZxcGYtMHpfZ0IyTmdIZl96YWhB0gGKAUFVX3lxTE9QMEtYSEExcXFoajdZZGI4ZXhtUlFIWUJFdVFrVXJ4SmxGc1lNbjlpRUFIT1hfb19CcEd4V2J0a2FNeFJjN3JNbURvZHNVaTlHRk12QXUtRGlaZU43QlVKNndOUGdDSldmVUdfX1JGc3RBV3NPOElxNnBwUDM0VlhGQVNYdFhDQ2R0QQ?oc=5",
-      "source": "Acre Agora",
-      "categoria": "Agro",
-      "date": "2026-12-20T19:44:12-03:00"
+      "title": "Focus: Mercado aumenta estimativa de inflação e dólar para 2027 - Claudio Dantas",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GMkg4b0lMclZHQkR5ZDdwaDRLYm9jSW1MaEVzLXhLUGVlOWY5RW1tSFRGT3BSTC13WTFPTHVHYlNsT3VDV0VhcmgySmV0a2ZpajZQQmQ3b1FLMm1CTFBYNUlYNTdva0RFUjZVcS04QUwzdjA?oc=5",
+      "source": "Claudio Dantas",
+      "categoria": "Economia",
+      "date": "2026-12-21T11:55:00-03:00"
     },
     {
-      "title": "Arroz, suínos e algodão lideram impactos do fim da escala 6×1 no agro - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTNUVmd6NGplZFFSbExMRVZudTdLTDItd3FDcm44UlFBN1lyOTVGclU0SzN1RDNQUTdfME9CZnl1RkFiQVRYQ1lDekFqVi1qbUk3blJoeUNDY3BPd09ncm5IUm5pdXphd3JzT3pRSzZaOUdTU29UQUlTaC1WVzJDbkFSbEtWa0hjM2h3Z3cwWXFxVllxUjdqT3JJYUpMOWxZeU9uZjlQSV9tT3g1dHVz?oc=5",
+      "title": "Soja sobe mais de 2% em Chicago com clima no Brasil e demanda dos EUA - Canal Rural",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb3U1M1hLT2NtZk81dnB6QVp0Yk9SU2o5dEpFSHI0S2l5X012b2h6c1Eyenl0UU5RUk5jbWdvam85aHI3cW9weFdjeG1iSE1hcnF3SVk5VFlJb2JBdHg5WWVZWGx4b0lwZm91ckpyTnVFTFlqQ1ZnZEdDQlEzRmVUZEVqcEdaR3E0LVZweExsOXhkWU5USHEyTVcyUERld0JCZnRnVTJWdnNRT2pZTXYxdmJoejhZR3R1cWlmd3h6SFkwWjZuc1JvaFdNTQ?oc=5",
       "source": "Canal Rural",
       "categoria": "Agro",
-      "date": "2026-12-20T19:24:03-03:00"
+      "date": "2026-12-21T11:53:28-03:00"
     },
     {
-      "title": "Energia solar por assinatura: segurança jurídica e liberdade econômica - jornaltribuna.com.br",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0tYSENDQ1BsOTF5WTczOVQtUVdBNTN4QnltQl8tLXJsYmRUcDRLRGZ1RUg4M3NQNWRRYkFFZkthNHJ3MF9xRGNkOVdWS3hULV9rUTVXa0xIOGhVbVRlYzZhTWtqYU9UWHMwazh4YUZqdXFVNlg4UDczcXZycFhxOXpaQU5vemM4SUxmb1Q2YTZhSlA4UDVFTnF4U2lzdTdURHhZclpoMmwwNlFmSUJv?oc=5",
-      "source": "jornaltribuna.com.br",
-      "categoria": "Energia",
-      "date": "2026-12-20T19:13:36-03:00"
-    },
-    {
-      "title": "Farrmnews Negócios: curva futura do preço do boi gordo para 2027 e a sazonalidade - Farmnews",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSU5Fd0JIS0JnR1ZocDJnYXFwNzk0S2U0Yk0tdnFYczlhZzFkNkpVcjVmMERxemN6QUlWMmFuWmp4NzVSZWVkSExBWlFPaTBRTGNnaVQzMzVYSy1KSDlvSVVOMlRDcVFKWHRxTmtyTUJZVzBNbUtUSzJqZUcyV01ya1Z0Tmd1MjhQQjIydmVPdHMtSlR0eHlQVHg2RTNzZG5JZDVaSlRDYmpaM3RhVm8yM3JaSQ?oc=5",
-      "source": "Farmnews",
+      "title": "Soja, milho e trigo sobem na abertura dos negócios em Chicago - Globo Rural",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWTlZemtTbjVuanJ5a3ZNdGp6Tm5oTlF5NHZ1bkE2cVJuX0x1dE5nX1pBOUExeDNfQzdaOHV2cVRZeDJxcmNrdld3S09BeDdaX1ZqcHlCRFBnbGw2TW5wZWlaZWdGM2xqckJ4ZkZUbjVuUmpXZlNpaVVhcDY5dk1RQnFkeng5MXBDalB6NWVVMU1rejJXUXk2U3NhTmM4clhKRUhLeFNuYjZFV3lJV2VySWxFLTFrQlZnYU12ZdIBywFBVV95cUxNS1RlUkYtYmk3bi1kbmdZaVhHQ21YYjZ6LUppVld3X25Hd3lhR3dxaGVDckdSb3BJTTg0ZGhYMlZjSWlIdjJqZUZGblEtRGVEb0ZnSHhKeTJKMzJPV2tYbDJjRmJGQkFUS3dfMTB6YU1JOG9FNkt6c3ZRdkVidDI3ZDZEUmtyWFdyamQxcFpZRE5fdm1pdWEwQXRzVEtfLWVGcDZ6V0ctMmZJV25oNUZSVGZaeFAzQWZWNmpJWWNMZ1RHYURKdXphQWNpcw?oc=5",
+      "source": "Globo Rural",
       "categoria": "Agro",
-      "date": "2026-12-20T19:07:18-03:00"
+      "date": "2026-12-21T11:53:11-03:00"
+    },
+    {
+      "title": "Abiove: exportação de óleo de soja tem quarta revisão de alta em 2026 - UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmxSMEpwVWRKU0hNMzY0dzZsQXlxR3NaemgwNEhDWEV4UUw1aUlwYVF2bXloaDByWjBNTEI3LXRjaGZVNjU4V0hKbDhhcWtrVUVPVHdqQ1A1dl95YVBWTVMzU29lSjdpUHZyUmhXbHNHM1pockNBdUJ1TmpQU0hxYlNHV1hVdTJhNEp0Nzc5QnZhYmRUOWZERXdjRHY5ajIzWmtqa1czTElEa3ctRGxpbGNBRVNrTk5PQjR5d0IwbkdrNmh6UDEzblIxb2lTc3JDeXFhWFBfSmZOblU?oc=5",
+      "source": "UOL Notícias",
+      "categoria": "Agro",
+      "date": "2026-12-21T11:45:00-03:00"
+    },
+    {
+      "title": "Bonds ou debêntures: quais empresas brasileiras valem mais a pena em dólar e em real? - Seu Dinheiro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUFPZUNtYXRkSE1NX0w4eHVnOEV1WWVsazlOM0xTSHlaeV9kQ25xcTJNbmg4SDNxdXFMWnQwT3lSZ0ItUmh1dVJFTGd2MXVzeGhkemN3NnY3V1Z3Z0FWN0tSMVE2LWZSLWdPc2E4M0N1eUhmaGxCT2pPUVFNT0RQb2xtalQ1OVN6T01DSmlLX3VYNFp4eVJiS1JvVnU3V2NvaVF2eFNkb2hiaG9kbFhucW1UVDdUMDV1V2x5UkFxczNXNW5nWGN5am9uNW5sQQ?oc=5",
+      "source": "Seu Dinheiro",
+      "categoria": "Economia",
+      "date": "2026-12-21T11:36:22-03:00"
+    },
+    {
+      "title": "Etanol sobe nas usinas e chega a R$ 4,54 nos postos, enquanto gasolina e diesel recuam em dezembro - Portal do Agronegócio",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVS1RSmdaUU1zN1JaTzY5eW1rYTNkNTM1cEZocWJELVJLT2g4MGozV0VKTUtnUXEyVzdJOXJnMXdrUUV1a0ZOclg4OE5WWnR2VEc0d09SSGlUMU1haXlTdGp2T2Y1QlRWLUhMdjVRckJwYk96S1VmX3pFd01VTHNmYUJZM2lhRDU3OEZSOWFFLTBBblB1M0lzSnFkdXJ0a3NTRzJTTWRGYU1JSXVGYlowY3BWMVVoYW5WR3BFU3Q1TkcxRi1HTXF0QzA0aFJrbEpGUHNzVmlWZDNhU09rVUJsSE1sUDN4Nzg1Z1BpQ3lMb09VN3c2RHp0UFFfUVd0SVZT?oc=5",
+      "source": "Portal do Agronegócio",
+      "categoria": "Agro",
+      "date": "2026-12-21T11:35:00-03:00"
+    },
+    {
+      "title": "Milho sobe quase 2% em Chicago com avanço do etanol nos EUA, enquanto demanda fraca pressiona preços no Brasil - Portal do Agronegócio",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSzQtYVVJLWREZXdULXE4R3JQQUFTbkNkZ09oMERBdUhrZmJZYWt3d1RLQW9LaVZZRDRseHFadk4xQXk3d0lXUWN3NF82T0pMMmZCdHFqSWtMT25CWWhMWDVkQUF6STI2UVBSSWNZTE9pOUliYzl6OVpyT3hSQm53SDJXak1TWmQzUjI4V0xVc044RkwxVHJxSENrSXpxQ1hlVC1OeklsV0ZlWGtJUW9tb1dpcU1UdHJLbVJvbHBLLXpsS3hOMGpaU3R1ZVJrZmFfZDk4U0Vjc0NvYXNxem85TWFsdGV1SnZPcURvQWt3RGtYejJyc2RaRFVoT3BwY0JfWll4OFJqTUVHN05vSmJN?oc=5",
+      "source": "Portal do Agronegócio",
+      "categoria": "Agro",
+      "date": "2026-12-21T11:30:00-03:00"
+    },
+    {
+      "title": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmszNVZLdi03SGlRSldTa0JQeURKaFZZRHlmV3FTdkllaTdFdkhBeDk0REEtaXJiei1MX0REUzFkZ3QxNm5wWl83TUF0Uy11d3RIYXczWk85UVlsU3FfY0hyXzJybFBlU01XMXR6djVtMVRoRkg2NGRyeGVPUXRHVzk2VTJiVkRzRzFBbjBuWW95cC1fa2N1Y0pmMmdnY3N6TUtIR2dzbU9xdlZoSjVr0gG0AUFVX3lxTFBmanlxUGN3MmxoclNiazN6S3VxV1lnVE5icDd6ZjlDbXdnaUNGNm1ldGp0VHBIMmotTzFYRmgwRVZ5c2V1VnF2MXAtekVNYm9KZjVYcVloQ3Z4Qm9lR0dXbEpUR0NwZGMxdTk5REFkblNfV3lxd3AtUm9Tc3dIM1IwOEk4NXBpdnc5YV9KNTY3UU1oaGg3Z29ZcVFSeDh6N0poN1BoTzNDeVAyYUJVSllDLVU5Ug?oc=5",
+      "source": "InfoMoney",
+      "categoria": "Economia",
+      "date": "2026-12-21T11:28:16-03:00"
+    },
+    {
+      "title": "Reforma tributária ameaça pequenos e médios frigoríficos e pode ampliar concentração do mercado, alerta Abrafrigo - Portal do Agronegócio",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcld6bnVCdHp5TWVSQTdSS2xzTWRkRHlLMXVXUmkyblpUSTR3a3MyekVFYUNxQl9fc21nRy15dGZLc0xBbTA4Zy1GUkFmVHdLTmpJS1lMTXZfNldJeFRIdnkwQ3RPdjBXdm5MUHVleFlMY0RVNjZhTDE3eEZ0d0Zvb3VNZ3hURVdDZXZ1dmhfcm5uWmxPTm0tVTl4amZDTFRxWVRQb2F6WG9mY3Z3ZmRQc0w4QWZaWGVNZlVLRnk2R210TFVaRXd6VWVrb21uVDcwWW1EcmFiMW9ELVNab0NtU1hTemNqYnJIeGxZSWVRZk5GTm5CZDNzZDBWa0VFT0FIX01Id3hwdzBHRUkx?oc=5",
+      "source": "Portal do Agronegócio",
+      "categoria": "Agro",
+      "date": "2026-12-21T11:25:00-03:00"
     }
   ],
   "errors": [
