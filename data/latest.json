@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:05:17.893306+00:00",
+  "generated_at": "2026-12-23T13:53:55.091616+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -66,8 +66,8 @@
       "source": "BCB SGS 12 (anualizado)",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json",
       "value": 13.65,
-      "as_of": "2026-12-21",
-      "idade_dias": 2,
+      "as_of": "2026-12-22",
+      "idade_dias": 1,
       "fonte_velha": false,
       "changes": {
         "day": 0.0,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 7.447,
+      "value": 7.231,
       "as_of": "2026-12-23",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -0.29,
+        "day": -3.19,
         "week": null,
-        "month": 25.62,
-        "quarter": 21.03,
-        "year": 29.94
+        "month": 21.98,
+        "quarter": 17.52,
+        "year": 26.17
       },
       "stale": false,
       "manual": false,
@@ -457,7 +457,7 @@
         "acum_7": 10.5,
         "acum_15": 27.9,
         "acum_30": 143.9,
-        "prev_7": 38.1,
+        "prev_7": 15.7,
         "normal_30": 131.1,
         "pct_normal": 110,
         "cidade": "Rio Verde-GO"
@@ -471,25 +471,25 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 123.6,
+      "value": 123.3,
       "as_of": "2026-12-23",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -2.91,
+        "day": -3.14,
         "week": null,
-        "month": -9.65,
-        "quarter": 380.93,
-        "year": -47.54
+        "month": -9.87,
+        "quarter": 379.77,
+        "year": -47.67
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 30.2,
-        "acum_15": 58.3,
-        "acum_30": 123.6,
-        "prev_7": 39.5,
+        "acum_7": 29.9,
+        "acum_15": 58.0,
+        "acum_30": 123.3,
+        "prev_7": 35.5,
         "normal_30": 215.3,
         "pct_normal": 57,
         "cidade": "Palmas-TO"
@@ -515,7 +515,7 @@
         {
           "serie": "Acumulado 30d",
           "metrica": "observado",
-          "valor": 123.6,
+          "valor": 123.3,
           "limiar": "normal 215.3",
           "unidade": "mm"
         }
@@ -636,130 +636,130 @@
   ],
   "news": [
     {
-      "title": "Sulfato de zinco é 10 vezes mais absorvido que óxido na soja - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUzFiamJzOU4zWkZOQVBlX0cxOVlVYThfMUNEeUNhckxGWG00SktiNWN6ZlNVNEs1QW9sNHVQcU1GLWhNUk1ONVpYdk5SRmRvNmV3ZWtBRVNoOHUwU2ZrbGg4NDZ3czc2TE5lcGYyMXMzY2d6UHNTa0YzSlNMT3h5cXprODJTTU9ieGJ1V00zeWVnaHZ3bzhTTkRWZTdqWTlLYkFtZHh0aVkyODVnM3c?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-12-23T02:59:00-03:00"
-    },
-    {
-      "title": "Milho define potencial produtivo antes do florescimento - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2hJN0JDTGYzekRIamRQRnBCbDRPQUgyUTBuaVdORW1XYkhiTGs2Sk0zbXRqM2x4VDdlaDJIRmU1UEFUNURZNXRRNzZIellaUTRkWGwySHVaU2hURmUzUlJXam5WbmdibEVybnhQVnMyMUtaSEU5eFhDbURvZjhpMHdhR0tKZlFJTXFuSXliMzdMV3NBMHpKWkNvbnZmTmVuLXFWUmJvdw?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-12-23T02:30:00-03:00"
-    },
-    {
-      "title": "Energia solar chega a 80 gigawatts, mas novas instalações devem cair em 2027 - O Cafezinho",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQak1ocXlab0NvRU9oYWp4WWV3MngteU91cE9uQnZqSUl5bEdHbW9XbzBnU21oN0YxQnZPYXljT21pVGZJTXExckNsTGU4UENhcWRIUUN4M0x2N2MwNmg0WHRtWkU0U3JFRW1Ba2NYQnFNd2wza1ZLcUo5RlA4NnJ0SDEwallyVXRqeFotR0dEUzEwYmc5VlJEQXJJN1R1TUxNNU5KbUpZWk1lVXc0UnluVXhtWVfSAboBQVVfeXFMTWM5YUc4T0FXdkFSWFBDZ05tQlRYSWpFNUxlYUxvMXc4OE1nbEJTNHh1bTVRQmN3Wlp0Sjdsa0piSkZ2b0VFdmdzMW5fRWRTZVZkbS1ma2xja29DT1R2WWEzdHFId2NIYTJSMUxaOFl2S0pDWVg4YWZSaEdMQVVJYk00azJhaUJzUnMwc05DYUNxVjhrNU5STVdfd05VcUhVQ2tVcXdMM2YxLXlsZktCbVRoQmZOMWN3d3FR?oc=5",
-      "source": "O Cafezinho",
-      "categoria": "Energia",
-      "date": "2026-12-23T02:30:00-03:00"
-    },
-    {
-      "title": "Citi destina US$ 400 milhões ao NaBFID da Índia para financiar energia solar e armazenamento em baterias - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90NkZ2QWhCYzlkLUZXbVB6YVp2YjFxNFI4REhGdUdKMjRKLUdMbFJad1V1M2luM2RnUzVYTDU2QXgwR3RneTd6MC0ybS01RjBRVjBfbldRRDRremJ2dDNUeHlEZGlRSXltNmhqSFVic3hPQUh3R3N3?oc=5",
-      "source": "TradingView",
-      "categoria": "Energia",
-      "date": "2026-12-23T02:28:00-03:00"
-    },
-    {
-      "title": "Guardar milho por 12 meses exige alta de 32% no preço - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlZJbU04b3k1MWZJWjJNcjhIdFRQc3NzRWN5NDIxTGNCZmRMUzV0aE9UWFp0RHR1TGh2SlZTaktFcWJtNVBGOWxTMUdrX1E0akxYdlc3VmlRWTlfUzRyX3J4WmhBREdTSXRqOFlHZmZaZjBhWkdQOFVrZGhqcTI0Z0RVbExHV1FlQUZvT3EybV9CQjNWclh4WHhOREFIRXE3ZjdZNA?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-12-23T02:15:00-03:00"
-    },
-    {
-      "title": "Nordeste exporta US$ 25,8 bi e soja lidera a pauta em 2026 - Agrolink",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHoxRHBZNXZDY3RWS3R0VFJKYkZfS21YSVFSVGp1RDAzalRaV1BpMTdURnNNcXRpbHItMUdwOVNvdlliN1pfV3p6NUd3RDR3OTk5NHpWMXA0amlmdVRjRGlGVkhGWG1vWTQ0TXVxNWlDdWZib0UtMXRNS0NQUFd4eFE2Vnc4SUwxUDg0RHc4WkNZb2w2c1pYa2pjNHJWV2ljRDByZDgxc25oRVE?oc=5",
-      "source": "Agrolink",
-      "categoria": "Agro",
-      "date": "2026-12-23T02:00:00-03:00"
-    },
-    {
-      "title": "Moedas asiáticas estáveis enquanto dólar se mantém perto de máxima de 21 meses - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb3NaN1BBMk5jQUlZak1IMEtYN1dxcFowVEV0aXdqeHB5Y2FYY0ZObDY1Nmh1cXI4cnR2MjNTRGs4YjhHOUhFMVBVelViMDN5dVo1R2s5eW80M0VIdkpoLTdWZGNqb1RzdHZ0MXdra0FoM19kdC1jUW1YZ2pDTzR2SlcwVXkxbHo1ekZPbUk2cUNBM2pqSzBSZEJnVDc5RnE5NVlEWXNTNWYwSlJuZjdmZ2JyYnVodWgzUW44Qk1fZUd2cDFlMUE?oc=5",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "title": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta - Brasil de Fato",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOFBCTlhDRHZubWpBakhtS1AybFVWQVN0MlhtUVFpanhfdEktUE0zN0I2cUNobVFsSTkxWUYtejRVeFFwN3ZvMl90dTRqMTRQTVhEdWFPVFUtOVRyU3JxMGpYQkVSQVg1NkotMEFsMVNVSXBxQjE1aGpZdWx1ekpzdG5QbENseDBMNEpIWGxwbVNHWVV4Vm9UVzJjOUw2V2o5V0ZVZnN0Qk1NaUhtcEExWFZ5dzY?oc=5",
+      "source": "Brasil de Fato",
       "categoria": "Economia",
-      "date": "2026-12-23T01:33:00-03:00"
+      "date": "2026-12-23T10:47:00-03:00"
     },
     {
-      "title": "Milho pode substituir soja em áreas onde chuvas impediram o plantio - Campo Grande News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWHVJdHp6TzlURC04eDZ3emVFaldEbWFHUGs0RDBvMHlCZHI4SmZKM0hERWJXY3lGWlh1NUk4NDNFel9VMkdBMElyWEVKM2xyVWxIUnVCd2daQ3VIZ2hCbTFoV0R4TE16NGtQMTZpOFNRNnJhQUNSXzlTVk1pQ2hmYlExVlZ4TUpQNnltNS1qblAtUU1jamRBSlZBWG1uSENOaXJvTE1sSEVLX29CS2lYLXdGZw?oc=5",
-      "source": "Campo Grande News",
+      "title": "Exportações do agronegócio paulista caem 9,9% em novembro, pressionadas por açúcar e suco de laranja - Portal do Agronegócio",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLVQ1cEdiZ0xXTVhHcmxUZFV0YXVCODYxMWRDQkhDYXpaZlA4dUwxWmJKTWJRUE1zNEFHZjVQeHZwd1pwMWVtQ0hKdjJaZzhjUExEWEl4UmROdXhSMXJMWGNzVmpJNUtGbkZiZWZkOW81Z3l2bVJEYUs5VWtCUmdyMi1CN2RrSGxDZVg0cm5oVFhSM0dyZk5HVXZkSXR4OERmWU1uN29VSGlqMW5LZ0dPbUtEVDV0elA0M203ZkdlcjR4aHQzTkpDZGRBVHprenZ1NTJ4VDlhMHMxc3E5OVpPWFZyLTVhclI3QkFrR0lOd2xOT0l0RDFTMmJvZ05zUQ?oc=5",
+      "source": "Portal do Agronegócio",
       "categoria": "Agro",
-      "date": "2026-12-23T00:43:00-03:00"
+      "date": "2026-12-23T10:40:00-03:00"
     },
     {
-      "title": "Brasil chega a 80 GW de energia solar e fonte já é a segunda maior da matriz elétrica - Engenharia é",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYSVkyZi10aGlCMmRYbnlEaER3aWNpbXhrZlIwczA1WnY0ZWh1aklOTS1QZl9TY2pQNFp3c2htZGwwQW85bTRSdnA0QnBvSnRxQjZYYkZHSVpkalhsbXgyX1JScWIzSmZXb1FEVXl1djY5QQ?oc=5",
-      "source": "Engenharia é",
-      "categoria": "Energia",
-      "date": "2026-12-23T00:31:01-03:00"
-    },
-    {
-      "title": "Brasil estuda vender a outros países a energia solar e eólica que hoje é desperdiçada - Engenharia é",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOTc4WGxWSEVrV0wxM1VHQU5URTJqQVhDRjdNcWR6RzF0cG5RNndfUGdXZmpaVmdCRHM4RkptWWV0NEFWYlhhTVdFM1lmTmpGMDRwOVNpdU9RNFhfVmRsSzdtV1hJZFJPMnN2bEhRdWYxZ1dWSGRWVzZIRnNVTm1PR0p6UnUzYW40Snc?oc=5",
-      "source": "Engenharia é",
-      "categoria": "Energia",
-      "date": "2026-12-23T00:30:59-03:00"
-    },
-    {
-      "title": "Energia solar alcança 80 GW no Brasil, mas expansão deve desacelerar em 2027 - Portal IN - Pompeu Vasconcelos",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHVjd2ZVTVdqeTFUbFF2Z0tXVEhNN1JvbnhpWHdXZ0hGMkxyOFFDYXphUEpMMlhzUVlVd0dySE9CUDJHTi1oU0RRVkg2T3JudUM2bUJKYVpZQWRqcmxEamZCeFNqbklNd0dIOHUyRHV6dkxDS29GQWVvd0ZXM0E4X1FiSXI1NjVURFNnTWE5UWJOdThqUDNmSEdablpJUHdQVGFYbEpSODdUOUttX3g4RzAyRQ?oc=5",
-      "source": "Portal IN - Pompeu Vasconcelos",
-      "categoria": "Energia",
-      "date": "2026-12-23T00:01:00-03:00"
-    },
-    {
-      "title": "Governo quer vender aos vizinhos energia solar e eólica desperdiçada - O Cafezinho",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1hhVlRnVG9rbldJSTduS19MaGh6dENraGV4QkhaSjl3eDBhZ2JVNUhVNFh6WGQ3eVV4N1BVVlNmWmVERDFUY1cwMUVHb2EtV3lQdjNGWHJuWXhjdzFlVmpZd2FMbEZZaVJUSDliZmFIRThwWl9qYktyWno3ZGpNSEl0eGRnTHRpVDBxN2VtemZhd3FwcXU4QjEyUDd3SGtBYlVmbnhhQlhNelXSAbABQVVfeXFMTTlrSGRzdWpMTXhFMHg4UnJaWThoNVExeHdMRHo5UXhoTlFzTnNleVZ2QldnRmZEd0loMFpoOWNNOXpNLTVmMThCMU95MWkzNU9ldTNRTEp3QTUtVGROSTRYb1pqMzF1d0xpT1hBZTNtLVNaMy1KYWlyYjhXUlFwS3lCOVFmWTF1S25NMVNaWlh0b2VMSmp0akFlSjhaYlU1b1FTV2xCd0JpNmY5NlYwY0Q?oc=5",
-      "source": "O Cafezinho",
-      "categoria": "Energia",
-      "date": "2026-12-22T23:00:00-03:00"
-    },
-    {
-      "title": "Preços da soja recuam no Paraná; trigo registra estabilidade no Rio Grande do Sul - Brasil 61",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNankzdEJQcXdXZEgzS3hPN3dVdHpaQlVfNWFlMFBVZU1BaXR6RUh3Rnd2THl2OG5SSk9CVDMxSkhKYXpjcVZkN2lFdng1dGJpQ3FaZlNINm0xaTdEdWFHRW55Y1BDTUpEUlAtWXJaYnJfaDNNMGs2WnVNQ2MxMmQ2U3ZxdUZBZW9rWDlnbFE0Z19JcDNwZ0Z5eUdUdUhkVE5YOHV1ZlVwanVkSy14Vl9SY2IwWTHSAboBQVVfeXFMTUozRV9FRDNlUlBfY2cwYkR2WHdTTlI3TEExSGswWFR1QVBPZEF0cC05MHBCTjRFM0dxbnhCNS1BdGx5SDJWTTlpYlREWm1jRC1ienI2dUlJMF9kSDhPeE5mTVh1U2tvTDhITTk5eTFlZnk2S09WMXJrNE8zVVJTcGlzWDVYLUF6S3FVUFBySmhsU2xjSGZncFRSZnZhdVJSbjE0dXJYRUdIUmdIVlZWVUNSUURVVUg2Nkxn?oc=5",
-      "source": "Brasil 61",
-      "categoria": "Agro",
-      "date": "2026-12-22T21:25:00-03:00"
-    },
-    {
-      "title": "Ibovespa cai, contaminado por Wall Street, e dólar fecha estável com exterior e inflação no foco - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cb0JsMmx1NjM2d3labmFGNDVQRUZIbmgyblBUTEZXdEhwSFF4T09scXQyQW9tOU5SQzdtcmVGRGxxNGdYWHpKTEprTWlhZHhiaGd4d1BnVGJ5V1pleDc3aThkZkljclJieHF3c1BKNWplaFZLd3RN?oc=5",
-      "source": "TradingView",
+      "title": "Alimentação e bebidas responde por quase metade do IPCA-15 de dezembro - Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0hsQUVGZUp1aUpIMXZoNzRRZUY1UEdWemluZWdVU2U1RS1kbmd2NXFvSkQ0UXFuQ2FWWFNUUUJvMHR5ZF82clJldmdoYmN5SWJHeUdENWdlTFlOMGI2QTFXbEU4WG5LbDZkSHBCUExLY014S012T0tWUmZXLVZXa2Z4ZjZnMDFhNHI4TXhBNksxaG9ud0NURm9oZkVqaGN1WnlxdWxFVUx0b0E0WVFlWWRVMWNUT3ZTeXFyZTJXUlByY3d40gHTAUFVX3lxTE9jMG9lS09qcEtjNGJTR3pYbU9aa0wzMVpUVW5ubV9aQi1jS3lUQ3VlMWpUMUxuNHg3X1djLUNmNDBUdXhqRDhxc09tZ2F2N2hoVmpzaEUzQlMzSlJhU2Y4Z3M3ZG5BRWVsRy1yWmE3MW83dlh6bFlIa2gxT0NObDZydmt5Z1hIV2xHSkFUcnhkNTJsMnhzenRQLXBSRzNnTWQ5Q1F6cEp3d0lEZThfcTJ6Qkl3LTNiY0wtMURXZDBmQ1VRbWlqMDVVQ1RfazNnQy1QcW8?oc=5",
+      "source": "Valor Econômico",
       "categoria": "Economia",
-      "date": "2026-12-22T20:29:04-03:00"
+      "date": "2026-12-23T10:37:50-03:00"
     },
     {
-      "title": "Chuvas ameaçam colheita da soja e causam perdas na pecuária em MS - Campo Grande News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQVJTMmF3cTNYME9xS2FHbnB4MTZxREJHd1ZvZy1wa3BVZjBvMzZHSllxUEFjTk5JTkJrbm5mU3pPaU1pNWJXV0p0UUt3Y0NIQXQ1REE1X0dDZlVETFF3Zy1maHp3WmVvUUFBSk9TWjNaTlJBQzRZdERyTy10NC12TE5VeHB2VDFlXzF6ODBybnlLNlBIS3ROU1hWUG5yVXZQWnVlRklvVUlCN1VWYWJnWA?oc=5",
-      "source": "Campo Grande News",
-      "categoria": "Agro",
-      "date": "2026-12-22T20:19:00-03:00"
-    },
-    {
-      "title": "Preços da soja e do milho caem em dezembro com expectativa de safra robusta e pressão da oferta, aponta Rabobank - MINUTO MT",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDJYWjhzUlBnRGdqX2NUWV9lM0lBSFFrdERNYjVLMVRXZ1piSVRpeUtfOFVUeUpWZmxsd2dtaG9uRFpWREdzWTQzQzJEZXdoOTVRdGtkUE8ybzNUZldjeU95OHZGem5kWmVETDhXcV9pNkQxRno5d2JIYTNmX0xsLVF2S202QUhDZ3JBZDJIbjY4endJbTBKMDVPUFdYU1BybVZJRGZ1aWxoSmFDMTUtdGtTQlozYldHR1ZwVWtkRGdHMG53SzJiWUlhdnVLaTZIeFlzMVNRT0U?oc=5",
-      "source": "MINUTO MT",
-      "categoria": "Agro",
-      "date": "2026-12-22T20:07:22-03:00"
-    },
-    {
-      "title": "Dólar fecha a R$ 5,65 com mercado à espera de dados de inflação no Brasil e nos EUA - Canal MyNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUNBZHVEVEhjbGkwUVduRi03WW5mUDFNaHNnU3hFVVVBZTRvdDhnemNGSGV1YTctX2I5N2cwWXMzT2drd1pZSjJjbFdpd2RYdmhaWWo1ZXNwMGs1bURsLXZhR1ZJSmVRU1l2YlVnSS1KbWdneHRCdHBHTjhabWVGb055QVV0R1lrNHlzcDMyZkxER1p5ODlxdjhxNEJlTi1hU0dTZHRNcnZVY2U5Y2ZFakVkNG8yZDBNNXc?oc=5",
-      "source": "Canal MyNews",
+      "title": "IBGE: prévia da inflação sobe 0,67 em dezembro - Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOakd5NGs1VGxwUnFWV1BXbFkyYXBESXVkOHVTeVdiNjduaE9mQ2dsT1lPUDZ5YXNVbmFKcll1TkFsaWpKRWVkMl9EUHdjX0pKMXJ2emVCYno0bHhUM19OQ190OWp4YTU0Q3dwXzlpRjU3SHpfS05ncEtoeEo5NXg4WU81a2sta0tpUVNPVG8tM2lNTnNsLXJ1T056d3ZKaEc0cDZ3LQ?oc=5",
+      "source": "Agência Brasil",
       "categoria": "Economia",
-      "date": "2026-12-22T20:00:00-03:00"
+      "date": "2026-12-23T10:36:00-03:00"
     },
     {
-      "title": "FS amplia aposta no etanol de milho com nova usina de R$ 2 bilhões em Mato Grosso - Exame",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM09JVE9NamhpUW5kQ0FxUTR1V01YWDZaOHFrUkdjZk1YdkxaVk1UOVMxZXFNLXM1emg4blhxQ0U1SDFkVkYwRmtsUGdmQ3FoempxSEpIUlBncHFXQnJrZ204TDFfTzROdWpsM1h2SzFHOGNDUGxOdzhOSG91eGgyaTViajRIVGEtRTgxNmRWRTVwaHRzYjYtbnZJNXhoMHM5YS1IclI5VQ?oc=5",
-      "source": "Exame",
+      "title": "Sobrou crédito de energia solar e mesmo assim a conta subiu? Conheça o ECR, o novo encargo que vem aí - Fatos de Mato Grosso",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUJsbU1iVU00eGMxajdlUnN3NC1DWVE5SWJqTFBGVk9fSUg3SW5FalI2Y2pZUDNKdkdpMzJkYWIwcVU2QzJSeXBHLUFCejZwQllocGhzWjZ1V0VQMl9hTnk1WGpmSUhIYzAwY1JiNmJKWHYyZmZZQlU0TlpKN00zMlV4eFpUZnpLUTl6N19aT1ktMzBZZE43enpTbVlSM1NLNnBUdFBkeExXdHBkSGRGZ2JSaTRmWUd6MmFHWVB6RlhTUjM3RnBCQi1DaVpCclljWUxqdXEwdXJGVjZfb0w1a3Azd04?oc=5",
+      "source": "Fatos de Mato Grosso",
+      "categoria": "Energia",
+      "date": "2026-12-23T10:34:00-03:00"
+    },
+    {
+      "title": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026 - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
+      "source": "Metrópoles",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:32:00-03:00"
+    },
+    {
+      "title": "Cinco das nove classes de despesas do IPCA-15 aceleraram em dezembro - Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYVNxbm91aVRMWk4yR2hnOFdMQkljX3JIeVBTallnYkNSWEx4WFY5Y2VGd2FlR2RYaHpQcktrb0hWQmdodGpYYS10N0d5anBvMGFNSEJ1ZkxJTW12ZXFPSTg0SUVUbklGMjdEMGJkOEN5clFnMDNXWlR6VjFSdWR0d1daQndhbXdGb19Lam4zX1lwT09oZngyMkhFQkRvNW5HdDNzSmMwUTZkanZJcHFSUXZkUXFHQzl0Qk83cjlKdGVYQdIB0AFBVV95cUxOY3JOZDFlRHZGN1dHWFIxOFVMSnBmTTdTQ3JaZzRZbXBGNlU5TlhGdEcyS2poS2w3d21UV0xtWDc5Nmstbm5SbUw4MTRQN1pQTE5iWk5aUEx4c3g2M3AyekRIazNkVlJKVDdGNTR3djNObDRDNUFmOEF4eFhDMUZ6aU82TVgxSkJrRUtQaEZUOGJVMlA4SzhCcWxBLWxORVJJeExVb1lxLXNUcnA2SEZydXA4RkR2SHVCbWNDZUpuS2M0R2l4OUI3M3MzLTRnS2RL?oc=5",
+      "source": "Valor Econômico",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:30:21-03:00"
+    },
+    {
+      "title": "IPCA-15 acende alerta com pressão dos alimentos sobre os serviços - VEJA",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzhtTEVPODNrUjVBelFoNU13MkJNMDRMQkg0czFWb2UybFQ1Q2NDZl93dF95aWI3ekdmNUhzQ2ROelNEcEFwTHhhNFkwU1d1Y0tkUHg3ZWQ0X09CQkRqOEZlbHhtejl1c0dTQmZ6OFVucENiZTFvcFJpTnBwSU5PckZGYTliREdwbEI4ZVhEdS1nRHNDRWxkYkdRdFowTEJwTVpz?oc=5",
+      "source": "VEJA",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:26:31-03:00"
+    },
+    {
+      "title": "IPCA-15 acelera em dezembro e fecha 2026 em 5,08% - Money Report",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUnU1RmVMb1h0WG1ROEVldFIxeG1TdHNLcmlYQjRqekUwbndrRkJYUXZXTy1ZanlqblNNVWN6ZUtTTXFrcUVhUDhpVG1zNmRUeFRGeGRrOGZzeVJFbzIzeGo2VGhMMWVjN0hOYy00MG1zd3paLVoweXdId1I1ZDN1c1BKS1lQV2I0WEdQUV94NFo1Zw?oc=5",
+      "source": "Money Report",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:26:25-03:00"
+    },
+    {
+      "title": "Sorgo paga R$ 5 a R$ 6 a mais que o milho e ganha área - Agrolink",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2NSMUE0U3BUU0IxazJ1TC1ZZS05R1RJekNLLUxMTlhDWUx2R21OOTU1RVVjMmFMTjFTTHVhWEtkWi1BMGFiaVNSVzA1RkFqQUxaMGhUUFVVLXMzdElwSkNEZllBdFo3NWFrT2JXcVVmTkhFVDZ2QTRBLVVQaEhacUxoZVV0aWRmeWtYQlRaZ3BaZWNrV01tWTZDMVlYbFI4TWp1SlRR?oc=5",
+      "source": "Agrolink",
       "categoria": "Agro",
-      "date": "2026-12-22T19:50:37-03:00"
+      "date": "2026-12-23T10:25:00-03:00"
+    },
+    {
+      "title": "IPCA-15, no Brasil, inflação e PIB dos EUA em destaque hoje no mercado - UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0dNUGxxbWJrZDlxVk4zOXM2ejVKT0pnVkRINkQ2clowNjF1WFdnM0tCb2liQWFuZnAtZ1dIMTJwaFJ4azNHSnQxOERzN21tcl82aG02ZWtZT2h1RkpxYnJVblctYXdCeUFyQnJVc1lhaERNRU1SSlQ0cVpWUWZtdC10RjZZQWhDd3lZRHpCa21hYWpHcXRWbUNFc2Q3dVBibU9raVV0NUtxQVQ0bUNNRHNtVU5ESUswQURrdmo3ZXM5R0xRUmJhaTA4RmZCQQ?oc=5",
+      "source": "UOL Economia",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:23:37-03:00"
+    },
+    {
+      "title": "Ibovespa hoje: inflação acelera no Brasil e futuro dos juros entra no radar da Bolsa - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+      "source": "Estadão",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:22:49-03:00"
+    },
+    {
+      "title": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRGlhU3ZJVjNMRkdDNGF0cVZmNXZHSUl1ZG9ZZ2h0cXFBSkhKenBLaTZlXzlGRmhGdGhzQjBjOGtxTm9VamdyRWk2aUExRlloeTMwZ1g4NU5raTIxc05FdEs5VnJ6aU1pMVR3ekVqVTZEWmM3blg2TlliVTlQREc0TUZpSG5aYW9JT2lSNERsWkVmSWExaktsTDRWZjZ5cHV3UUpXT2pUVENNWUlD?oc=5",
+      "source": "Estadão",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:18:41-03:00"
+    },
+    {
+      "title": "Informações Financeiras - Enfoque - Informações Financeiras",
+      "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxPT3V3UGdMUVJhazBQQ19QYVF5SXZweVRoSmdWcFUyOTdyaVRsM1NlVDVMOWVrdVdnMTFtYkJZdlJmakVrVS03Si1MYXVoRzAzbHJkTU5mdEVVTVRqX2lnakJxT1RPTmQ5MVVMbGl5OUd0RUNiWWFxdGhaOEFkMENYbTY4YlpOXy1aRndhSS1ZRUYyRkNyOGM1dkF1TGlDNmVXRW9GYUpIVkdjUGZiRWdYOGhXNlNtX0JIWEswOUNSaVZfanZEdWkwaW9MWFpsN3lzVVduVTFiVjFjYlNWY2hsakdRSTdKUlZ6YTZvNjdGMUZwVi15amktbjMwZXdOZXp6dGxBME44LWNwNUNDU3drUVJnUGVSR21XdG9uOXlLMnppNmdwOEdhYVZ0LU4xVHQ4dlpGdjNlMzV0MFZRSXU4MHZXTGxocTZtclZyLVNObGFuaWkyT21qVTdlZE0tbmY1Zjk1ODJJZl80N3I4a3c5MHExQjBIYk5jcFR4MlU5VmxRNzN3NzFaQUNiakxvTHkwcHlYMXB1QnVRUzcxd19XQ1BZTXJocTFJajRac1ZJUVkwSmtoWVQ5SEc0ZnhLUEI2QUU4MGNreUxZUkV3R0Y4RXBLRVJodHdWWGpNTXQ3T2M0SGUtclV3WkVKTW42dEpkeThmLXFjWUUtbFBwWmJkRkxDczBKVV9WZ1JnSGZjanNSMVNMYVIyMg?oc=5",
+      "source": "Enfoque - Informações Financeiras",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:18:36-03:00"
+    },
+    {
+      "title": "IPCA-15 sobe em linha com as expectativas, mas composição surpreende negativamente - O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRkRsRUUyYTM5MS1OZVZNcTVqX19LZjhNNE8wZk55a0ZpU3dYel9mbkZXM2pGTEdqM2pad3Q2aXRCZU9GeXprVVdTcFoxUEx1Ty1oUWlFTnA0ODVmbmxBd0g4dmJvTUZxQWR3Z2VoMk9ORF9acFk2QjBqTUJKTG9vMVZpQmZxNWVXVDdyU3NYbjJJa3JSa1BQTUV6V1FuTkhXR25tdUNVVnFYVDJETjBDRGlJOGhKMVRBbXV2d3otV1NkTFEtcmZBM3ZrQXVoY18tejZEV2dCZXNrcl80VmfSAewBQVVfeXFMTjlfaFFXX3lQazc4TG81d3paUzZHTHlKZ0JGclJZenB2QkNGNTF6dVJpblZtTUhaa1VPVDdMTTF3T04tSzRkQS1ZN2V1RjI1R21FUlRMX3M2UThibGhEaHFVTlJzV2ExVjlwQWUwdHY4ZG9KSF93VVZEUjVOcU51R0tvMVZGS0NYV3h5blRyVWpDaUw2T3VYQVNSN1RhWGhiR2UzNEdKLWRjelFrNEg2VXNCc0JUY0hNTmhUcnJwYk51YlBudGNuTUtfcC1pbUZHZE5HN0VRWmltZ25Vanh2T3Z2YUdUQUdRbENhdGk?oc=5",
+      "source": "O GLOBO",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:18:09-03:00"
+    },
+    {
+      "title": "Inflação acima de 5% complica planos de redução da Selic - VEJA",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUwwa0NKRGk2MXl3Mktmamg4T0RoMkFFRklnMVpGczB3YUpJeVRWREdZMHQtNnZFd0NYQV9tbDcyeEc2VmY3UFdRNHdxdVhBY0gtNjFveExkTUhLUlFLa0w0RnpBZjRqWVhaRDVxVFZNMi1XOXRnSTdCenlxQ0xLZjdrcDhiUjZnSHQ3NUE0OThLR0Z2MUxOTUdSR0ZsVTJWRkh6R2gxRnNDNGVO?oc=5",
+      "source": "VEJA",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:17:37-03:00"
+    },
+    {
+      "title": "Boi gordo: mercado desacelera e negócios ficam para depois do Natal - Portal DBO",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUdjakZRWktvX3ZxZDFPcGFlSFFLN3c3alRVMGd6ZkZSUTlUa3ZmYkViUk9oRmcxVEpRcWd5T0oyWmFFNjJtbzhCeHd3MXlBZUVuUXVaLTZLV2txZjVvVEFTcnJESlpEN3MtYmZKRjVVeWJzVG95YWxtanhOVTNjekpydzdXRkY5YVJ1WWVPemVBVm9Uang4?oc=5",
+      "source": "Portal DBO",
+      "categoria": "Agro",
+      "date": "2026-12-23T10:14:51-03:00"
+    },
+    {
+      "title": "No IPCA-15, Habitação avança 0,65%, e energia elétrica tem principal contribuição, diz IBGE - UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU18wQzNYY18weElSclNSOEpKSkhLRXJYSEw2TU91Tm9JT2JsMTBSeEhQMHNUN3BodUhJTWctajl4Q2tTa0g2MzVMMUNJU2Y3aVdPeU9rbnhtems1Y05WYWNSWElqTDJPa1d1S3o3SGxMeURfb05Gcnp6ak16T2ZwQWw1endvOUVMWF84VVA5SkhvWHBjZFlwalJETWFvYVYtVlhFbjdvNlVZejVweVBjQzRHeHRJNmh2UHdRdmFtWmo5LWZwNGZPYVBWLWszVHVKZW02NG53Y21rWGdiUEJxMkVsRzRfTmFETWdZ?oc=5",
+      "source": "UOL Economia",
+      "categoria": "Economia",
+      "date": "2026-12-23T10:14:00-03:00"
     }
   ],
   "errors": [
