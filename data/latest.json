@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:58:38.113349+00:00",
+  "generated_at": "2026-12-26T05:57:56.511306+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -43,7 +43,7 @@
       "source": "BCB SGS 432",
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json",
       "value": 13.75,
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
@@ -67,7 +67,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json",
       "value": 13.65,
       "as_of": "2026-12-23",
-      "idade_dias": 2,
+      "idade_dias": 3,
       "fonte_velha": false,
       "changes": {
         "day": 0.0,
@@ -90,7 +90,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json",
       "value": 0.36,
       "as_of": "2026-11-01",
-      "idade_dias": 54,
+      "idade_dias": 55,
       "fonte_velha": true,
       "changes": {
         "day": null,
@@ -114,7 +114,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json",
       "value": 5.6779,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 0.37,
@@ -137,7 +137,7 @@
       "source_url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados?formato=json",
       "value": 6.0765,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": 0.67,
@@ -160,7 +160,7 @@
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
       "value": 1279.0,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -0.45,
@@ -200,7 +200,7 @@
       "source_url": "https://finance.yahoo.com/quote/ZC=F",
       "value": 445.75,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -0.28,
@@ -240,7 +240,7 @@
       "source_url": "https://finance.yahoo.com/quote/KC=F",
       "value": 293.15,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -0.78,
@@ -280,7 +280,7 @@
       "source_url": "https://finance.yahoo.com/quote/SB=F",
       "value": 17.5,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -0.96,
@@ -303,7 +303,7 @@
       "source_url": "https://finance.yahoo.com/quote/CT=F",
       "value": 88.19,
       "as_of": "2026-12-24",
-      "idade_dias": 1,
+      "idade_dias": 2,
       "fonte_velha": false,
       "changes": {
         "day": -1.41,
@@ -349,7 +349,7 @@
       "source_url": "https://dados.ons.org.br/dataset/cmo-semanal",
       "value": 0.0,
       "as_of": "2026-12-25",
-      "idade_dias": 0,
+      "idade_dias": 1,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 7.389,
-      "as_of": "2026-12-25",
+      "value": 7.669,
+      "as_of": "2026-12-26",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 7.04,
+        "day": 3.75,
         "week": null,
-        "month": 9.92,
-        "quarter": 19.6,
-        "year": 14.12
+        "month": 55.81,
+        "quarter": 25.5,
+        "year": 30.16
       },
       "stale": false,
       "manual": false,
@@ -395,7 +395,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 6.765,
       "as_of": "2026-12-17",
-      "idade_dias": 8,
+      "idade_dias": 9,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -418,7 +418,7 @@
       "source_url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis",
       "value": 6.99,
       "as_of": "2026-12-18",
-      "idade_dias": 7,
+      "idade_dias": 8,
       "fonte_velha": false,
       "changes": {
         "day": null,
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 125.7,
-      "as_of": "2026-12-25",
+      "value": 123.1,
+      "as_of": "2026-12-26",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -3.97,
+        "day": -2.07,
         "week": null,
-        "month": -17.47,
-        "quarter": 200.72,
-        "year": -15.98
+        "month": -20.12,
+        "quarter": 194.5,
+        "year": -17.55
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 9.9,
-        "acum_15": 26.3,
-        "acum_30": 125.7,
-        "prev_7": 5.5,
-        "normal_30": 135.1,
-        "pct_normal": 93,
+        "acum_7": 8.9,
+        "acum_15": 23.9,
+        "acum_30": 123.1,
+        "prev_7": 8.4,
+        "normal_30": 141.6,
+        "pct_normal": 87,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,26 +471,26 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 118.0,
-      "as_of": "2026-12-25",
+      "value": 119.6,
+      "as_of": "2026-12-26",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": -3.04,
+        "day": 1.53,
         "week": null,
-        "month": -10.88,
-        "quarter": 337.04,
-        "year": -51.93
+        "month": -7.86,
+        "quarter": 334.91,
+        "year": -51.36
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 13.4,
-        "acum_15": 57.1,
-        "acum_30": 118.0,
-        "prev_7": 21.3,
-        "normal_30": 212.7,
+        "acum_7": 15.8,
+        "acum_15": 57.4,
+        "acum_30": 119.6,
+        "prev_7": 13.4,
+        "normal_30": 219.0,
         "pct_normal": 55,
         "cidade": "Palmas-TO"
       }
@@ -515,22 +515,22 @@
         {
           "serie": "Acumulado 30d",
           "metrica": "observado",
-          "valor": 118.0,
-          "limiar": "normal 212.7",
+          "valor": 119.6,
+          "limiar": "normal 219.0",
           "unidade": "mm"
         }
       ],
       "insumos": [
         {
           "nome": "Open-Meteo (observado)",
-          "as_of": "2026-12-25",
+          "as_of": "2026-12-26",
           "idade_dias": 0
         }
       ],
       "ativo_desde": "2026-12-23",
       "freq_ano": {
         "pct": 17,
-        "dias": 61,
+        "dias": 62,
         "total": 366
       },
       "oscilacoes_ano": 4,
@@ -563,12 +563,12 @@
         {
           "nome": "Soja (futuro)",
           "as_of": "2026-12-24",
-          "idade_dias": 1
+          "idade_dias": 2
         },
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-12-24",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-11",
@@ -607,7 +607,7 @@
         {
           "nome": "Dólar PTAX",
           "as_of": "2026-12-24",
-          "idade_dias": 1
+          "idade_dias": 2
         }
       ],
       "ativo_desde": "2026-11-03",
@@ -636,6 +636,34 @@
   ],
   "news": [
     {
+      "title": "Estados Unidos: dólar da IA aperta euro, paridade em 2027 em debate - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUhoMEVsNjBHdi1xem1LVzl5Zk5Nd09SRXpiUVJlUE5iaFVUVEVXazF6ODJGeVpka2tmb2pSemFtV2tKVVFaODI3dUtQSWRXU2JjSkdzQ2VRS0dSWS0tbllCcDNQUlczWjM2bUhrQTVpc015dm5VVmdBQ0FpU0wwY1U2a2R0Njc3a0Zwc001SF9lTlRyc2RIZEVZOEVvVGpFREE?oc=5",
+      "source": "Euronews.com",
+      "categoria": "Economia",
+      "date": "2026-12-26T02:18:50-03:00"
+    },
+    {
+      "title": "Novas instalações de energia solar devem recuar 34% no Brasil em 2027 - Estadão MT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXREcklkY3hsTUdEd0tiNExMWVkyZ1I5VjBTcEtRVkU0TU85bjdEOERZU2tiT2dVa2lvYXh0azVYSlh6SmhMWmlQalZSX1JWQjdFQUJFWVotMl9jeW9uM09ERC1SZC14aEphR1k5NUNSanF0VUJ5aGdMWTY5V2lhWFdQZmhOUTZxeE5wcjFudUFsamdPQ0pVbHRqMkgxR24weEhMMkpuZ00zSDZuU0dlcDJhUTlsNVcwcHlUaGN3?oc=5",
+      "source": "Estadão MT",
+      "categoria": "Energia",
+      "date": "2026-12-25T23:02:00-03:00"
+    },
+    {
+      "title": "Agronegócio chega a 14,2% do PIB do Espírito Santo e movimenta R$ 29,75 bilhões - Montanhas Capixabas",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1hZbnlKdndyX3JEcmFkQmhCVjFtSHAwUnBKVUtnMmdMOVhmSndrMkdubTl3VnZlaGF4TjdQR3N2bFBMUXBOSU1DSFZRME1iUjNjYzFiZjdYQVhDWC1ud3V5d2x0ZGZTb0xXUDZRTzVieGJGRWZiUFQzMU5yNkNZTlhXLVh4TWp4a3U1eEdNZGNCelZmNVpQX3lGMjQ1YnA5Z3NVOWxjeVVmM2ZTc3ZWUExqV0o?oc=5",
+      "source": "Montanhas Capixabas",
+      "categoria": "Agro",
+      "date": "2026-12-25T20:56:06-03:00"
+    },
+    {
+      "title": "Estiagem prejudica soja na campanha - G1",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUpldHR4MkVuMXcyYktOaGlHX1UyaFZlZkduUVlLSVJhZDgxb1ByZkR1ZDVMSEpBbVc0cF9CQnJsNVVDRGdnX2JlRi1iajlkNTN1WW5JZjdjOWxXTmZtZ081MWctdmRqSDk5c0pUUUlkMXRNZVlZS0MxbzVxc2NHa2xXa2FxNFJlM294WW03VTFwY1hGdXNxRnUzOVNPT19oUDg2SVpPcTVHRGEzMVpjTjV0UFQ4dE5HdFHSAcgBQVVfeXFMTkRIS0c0XzM1anA2Vm9oS0JNVjVKOGNFVE1JZlVqb2hWcFUyMklrRmRmSGN4Rlc5YzRHR3c2SnR5RWxEVHVNcm9CeVRRRzNRUnFqUlV3T1d0bVhvQS1mY0ZwWm9Ha3J4bk5ydnpDRVJzblQybU11OC1YcVVVa0NYVXJCOEdKaFJNVThWdVZpMTI1dEx6SzRYN25NQVVSUVJUYkdBODV4ZjBzN2VObG5RZWp5T2ZFRkh3S2J2X3RYWkRhT0JlM1FxUGc?oc=5",
+      "source": "G1",
+      "categoria": "Agro",
+      "date": "2026-12-25T20:12:06-03:00"
+    },
+    {
       "title": "Ferrugem da soja em MS tem 99 registros, maior marca em nove safras - A Crítica de Campo Grande",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjVwN0FhTmR1dHlTeFk3VnIzOG0zVUNHYWV1Yk1GeTRqNWNsaHBmMzBNN3RaZVc1TjMteUNGU2l3bkg5d2k0N1VkTTdsSG1NcTNqYWQxWHJXYTVXNHNIU2R1QWhoOGRGSmNnM2gyc2pYVjQ5VG16cExnOTE0enI0amwxWHJjZnpGZmdzRlVSc2UtQW8?oc=5",
       "source": "A Crítica de Campo Grande",
@@ -643,11 +671,11 @@
       "date": "2026-12-25T19:15:15-03:00"
     },
     {
-      "title": "Animal raro e ameaçado de extinção é flagrado em lavoura de soja em Goiás; vídeo - O Popular",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLXZxMURjdDVVWHU4TnB2QlJRcDBNZ2ZubS1VbXBxWG9MeUQxQjlNR3FXT216VExjYk9vcTQxaDdtSGE1amE5ZHVUOS1COGEwdU5MOTd0eWJMYTd1MEVjREVtcWZKdmhfazYxVE92SWJ2UG5iYWV4U3kweEtJTEFzVk55UTFXSHY1MlZrQm1uNW5DZzVDUXFDcnQzOWdiblYtcEluei1lYTVKX2lFbmNCWEVOYnhZUXoxZkNBa0p3?oc=5",
-      "source": "O Popular",
+      "title": "Agronegócio alagoano: ano é marcado por inovação, novos mercados e expansão da produção - Gazeta de Alagoas",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdVZvVnVJcURUQzhrM0twM1dOV1FXSkd0YUxHN1M4VFpac24tdFEtTjYzLTRxSmNscjdnNjN6bFZLaEVxamE5OWdJNW4zVldKWDhvMEJBal9NYXZBR3d2TXhwbVhXNzlybHZ3MklnQ3BHUlJEY20zT0NEQTZOX0kybUtjMnYxOXduNFJmd1FNa1VaZkVQM1BOOTB0SjB6aDVVa1hyemNrbmJ2NExNaF95Y0lndUYyRFVGWW95RzRsSFZieGNiRlF4WkozLVFtUdIB1gFBVV95cUxORjdfTzFRZjcwc3gyeTBMRXBwR1NWVFVySThHVml6M2ZEWGRfSDk1eVlCeEg0bjN2TW5UU2J6OGJROHJKb2tRMzdFdk1VQmhJdDl0NExlTnFabFNEdzdSZ3ozclJESG9nWi1LZnF5ZDlnYTktRDFmaGpFLVM4Ul9iS2kzdTVHOWJRazlYN3FmdXdBSDBRN1pYVVdTbHhQaUhJb3hRQ1g3bzNlbmlXemx3OGhmRHUzbDZUOUFJZjFJblNmU3h4UW5pTU5OaGFmS0lueUJZZkVB?oc=5",
+      "source": "Gazeta de Alagoas",
       "categoria": "Agro",
-      "date": "2026-12-25T17:48:49-03:00"
+      "date": "2026-12-25T18:04:08-03:00"
     },
     {
       "title": "Ferrugem da soja dispara e MS registra maior número de casos em nove safras - Campo Grande News",
@@ -662,6 +690,13 @@
       "source": "Tribuna do Paraná",
       "categoria": "Energia",
       "date": "2026-12-25T17:14:00-03:00"
+    },
+    {
+      "title": "Chorreadas: aprenda a fazer a tradicional panqueca de milho da Costa Rica - Estadão",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdzBxaUhCVUFvQUJRNFppXzJCRU9WR0FFU3VZemdLa0FZbUxHbXhtMEtMd0h1aXg2Z0o0WTBWRzkyakU4MUdrNjEzRGRnXzhSOHlvQlVOWW5nTTZlbW15U1ZZRnlENjY5QWhPOXdZSmkwdDYzRDhuejVvckI2WFNHVXh0YUpPQUlBd0dxd2c5VWxrSWt6WmwySGt0TWZVdXFWemRBTm05ZWJTZVFsT3lCMW5zaTZGd0owQ1N5aG81c2RrcENNX2c?oc=5",
+      "source": "Estadão",
+      "categoria": "Agro",
+      "date": "2026-12-25T16:54:32-03:00"
     },
     {
       "title": "Dia de Campo apresenta mais de 30 cultivares de milho em Pinheirinho do Vale - O Alto Uruguai",
@@ -692,6 +727,13 @@
       "date": "2026-12-25T16:05:00-03:00"
     },
     {
+      "title": "2026 em 5 gráficos: o que funcionou para o investidor e o que esperar de 2027 - Suno - Investimentos Inteligentes",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWcxcWlZanJZZjZVeVZjSTRvT08yTHFfa3hCZEd3dTYtaDUyNGZfVHRZck5LaVEyYVpEc0F1YTlJV0w5bGMzUU9RWmZBVWV2SFdYbUpLMms3YUxJTm1mcEpueVE4cFJrOEJnT2ZmbkhpU0RfT0RlSlk3eGI2bXA3ZFRZR091bkNuMno5aHNMVGx6aGFrY2thR1RmQ2VUWUhuR09LejM1MUxGdXd6NGI2cmIzNmFNR082SnNrN212b1JWNWhsUkVaY3hQT19CQdIB0wFBVV95cUxNZ3B5S0NlZlpmdkFFeVdoemV1aWwwdGFxTGl1aFY4OUxUYmk1VnAxZTQwVEFOTDdLWnJQdDd5cWhXOXpDTzljWnlVQjNyRTVnMy03eERGR3FGeE4tRnJoUkVNTjRwcVhUZFRrbXI3dVZVbTJhUVZQakh6aUtyT1B1VWZnLUFzYU5HUVo2VDdLODVWLU0zcml0RGhteHlGUUJPdUZYWTRiVW8taDNWd0o1MWRieVVHbWJ1QkRRLUREdWNuenNlWTlFVXE4dXh3UXNuVHpV?oc=5",
+      "source": "Suno - Investimentos Inteligentes",
+      "categoria": "Economia",
+      "date": "2026-12-25T16:00:00-03:00"
+    },
+    {
       "title": "Arco Norte escoa quase metade do milho exportado pelo Brasil e supera Santos também na soja - CompreRural",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb05MTFl4dVVtR3RuSHhIZDROV2kwNzhGQ291RkktMjRua2YzS1psNWJwZUhEVVNoQW5TNnB6Y1k2TG5VS29CY1hSaDlUODNuSTBqeG5iYVJtdWVGQmdsTEVrdll1LW9YdjNRbHlIa21jLXJhU0JFclJJQWxicFlJeXo3RmpGNHVEajBNLUV1YXkxeVZ5bGpXREJocUd4a3VPZjlEaEhDQ3o1a0VDRDFUSTF4LWFaRDVjWGxKOQ?oc=5",
       "source": "CompreRural",
@@ -706,18 +748,11 @@
       "date": "2026-12-25T15:58:40-03:00"
     },
     {
-      "title": "Endividamento, juros altos e clima: os desafios do agronegócio para 2027 - band.com.br",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNei1RYS04bnpiZXpoVVJXSEtaZVA5VENWaVpDOUUxVFYxeDhFd1kyRVdSejRUYXZScWc3bHVzcmlGNW1QUENIcXQweXpLR3hUMXFtMXh6UjRyQlZlVW9ycXpJamNKZU14MnBzcjdzbjhNRTdBSV9uSzRPV1liNmpDTDJ1SUxVWE1OY2pIVnRhbUgyYm90N2ZYV3FTSU5tQXVaSnNONXlFQXgxQnNHSXMw?oc=5",
-      "source": "band.com.br",
-      "categoria": "Agro",
-      "date": "2026-12-25T14:52:10-03:00"
-    },
-    {
-      "title": "Chorreadas: aprenda a fazer a tradicional panqueca de milho da Costa Rica - Estadão",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdzBxaUhCVUFvQUJRNFppXzJCRU9WR0FFU3VZemdLa0FZbUxHbXhtMEtMd0h1aXg2Z0o0WTBWRzkyakU4MUdrNjEzRGRnXzhSOHlvQlVOWW5nTTZlbW15U1ZZRnlENjY5QWhPOXdZSmkwdDYzRDhuejVvckI2WFNHVXh0YUpPQUlBd0dxd2c5VWxrSWt6WmwySGt0TWZVdXFWemRBTm05ZWJTZVFsT3lCMW5zaTZGd0owQ1N5aG81c2RrcENNX2c?oc=5",
-      "source": "Estadão",
-      "categoria": "Agro",
-      "date": "2026-12-25T14:44:21-03:00"
+      "title": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUZ3czg5dUpfQkh3di1kVWtUNzNBY0hDalBDLVpWWFZUUThlRTlXTUpia1VVRDhERVphSFJYUVVkMHdhUGJwZ0FQVUNueHpJNFF4MzIybHI0aTh4a0NOemRLWkJGZDZqN3ZzZk9RcHlzd2NRUE1tTFJQME1wTHo3c0huMEpnSTI4TUg3Q1R4cEpzWkZLLUdCakllbEN6dE5Xa2hKWnV0VjVTRXhkVV9sS0VwSWQ4UWpxWGxyRmhIdHJvQ0RtMnc?oc=5",
+      "source": "GZH",
+      "categoria": "Economia",
+      "date": "2026-12-25T15:13:54-03:00"
     },
     {
       "title": "Curitiba assina financiamento de € 100 milhões com banco alemão para investir em ônibus elétricos e energia solar - Banda B",
@@ -725,41 +760,6 @@
       "source": "Banda B",
       "categoria": "Energia",
       "date": "2026-12-25T14:40:00-03:00"
-    },
-    {
-      "title": "Milagre de Natal: a luta do bebê que cruzou país para tirar milho do pulmão - Acre Agora - Acre Agora",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNy1kX2R6dlVseXRveWZYX2Fhb21CUDU4MmJJWXBSc3ZXaWRsdDdPaGNCV25GMkZXM1Q2M3ZMa1Y5eGZlUHIzWVZzTmE3d2tsS3NPOW1zZTkxZ19ENzJ2b09WLWR5aFJvb0xGRDVSTXlvRFkyUFUwWVR6V3NyNGhMZVFObFI3NjZSNEFOSVFaU202LXY4VVV0b19pckdrQXZOSWNXcVFiblcxdUt00gG0AUFVX3lxTE9iWkFGblRiWDRxRXMzUE9jUGZSX0tZb1JDQTV5WmFxNjNBVG4yRTMxM3dZQlVyaW5md1FoWGhKeEVabW9KblluS3RpOTVPYTZwbXlEd1M4WWJPSElNUzdsbWhRdFZ3Y05KRzZEUGMwTkR6OWxTVG8tdEFjNWRfUWY3QWVjZWp5bDVTNzlaZ0hTRW1NTDJ0VlUzcmIyUUREYWN0MFIxZXdlRnRRZHpKblBtclBxSA?oc=5",
-      "source": "Acre Agora",
-      "categoria": "Agro",
-      "date": "2026-12-25T14:38:19-03:00"
-    },
-    {
-      "title": "Frete dispara até 11% em MT com avanço da soja e disputa por caminhões - VG Notícias",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEJONm5XUktZQXh6Ym51TElhNV9RRUlZUGxEY1ZJeVVOMWw2VjdGTjVpVXp0OE9iMFltVTJrVW9qcHIzZWhnOExGZHh1VmNYSHRBc3EwM2RCYkdQdEJsZkxtNkZSX2hwMEJoVXVqOElGNldZTzh4WURJUVRpX0V4SVB3MDIydVgwdlRIaVNqcFF2OE1vZUhoUVdGRDd1WnRXeUJENkxJLXRCaGt1LVRTWkc0b0s0QQ?oc=5",
-      "source": "VG Notícias",
-      "categoria": "Agro",
-      "date": "2026-12-25T14:34:00-03:00"
-    },
-    {
-      "title": "Soja no Norte do Paraná tem bom desenvolvimento, apesar do excesso de chuva - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNlhyM09fdVllNG5lbFQ2TUhPOEhlOENGU2I4WHQydG9aXzEzOTExYUxJMWtFOElMNi12UGRrZkJ5T2wwMk1PSjBpTlhWbUVFVkczRUdSbE5oNTRtSEtmNE1zcHJhMEVLaE9wWU1HbXVzQm9ic080YmcwRUI2emF2QUhON0tZRzJpRVJVa19nYVc0dHBpMElZbW5sLVp1NkctUGxBUW5VTHdBeHdMVGdqeTR3S1A?oc=5",
-      "source": "Canal Rural",
-      "categoria": "Agro",
-      "date": "2026-12-25T13:58:20-03:00"
-    },
-    {
-      "title": "Alíquota zero de PIS e Cofins não depende do uso do óleo de soja - Consultor Jurídico",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd1ZyQlNEbDdUajh6dG1mLXEycmRrR09qTGljdHdWVnNWdFdRVWxmTThSS3U5ejQ1OEtuTk1vcENQS3Q1YnI5NWJnR3VoSWl2eFRMdldmOFE2eEFBZVRSZ0hQeVBnaXBSWFI0VzJVdTB4bGpYaVJUTnhiZzRRSmo1QV9HdGkzS1Z3Q1dUcGM4ZnJoYlotbmg0VUhoUDY4dVdnZ3FGSTVYTkI4bHR1d2tvVnZ3?oc=5",
-      "source": "Consultor Jurídico",
-      "categoria": "Agro",
-      "date": "2026-12-25T12:32:18-03:00"
-    },
-    {
-      "title": "Curitiba fecha financiamento milionário para aquisição de ônibus elétricos e energia solar - Bem Paraná",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZGJYQUFHZ21VLUVpUnpvTGRkS1Q2bnZxaVB2SlJTTUp2cXFmbjU0NFFvbDhCT3ZsTEplbDdnM3pOSy1GMjdINlNnRUhkVVhpY1VUN2RzYmVlQmYtZFpTN25reGJVNW9FTF9UTlpnNlFqV0VLdlphWkxjZ1hLQWFxRWR3d0dSeDVkMjQxWk9PT0FtLUo0eEtudGdyUmhjdHJyakJWR1dLTG5Odjh4TWNUVWtJMTl4NHdtcVkzYVg1bkRIM25ZZWt3c1lkaG5PRC1FLWfSAdcBQVVfeXFMTnYtNERZNFZDMGY4NS1lMHhGZWhHVGRCT21qTm52dDg1aktjYXRibF9zLUluYnBRMThES2xfTHFvSXg4dmVLMWNIXzcwTzRGZHYyeWFTSGVFYmhlV2VJMUR5MlBFZ1N0c0pRdkppYnE1UmF0QkJDbG9mcU1hX0c5MUlPdVZiVTZBWnFpUGtEYkdIVFR2WWdYQnBRR3FfQzFXdDBzMEI1QlVydF9tLXhXV2t6Q3lxS1oxaXVWU2ItelBKQWdsTzNWRUppRGJzUzBqako5S0o4ZTg?oc=5",
-      "source": "Bem Paraná",
-      "categoria": "Energia",
-      "date": "2026-12-25T11:41:00-03:00"
     }
   ],
   "errors": [
