@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:26:52.992811+00:00",
+  "generated_at": "2027-01-02T18:27:12.538779+00:00",
   "timezone": "America/Sao_Paulo",
   "solar_location": {
     "name": "Sorriso-MT",
@@ -370,16 +370,16 @@
       "frequency": "daily",
       "source": "Open-Meteo (observado)",
       "source_url": "https://open-meteo.com",
-      "value": 7.519,
+      "value": 6.517,
       "as_of": "2027-01-02",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 5.65,
+        "day": -8.43,
         "week": null,
-        "month": 79.75,
-        "quarter": 17.95,
-        "year": 18.61
+        "month": 55.8,
+        "quarter": 2.23,
+        "year": 2.81
       },
       "stale": false,
       "manual": false,
@@ -439,27 +439,27 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 87.5,
+      "value": 96.2,
       "as_of": "2027-01-02",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 0.57,
+        "day": 10.57,
         "week": null,
-        "month": -41.9,
-        "quarter": 22.72,
-        "year": -38.16
+        "month": -36.12,
+        "quarter": 34.92,
+        "year": -32.01
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Rio Verde-GO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 3.4,
-        "acum_15": 13.5,
-        "acum_30": 87.5,
-        "prev_7": 86.0,
+        "acum_7": 12.1,
+        "acum_15": 22.2,
+        "acum_30": 96.2,
+        "prev_7": 61.3,
         "normal_30": 144.3,
-        "pct_normal": 61,
+        "pct_normal": 67,
         "cidade": "Rio Verde-GO"
       }
     },
@@ -471,25 +471,25 @@
       "frequency": "daily",
       "source": "Open-Meteo",
       "source_url": "https://open-meteo.com",
-      "value": 127.1,
+      "value": 128.4,
       "as_of": "2027-01-02",
       "idade_dias": 0,
       "fonte_velha": false,
       "changes": {
-        "day": 5.83,
+        "day": 6.91,
         "week": null,
-        "month": -7.76,
-        "quarter": 146.32,
-        "year": -36.99
+        "month": -6.82,
+        "quarter": 148.84,
+        "year": -36.34
       },
       "stale": false,
       "manual": false,
       "note": "Ponto representativo: Palmas-TO (ajuste no perfil com o município real).",
       "chuva": {
-        "acum_7": 30.6,
-        "acum_15": 48.2,
-        "acum_30": 127.1,
-        "prev_7": 113.3,
+        "acum_7": 31.9,
+        "acum_15": 49.5,
+        "acum_30": 128.4,
+        "prev_7": 88.6,
         "normal_30": 220.4,
         "pct_normal": 58,
         "cidade": "Palmas-TO"
@@ -597,130 +597,130 @@
   ],
   "news": [
     {
-      "title": "Empresário do agronegócio assume a vaga de Sofia Andrade, eleita deputada federal por Rondônia. Em seu discurso, ele disse que o mandato é a realização de um sonho que “parecia que não ia chegar”. 👉🏻 Esse texto é uma prévia, para ter acesso ao co - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFY1hfcHFPX3dWVVk0R1VIZm1ja1p4cVJ1WlhVQkF4cUdyMVpWNlZfelMya1lKUGhBcHVhUE9nMFdmYkxJSHNFckctM2V2YWRHblE?oc=5",
-      "source": "Instagram",
+      "title": "Guerra no Irã ameaça exportação de milho e combustível do Brasil - TV Sim Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanpXVW1iWTFEWFRja2N0NjgyXzlfTm54a0RUU2FnOGFwQ0RDamE0cUFIcXI3a1hUY05GNXBRUnlZeVhCOTYyZUNUWlNib2QyT08xRXhkYjJfSHJSREx2aHo0UVo0SHhsd1JwcmRLb2UtdThvWGFPc3RwMmFQbTUwWnRmT01rV2hObFdUVWFCUzI4bXhWekN3SW44Zk9CYXBLanNFLW9CWnkxeDUtSms5MkI5VG1JY2NOVjdHQnFmbnlFZkV6R1R1dFV3?oc=5",
+      "source": "TV Sim Brasil",
       "categoria": "Agro",
-      "date": "2027-01-02T01:29:11-03:00"
+      "date": "2027-01-02T14:59:47-03:00"
     },
     {
-      "title": "Eletrificação dos carros desafia expansão do etanol de milho em MT - Diario de Cuiabá",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkxKUHJXS1NnRnJhNW0yZU1xUjFKVndzTGFXbDdETTl1d0s5Ykc0cWRDVUtLdURwVExJd3Rzemw4Y01HNkZYR2RuN1VRaDRhZVp5TEkzR1JYYVdFMHQwWWJQbUh2UjFTZ0Izbkp1VHVEQlJhRDh2V2RibzNueDFCbGZrcFBOSTFMdll3ZWEyTTNNbDB6M0lyVlBGLVZkSlNrcE15UGFKSjJHQkdmSW5GY0VjSEp0d2s?oc=5",
-      "source": "Diario de Cuiabá",
+      "title": "China flerta com a soja americana, agro brasileiro liga o alerta - Boca do Povo News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcElXUGFqOW9xeU1wZWJqN1luT2JjUTBHc2ZBOWxvTy1sdmdBRHR3VmEtanB6TzZwRld3V0RUMFJ6NGZXWWxtakc2OXNLZlllckdPSTZYX2FPc0JsSHlYb0k1WjE3WFhOWVRjSkZoRXhZVFJqRDJKSjRoTUdIMmY3MXpwU3U2bTQ2TEYyeWFxSUVkYlRMbEtaTjRn?oc=5",
+      "source": "Boca do Povo News",
       "categoria": "Agro",
-      "date": "2027-01-02T00:00:00-03:00"
+      "date": "2027-01-02T14:48:30-03:00"
     },
     {
-      "title": "Brasil expande exportações do agronegócio para quatro países - Acia Araçatuba",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdzd6blNkOUtSRHg4aW1aaFRBZmczM1plSFM4bG56LXRNTmY0UWdLcFBEVlRxdVczYlNfTGlWQ0pQUnhicG1WU05nM2ZnaWo5UG5fRzhZTGpadDVuR0NEV040WHpGU0ctLW52UHhlcng1V0FmN1poc1lKZGw5ZHpaMDBCVVBPNmlXWllF?oc=5",
-      "source": "Acia Araçatuba",
+      "title": "PARANÁ PRORROGA BENEFÍCIOS FISCAIS PARA O AGRONEGÓCIO ATÉ 2028 - VOZ DO POVO ARAPOTI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRy1rYVRYWENwMThqNlVSalQ3RDhtemoyNWd4N2FlZ3lBTGlBOU5OVUVHY0pCaDBzMlo0WXJoXzNkb3gzdURJc2Y1VDR4ZW5OQmVubmJGZFhnVklsUERlRUFyUzhMc3hnSy1MclZfYW5XRkxWMkEwZ0t4SnYxVXp0VFRrMmFmS3JsbHEzWmlCN3Q?oc=5",
+      "source": "VOZ DO POVO ARAPOTI",
       "categoria": "Agro",
-      "date": "2027-01-01T23:38:04-03:00"
+      "date": "2027-01-02T14:30:00-03:00"
     },
     {
-      "title": "Trinta embarcações de transporte aquático foram equipadas com sistemas de energia solar. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXVVYmRUMHI1UFZ5TmFGS05oWnA3Y3JKeHdYTGpoUDlUQWRMMmlBZ3UzbUVzXzhzQnJwNkZnSXNSZEplY3BralpUSXNWNjgyMGZjZE5FNXpMOFAtZ0g5S2Zvdk9Oc3JGa3Z0dnNFZ1E4SlpocUk2Q0lIeUs0ZjB1TVZwa3FSTWNCaTFmMmUySTJtN09udHk0M3hR?oc=5",
-      "source": "Vietnam.vn",
-      "categoria": "Energia",
-      "date": "2027-01-01T21:19:09-03:00"
-    },
-    {
-      "title": "Agronegócio brasileiro bate recordes de exportação e amplia presença no mercado internacional - Impactto News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWHdhdFZkYTU0ODREMGNjdGpSNjNJY1doU1NwQzVLSW9oNVpWbENpNkRiT2xlVlVYZnR3X1hBNkpEcFdFcXYtZEFtZl9IMUNRWkowQzdDN2pySms4XzBvNkRha1dEQUpmaFhoQ0FYbHVCcmY5cWJFeFduemhncm5EMWpWQUtGNlJ3U0N1SXFkY3A1Q1gwWnl5em16aGZqMWJaOHpVQl83U0VyV0JjZzliS1dvRFBXSHMwYnFQQ0EzRmY0TUUzNVpZUXJxX0NkRzVTSVdJ?oc=5",
-      "source": "Impactto News",
-      "categoria": "Agro",
-      "date": "2027-01-01T20:42:59-03:00"
-    },
-    {
-      "title": "Após incentivo da prefeitura à energia solar, ano começa com aumento estratosférico - Blog do Carlos Britto",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3lLODhaTEJPUmRud1BtbExLT1loU0tMcWVRWFJtelkyT2w3Y1FiY1c4U1U5RlpqQ0dma29jNzFuZmMyd2kyTDREcnNNQVZPcDEySDBuRWVDY25vT3l0SC1WZUVXRG9NU3Ytc01jVDVVaHJsdFd6cnN0RUpJczVPamVtUVkzRkd0eS1vZjg3ZlpSeEF6TnNOOF9LWWdtTXZ6Z0FXWnNUR3B4eGpOLTFtS1B3?oc=5",
-      "source": "Blog do Carlos Britto",
-      "categoria": "Energia",
-      "date": "2027-01-01T20:14:27-03:00"
-    },
-    {
-      "title": "Os maiores e menores salários mínimos da América Latina em dólar no início de 2027 - Bloomberg Línea Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkhpdmFfNVBLUnFZT3BPaGg0dFlEMDhxUEgzU0QxYmJhQTJ3Tkd1Q2FEUEZRc2ZLZkloNzVmaHlTX2xwX3dzZE9TdkRJX0hDN0dBSmgydVNiWklGeng3eERQaHViNW0tUUFYaDcwNk5uVm4wZWQ3ZjZma3BrWkZSMlNvM3BIU1h2THJ0SFpfTjM0b1h3TUV3SzBTWncwV3pEeFp6SS1pckczQ0ZGSjRmcU16MThFLXZOUjNPYUhXbnFoUFlZRDhMU19TRdIB3wFBVV95cUxOYlZQdXdEZUpneVpqRUtQclM0clRHTGZYeVl2N1A5eG1xMy1LcjB3a0EyQ2lXYTJmZndjTWhkVmNOdVBKUVV0bjNaRU9oSmJCLVpPR1JPMWdBVG5GVVVBRFFqNjJJV3p1blNMcW8zanpRVDRJZXo2RVZrQWZqT3lvbW8wRC1QZVkyZlpvci1zdXVlYzBlWFRPbXd6bXhIUUNfZzlueGJWM3VMRXdiMGxwa213QWljZzAwdW1pelV2endxTHFtRG84bk03RldGeEY0VDdsS3BFZmx6T1E5S0Rn?oc=5",
-      "source": "Bloomberg Línea Brasil",
+      "title": "Ataques no Oriente Médio trazem risco de inflação e alta do dólar - UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTVOMjRKa3E3alNZbzA5R2xnc3pQVjh2SkNXd1FTWDBIazBMNU9PUGVQUjZUd2ZnTUxxeTV4dUtWX0d1aTJwd3VyZmx1dmdFWGNHc0dhVVltaFpQTmhaRkhhQzI4dUZrSVo4TzlLV3QtM1FhSVk2V085TzVreUROSk9tWE1EaVIzUjhCaWRSX0dobDNPQWs2VA?oc=5",
+      "source": "UOL Economia",
       "categoria": "Economia",
-      "date": "2027-01-01T16:53:58-03:00"
+      "date": "2027-01-02T14:23:38-03:00"
     },
     {
-      "title": "O agronegócio e o novo ciclo de desenvolvimento capixaba - Conexão Safra",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTy0xRjl2T3hlYVZvcWxUbmY3TGxLRUZVQ0VFSVI1Z1E0NmJaUEFCYnF2VU9nM3l5ZksyRjhVRXNpMGprUXRoWVNBdkM4Mi1ObzE1em1QVnM5bU11S1ZaNm1INVlHMHIySFQxOVNBa3JaSjN0TEtKdWZaRTJkM2FwNFNlZDc4S09jdEVZVmduWFh4aGs?oc=5",
-      "source": "Conexão Safra",
+      "title": "As mais lidas: Como será a megaindústria de R$ 1,7 bilhão na região que vai processar 1,7 mil toneladas de milho por dia - GMC Online",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTVRzbEJjQWhOSFhLY2dVaGg5bnNSZHo1ZW5fd0tfNDNJWmxhVk5kOGdRQ3U0RzYtc2d4Nzd0UFFLTlhaM1RuRmI4MllWNXpBWFNoVW9JVjhaNFpxWjkwSVd4OUdOd0QwejMtMWRWMWJhOXZZbmJEdjZuSFFST0tTR0NSbjRDa1laR1JBQzlXRU1SOU9LV1ZHLV9JZ0ExZ1lVZVE2YlA3ejY1eXkyQTdjQ0VoSUpacXRpRGpXRFF6d0NvOVZJNG1UU2l1eXRCQdIB0wFBVV95cUxPdVlwUG1uZWZ1TnEydWJYakw5OEs0ZjZmZkxMYktuSEdKU1hLYzFqangxXzdrN01uWHl1cVlTNGsxNUxkS3k2bDZJaDVjbVVyTjJ1YXB4NUpUYzBJYXB5VUtIaWZTM2ZURVRFcTBqR1llS3lBNlozb0VablFqbUduSlJEOV9MTnRYSlJPNmRWcjlCSWpYNkJ0VFk3ZUVRMmE2cnFFTTd1OE0wZVlYV0lTR3c4Y3VtTWtna25WcVF6aE9NRExoZUR4RVBzVGN1SWZmQVFz?oc=5",
+      "source": "GMC Online",
       "categoria": "Agro",
-      "date": "2027-01-01T16:36:34-03:00"
+      "date": "2027-01-02T14:13:00-03:00"
     },
     {
-      "title": "Desconto no IPTU para energia solar é seguido de queixas sobre alta na iluminação pública em Petrolina - Blog do Magno",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVzFVaXJTc2QySHJlaE9Iak16WmViSlV2eUxuSng0TVFaczhveGg1NVktSGNHMnFFZ1FyQUZJZjhSRGR2Ymo4bHFacDZtMXZiNmNqRXE2NUt3NlNrX3VISnRrazNUbGJYZUVMWlk0SW1PdjJGSHp6QXZweTAwRDR3T0l0bDdLN2tqckNSTlk0Qmt3RnBRU0I2eXRJZlZ4cURaREZDaDZqcDBPOWpLSDJBa2FGblpiakpOQ09qeHp5elhZb0JucG1vUXFrQk9ZM3phTjhkbnNQbko2YjNrRUE?oc=5",
-      "source": "Blog do Magno",
+      "title": "ONS adota novas regras para controlar excedente de energia solar e eólica - Diário Político",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkxfdWtUemNZT3pxVVJMR1pTaTBYRlp5MzZWVkJoZGZPeHBZMzg3WnRCallNdU5MMmZOZWtOUXZWUDd6TjdId04wZTlNbkxvZTd5YXNXbjBwYmIzcXk4cThKS29CdnhpQ3lLX19WMkdwc29HMndfZ3g1N2NHczQzSHJ3Sms1SGJzWWRNMlFKbFVUZDZ2VGN1ZEFlU2psQQ?oc=5",
+      "source": "Diário Político",
       "categoria": "Energia",
-      "date": "2027-01-01T15:50:44-03:00"
+      "date": "2027-01-02T13:51:44-03:00"
     },
     {
-      "title": "Soja e milho recuperam produtividade e somam 33 milhões de toneladas em Mato Grosso do Sul - Capital News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeTNXb0F5MnZSRDI0MC1sb3BNOTFvWkZTLVBURlpVX0dBLV92RmRDaXlCNDdlcnhfN0VJTkUzTGtEVXJxcGZYY2RaQlZUMUlJQnRnWVJVWUktampXNWF3RnR0czVHX0UwSXcxRWxDQjdzRy12VTQ1bFhNam82eC1UMDNmY2FreE13aG9Nd2JobFFPaUhmSDdzS0tmb3Nvbm9fQkRuNHRpaERVc3I1OVdnakRhWmxOR19aejBIQ1RLUTZHSEdwQkctVy1INTMxOGV1RnBRVC14WmZYeC1JYlRwMg?oc=5",
-      "source": "Capital News",
+      "title": "Estudo aponta risco de seca para lavouras de milho e feijão no Acre e em outros estados do Norte - Juruá Online",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMExsSGJYY2Zlbkd4aWhKRTVjMEpXMFhmRmZXRFNuaE1FX2dDZFQ1V09CaWowazJvbWNMM3BOYmI3VEZDRHNsck1kWTVnUWFNVGhhOGFWaHc3NlQwOUZkZ19LNlRSS3oxa2g2c0p2b1hxQXBCZW5WSm9tZmJ1TFhVYVVxVE5CSFUyWFZRMFFQVDluYXhueVd1RkpRWDdQZDBYMnUxc01SYm9XMHdFZjUxaDB3ckFxdkw2czZzWU5qUWVIQQ?oc=5",
+      "source": "Juruá Online",
       "categoria": "Agro",
-      "date": "2027-01-01T15:16:00-03:00"
+      "date": "2027-01-02T13:10:30-03:00"
     },
     {
-      "title": "Conab adquire 60 mil toneladas de milho para abastecer unidades em quatro estados - Jornal do Comércio",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQkdoa1ZwMGVGYk5kQ1dNYVJ4bUxhZ0ZQV1dSd0t6a2Z1WkVCZkROWmVEQ2FqSUNLSUh0b3NrQUQ5d0ZJalJIeU15cXJmMEs3X2NNUlhRYUlwTktjVl92Y1dISnAwaUQ5MnNRYWVvR21MXzdXYjdRLXBFSUV4VmpXRDY2VHo2VzAxWFlsM3Y2RjZIU0Y0TEtBZ0hScDdSQkhhWkFKRm5vbU1uWWhHYWdZa2tnZ2w0RkZ1YWthZ3dvMFhiZHAtMmhSaDhZTm9rYV81dDg4WGo3OUJZUkJu?oc=5",
-      "source": "Jornal do Comércio",
+      "title": "Ferrugem da soja avança e MS começa 2027 com o maior número de casos do País - Campo Grande News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDBsSkNUb2x1UTdxQ0ZpWklPLXlDNm1nTHVqaVdmdFZlVGtmMlc3T1JTekN6akh5OWdhYlhkdEdLWmxkb1I3Z1otT1c5OXNBY19qa3cxd2FWbjI3eFBOXzktVWtXSGtQcGxVa3VLVFljOUlMMFc1Y29KWi02OU9LMkVNVjhOQ3N0bHd0b1NCak5BVmQzNmxQUWtyaGZLWkZkTDhGZ2lLbVd4NXgzWktKVWV1aUtydm4yd2IzaUg3WQ?oc=5",
+      "source": "Campo Grande News",
       "categoria": "Agro",
-      "date": "2027-01-01T14:54:27-03:00"
+      "date": "2027-01-02T13:07:00-03:00"
     },
     {
-      "title": "Energia solar nos telhados faz cair a procura de eletricidade da rede no Paquistão abaixo do nível de 2021 - greensavers.sapo.pt",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYnBaQlJNYllGdFRyTVdiNnFWSkpLRnd0X3N4Y3FTTGc5ZHFob1lYZERGLU5udW00RHk2S0tvcm9lYzNjX0dnb1lLak5Cdndhb29RQ3pENXlVbWpCeVAtR2VjUGJ3X3lpZTA2TFJEX0RwQnZNZkNBaFM5MnJvbE1RMlpTSUVQbU4xdWNXSGQtaU9lYjZzMW9TQ3hkcEM2MXRLZS13TkFXWF8weENET3JvMFhUcmhjVUZfWklvaFdzaGp0TF96WllubUpEYmZCQzk0?oc=5",
+      "title": "No último dia de prazo, Paraná prorroga benefício de ICMS ao agronegócio até o final de 2028 - Banda B",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0RZVU1mX1dYUnI5bHVvSVhJZGlZdDdzdl9RTmZNd285Vk0yYUtZNC1TSXpJNktWbU43bm9XWnpJSWItYU5qMnNuTDF5T2hidnlIZUpTMFdkMWpDRm14ZDBVU2pwS0xBVTJ5Q1lseF9yMkdLdmluVmhFcnVtQnRwcnBKUVVhT3c4Y0FvYmxzZ3Vhci1oa2VSUWx1TWIzX1UxY1ROX3ktQ2hXRXVMMnRpcWctUGplNFNmdExzNGEzS1dHRzM0TVHSAcsBQVVfeXFMTW1QNnhfN0RWUFlDQW9GbGt1TTEyZ0llTGUtTENRVXhmdzJjbnFKamtkTUJjNHU5NjBQWGEwR0piYS1ZbENiMDVZZ2xpZ1cxeDRnZTJ3SWlrVy1ILVJMbFZndkh4dGUzR3F5cWVDcFV4bGo0M0FGRWxwX0FXN0NFUmthaTE5ZlpfR0RqSjloaFJGWGFRQlJBRmstc0lDRFFJOVRRQll0R1ROUkI5RURNTlpLb1ZHMW9NcFBzSHBJREtmV1pGb051RVRBTUU?oc=5",
+      "source": "Banda B",
+      "categoria": "Agro",
+      "date": "2027-01-02T13:05:00-03:00"
+    },
+    {
+      "title": "Por que o Brasil tem juros tão altos? Entenda os motivos - BPMoney",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2l4bnlpQ1JIZFQ3eU9YUVlSa3BiZWthaTg4SVNPbEpmYUVrY1l6WHJmZkhWRW9GLTZhbjR3VVNaY0x3aTJmWXVaUG5pYzdqdmJRdVNseF9Gc2lac0YxajNfSlViSE5CQjIxMW5Id0ctZzU2aXMyX3pSbzNoeWdFaWhtamFEZw?oc=5",
+      "source": "BPMoney",
+      "categoria": "Economia",
+      "date": "2027-01-02T13:00:00-03:00"
+    },
+    {
+      "title": "Conceito Agrícola orienta horas chaves na lavoura de soja - AgroRevenda",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlhJUkxmNjktcHM5Sk5RcmdVV3pqd2JaWk51NTlidlhyYXZhdmNGSWxCNWlhc0hkeG9WWnFROVpTTTRvT2tTaktBZ25Fek1mR3l3OTgtWEpnbW5ERlV6TDRiUUFZbmI1UkIxdDJ2Wmh1SVRaamRnU3VpOFI2OW93dnlRRWZobFpNTmswZzc4bUhpNGhIbFVfWFJXMGdheHppYWNnWQ?oc=5",
+      "source": "AgroRevenda",
+      "categoria": "Agro",
+      "date": "2027-01-02T12:58:50-03:00"
+    },
+    {
+      "title": "BNZ assina PPA virtual de 10 anos para cerca de 200 GWh anuais de energia solar em Múrcia e Almería - greensavers.sapo.pt",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckU1Nk4tNXJGdC1mT3p0Z3JTaWZzSkZEdUE0bDZhNmxnQ3VtY2lPVkxUV0gwQnM4N0JvTnhWQmpIajdRNnRLaXg2R0VuQWRxa3pHazMzNWJKcFJhS25KVDNDRElhM0dPMFJUM0F0d3dYUjBhYmJuZmhsOEQ0RVdIaHc0Wmc2bmdUU2p3OVVST3FRS2pBTkcwMDdKNk9kNzByU2w5S0duUnVBeS1Fd2lrbUNVZTNadzZ1b296R2xJby0xUmtWV2dn?oc=5",
       "source": "greensavers.sapo.pt",
       "categoria": "Energia",
-      "date": "2027-01-01T14:16:00-03:00"
+      "date": "2027-01-02T12:44:00-03:00"
     },
     {
-      "title": "Energia solar nos telhados faz cair a procura de eletricidade da rede no Paquistão abaixo do nível de 2021 - LUSA",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRVpVRzl6TkdzXzNXUVZyQkFzTVgycW9GV2JyRFVQQ2FZVlhXZnhsQ2hxdXdtY2VmRTZBZUxxandyR3VUTWNFem1iUmpfcFlxTFVNQ0VwVHlDSXBSSG1sUWFXd3UxU01Rald3akVNREp5czNiTXNyM0xlYTZvOFF3d3Q0aDN5bl8wcFo1U1BrNFNMNzcxcTNsRUZNRWJtMXFPOVZxSnozNnFrRTN4c1pwR29wWUdqUmlzUGxOU053MGk0dlBPSk16aDlGelE4SkI1d2gyOVIwdTF1cEIzNDJTTzBxdW0xX2xDNEE?oc=5",
-      "source": "LUSA",
+      "title": "Luiz Roberto Barcelos analisa desempenho do agronegócio e aponta os rumos do setor em 2027 - Economic News Brasil",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWTc3U0dIbVVoZTY1ZVNhU3NXVVkwS3dqRm9Od3NaaTQ3cGYxNXVZNzZKSnlGVG5hUVVsZVo2dlZhdXlKZWJpLVgyUlRVYWFpdHFfRHZyeHVDYmdzVlQ1MDNhaXdYaGsyZmZ6SDV3LWFuSnpURGVrRGdNRktILV9iTlFMME5wOGFzQ0V1SDdWT0Q?oc=5",
+      "source": "Economic News Brasil",
+      "categoria": "Agro",
+      "date": "2027-01-02T12:19:00-03:00"
+    },
+    {
+      "title": "Calor e seca ameaçam safra de soja 2026/27; veja os riscos - Dinheiro Rural",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40eURTMlJhWVhZSFBwa0dQbGNMNzkxOFlyMVVhTkNtakdqTDV6Z00tRU1yTmJvSFNwRmtKVlJJa2FxaDg3NDZHR1BEMTFoSTlZbm5xMFNpZ2lwcGxxQ3dNRXIxNndWYlNqVmEzdmFqWmlTSkV2LURR?oc=5",
+      "source": "Dinheiro Rural",
+      "categoria": "Agro",
+      "date": "2027-01-02T12:15:55-03:00"
+    },
+    {
+      "title": "Produção agropecuária deve superar R$ 1,5 trilhão em 2027 - Capital News",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWURaT3BtOFVJVkJ3SHBtelhxS0VmYm5Ddks0ZEE1cWxoRDNETE10TG5sWkdzNTdlOTdfUUp6WDBFNzFnU2pDeWF0VVlmWWEwZmpreXNvamlmNC1wRUhCeTFDSkJMTGM1OTB3VDZrQ3MteE1Va29Db1EySU1ZVE5GUXAwQXdlZDd2ZGJRdEptTlVUbUpCZnVfNFZfMElBTldJZTJWS2FCemNWeDU3NjllNkY2WC1Nd2pBOWhKY2pOQjQyOE9ZQ1hN?oc=5",
+      "source": "Capital News",
+      "categoria": "Agro",
+      "date": "2027-01-02T12:02:00-03:00"
+    },
+    {
+      "title": "Milho cai 1,42% no Triângulo e puxa dia de baixa no agro de Minas - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYnZpSmNuYUFMY3pwRlhZQTAtdDNHVHRuTC1TSnRJVVRDZ2NpQktxZVgxNk1LNTZSLUh2cm45Sy12YnRjcEwtRjhHVjVhdFdzdTEyZFYwak5JUkFtWnVrdzZuN2c4YzhRYnExdTJVMkotaVhpVEt4NzFtRU1reEZSejh3?oc=5",
+      "source": "O Tempo",
+      "categoria": "Agro",
+      "date": "2027-01-02T12:01:50-03:00"
+    },
+    {
+      "title": "Família relata invasão de lavoura de milho em Guaporé - - Difusora",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkQ0S1RKekJhRE5EMjVMS2R4RmxnbUxMMzFBRWlFTEdJVWZMdHp2NVdPZmIzMmIwRFhQcDBESm1GUEc1c1AyX3R4eGJzdjExZWFucUQzSndMODMxOG5oUVhoMkN3YVFkVlJRWVRLQnd4ZEIwMS0wbzFJdDVSYVdQc1p5eEEyZVpGQjNV?oc=5",
+      "source": "Difusora",
+      "categoria": "Agro",
+      "date": "2027-01-02T11:41:00-03:00"
+    },
+    {
+      "title": "Quem investiu em energia solar em Petrolina reclama de alta na taxa de iluminação pública - Blog do Mário Flávio",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPam9NZ0hHTVlBSnBMRTgxZ21Sald1dGRXTUh2ZmxaeV9PY3kyZTd6elptb29BYU41alNpUWZGNWhhb0VpRTV3d0tyX24yUzJQWkNCT2hIQ0xiUUVwTW8xelVOdmVGTmRLYnpuaC1tSXZabTZ2WklGRmxiR09rdEIzYmlnbFhMR1hwMlpCZzgzcDJ6R2ZKZC1zRHh3VXpvWmxtamdvNlplbl9TTlZ0ZFNUUlZoTkZESUNEa25yaE5WSTI?oc=5",
+      "source": "Blog do Mário Flávio",
       "categoria": "Energia",
-      "date": "2027-01-01T14:16:00-03:00"
-    },
-    {
-      "title": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 - Portal Terra da Luz",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5",
-      "source": "Portal Terra da Luz",
-      "categoria": "Economia",
-      "date": "2027-01-01T13:35:40-03:00"
-    },
-    {
-      "title": "Incentivos estaduais ajudam a transformar o milho em indústria e empregos em Mato Grosso - LOCAL MT",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZV84Z3VKaGRlcnZxSWNuWWFMWldwWC1Ham1zR256T20wNWljcm44d0w3V2dXaFJRT3lVWjkyRF9vb1Q1Wmdmak5ta0RITWd3cWFoaC00dXFadlJURlpaV1JvUG1iTC13aVZlV2Z0bUl2d2o3dFg1Q19Ya2c3Z0EwNDJVX1BKeHFXS0EtRm5TNWRzV0NEN2NiSUp3WkxhUTBjVldKNHQ3cjZlTy1GZGtDNXV5b21QZF9GQ1p4dE9oVGR1QQ?oc=5",
-      "source": "LOCAL MT",
-      "categoria": "Agro",
-      "date": "2027-01-01T13:03:37-03:00"
-    },
-    {
-      "title": "Incentivos estaduais ajudam a transformar o milho em indústria e empregos em Mato Grosso - NG NOTÍCIAS",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNWg0WjVjblpvTVAxYkVmNGN3QWcxbnBqei13Y2FJYkYydEszWGgzeEJncmtZWlJEa3pEaEdSWDRpZ3gyYzlMQ1picy1CZjlKQ2RhSHA3NDRMMVlpUHQtQzNCUjduR01JRXk1SHk4YnlMc05JVVc0dTNocm9iaG1jN0hhVUhNT1UtUm9IZmtzMkVZSVp2VzhYdmVqQU5XZjQ1dUI4TUtNOGNabzI2WGhkM1FpcXoxOE5TYnVEd05FVERSdWVKdHdV?oc=5",
-      "source": "NG NOTÍCIAS",
-      "categoria": "Agro",
-      "date": "2027-01-01T13:00:00-03:00"
-    },
-    {
-      "title": "Incentivos ajudam transformar milho e geram empregos - FOLHAMAX",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTBwTWdSc201QkRlZ3J5MThkMzVRcDNFWkRkaFo0SXc5ejZNOWU1SGdJTnozWEg5WVEzTjcweFZielE4LTl0cHVTX3ZSVWJfNklpZXIweXFjbW9rX3JIV0F6VXFrWU1iMF9QRmRFQzgxWWxMTXlHMmttS1N4cnBEb19CTk50MXYwZlBCR29rUDhtUjc2VnE5LQ?oc=5",
-      "source": "FOLHAMAX",
-      "categoria": "Agro",
-      "date": "2027-01-01T12:51:00-03:00"
-    },
-    {
-      "title": "El Niño ameaça safra de soja e pode impulsionar preços em 2027 - Canal Rural",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzZJSThNUHg2TjBtc3A0UlJlZlJjaVVfQU50MlRnQXV4Slo4d0pKcGg0d01WWF9kUEs2Q3VMOUpzVkN5aFB5QkxUdFJtUTBhbUZNTDV4MzRxMkI0d1Z3ZTNNQjE4SExoR2R5eUkzby1kUGIzZUdXVGZqd0VkV05VSW05RHF4elBPQlZ0MkFxLWdiUmhEdVdza3BUNm1rRldaM2xxR2JQd3hGNVN4LWVv?oc=5",
-      "source": "Canal Rural",
-      "categoria": "Agro",
-      "date": "2027-01-01T12:04:40-03:00"
+      "date": "2027-01-02T11:30:00-03:00"
     }
   ],
   "errors": [
